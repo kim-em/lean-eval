@@ -1,0 +1,26 @@
+id = "annals_guo_phong_tong_l_infinity"
+title = "L-infinity estimates for complex Monge–Ampère and fully non-linear equations on fixed and degenerating Kähler backgrounds"
+group = "formalization-evaluation"
+status = "draft"
+visible = true
+statement_revision = 1
+tags = ["annals"]
+module = "LeanEval.Geometry.GuoPhongTongLInfinity"
+holes = ["GuoPhongTong.theorem_1", "GuoPhongTong.theorem_2"]
+supported_configurations = ["latest"]
+submitter = "Kim Morrison"
+source = "B. Guo, D. H. Phong and F. Tong, `On L^∞ estimates for complex Monge–Ampère equations`, Annals of Math, 198 (1) 2023, https://doi.org/10.4007/annals.2023.198.1.4 (arXiv:2106.02224). Theorems 1 and 2."
+notes = """
+Stated against Tau Ceti's complex Hessian equation: admissible pairs `IsAdmissiblePair` with the
+structural condition `HasStructuralConstant` (∏ ∂f/∂λ_j ≥ γ), the equation `IsNormalizedSolution`
+(c > 0, F continuous, φ of class C², λ ∈ Γ, f(λ) = c e^F pointwise, sup φ = 0 attained), the
+eigenvalues `relEigenvalueFunction` of ω_t + i∂∂̄φ relative to ω_X, the normalization
+`IsNormalizedHessianDensity` (∫ e^{nF} ω_X^n = ∫ ω_X^n), the entropy `hessianEntropy`, the
+backgrounds `degeneratingKahlerForm` χ ω_X t = χ + t ω_X and their volumes
+`degeneratingKahlerVolume`. Theorem 1 is stated as in the paper, with right-hand side e^F (c = 1).
+Constants are uniform over all admissible pairs with the given γ and, in Theorem 2, over
+t ∈ (0, 1]. The energy of Theorem 2 is the paper's (1.8), V_t⁻¹ ∫ (-φ) f(λ)^n ω_X^n. X is compact,
+Hausdorff and connected; without connectedness the statements are false. Needs a Tau Ceti pin
+containing `TauCeti.Geometry.Manifold.Complex.HessianEquation`, `HessianEntropy` and
+`DegeneratingKahler` (for example 41b09c53).
+"""
