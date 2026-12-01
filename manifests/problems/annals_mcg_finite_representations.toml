@@ -1,0 +1,23 @@
+id = "annals_mcg_finite_representations"
+title = "MCG-finite representations of low rank have finite image"
+group = "formalization-evaluation"
+status = "draft"
+visible = true
+statement_revision = 1
+tags = ["annals"]
+module = "LeanEval.Topology.LandesmanLitt"
+holes = ["LandesmanLitt.finite_image_of_mcg_finite"]
+supported_configurations = ["latest"]
+submitter = "Kim Morrison"
+source = "A. Landesman and D. Litt, `Canonical representations of surface groups`, Annals of Math, 199 (2) 2024, https://doi.org/10.4007/annals.2024.199.2.6 (arXiv:2205.15352). Theorem 1.2.1."
+notes = """
+Stated against Tau Ceti's punctured surfaces and mapping class actions. The surface Σ_{g,n} is the
+carrier X ∖ P of a Tau Ceti `PuncturedSurface X` whose compact oriented surface X has no boundary,
+with any finite set P of punctures; the genus g is Tau Ceti's `surfaceGenus X`, half the dimension
+of H₁(X; ℚ). Mod_{g,n} is `S.orientationPreservingCarrierMappingClasses`, the orientation-preserving
+mapping classes of X ∖ P, acting on conjugacy classes of representations
+π₁(X ∖ P, x) → GL_r(ℂ) through the outer action of mapping classes on the fundamental group. A
+representation is MCG-finite when the orbit of its conjugacy class is finite. The outer action needs
+X ∖ P path-connected, which is a hypothesis (true for every punctured surface). The conclusion is
+that the image of ρ is finite when r < √(g + 1).
+"""
