@@ -1,0 +1,23 @@
+id = "annals_anosov_flows_exponentially_mixing"
+title = "Smooth mixing Anosov flows in dimension three are exponentially mixing"
+group = "formalization-evaluation"
+status = "draft"
+visible = true
+statement_revision = 1
+tags = ["annals"]
+module = "LeanEval.Dynamics.TsujiiZhang"
+holes = ["TsujiiZhang.exponentially_mixing"]
+supported_configurations = ["latest"]
+submitter = "Kim Morrison"
+source = "M. Tsujii and Z. Zhang, `Smooth mixing Anosov flows in dimension three are exponentially mixing`, Annals of Math, 197 (1) 2023, 65–158, https://doi.org/10.4007/annals.2023.197.1.2 (arXiv:2006.04293). Theorem 1.1."
+notes = """
+Stated against Tau Ceti's Anosov flows and equilibrium states. M is a compact smooth manifold
+without boundary modelled on `EuclideanSpace ℝ (Fin 3)`, with a smooth Riemannian metric whose
+path-length distance is the extended distance of M (`IsRiemannianManifold`), and its Borel
+σ-algebra. The flow g is jointly C^∞ and Anosov (Tau Ceti's `IsAnosovFlow`), and topologically
+mixing (defined inline: g^t U meets V for all large t). For every Hölder potential F (Mathlib's
+`MemHolder` for the Riemannian distance) and every equilibrium state ν of F (Tau Ceti's
+`Flow.IsFlowEquilibriumState`), g is exponentially mixing for ν, defined inline as in §1.1 of the
+paper: for each Hölder exponent β ∈ (0, 1] there is κ > 0 such that for all β-Hölder A, B there is
+C with |∫ A ∘ g^t · B dν − ∫ A dν ∫ B dν| < C e^{−κt} for all t > 0.
+"""
