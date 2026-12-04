@@ -1,0 +1,22 @@
+id = "annals_nonlinear_fourier_pointwise_convergence"
+title = "Pointwise convergence of the non-linear Fourier transform"
+group = "formalization-evaluation"
+status = "draft"
+visible = true
+statement_revision = 1
+tags = ["annals"]
+module = "LeanEval.Analysis.ODE.PoltoratskiNonlinearFourier"
+holes = ["Poltoratski.pointwise_convergence"]
+supported_configurations = ["latest"]
+submitter = "Kim Morrison"
+source = "A. Poltoratski, `Pointwise convergence of the non-linear Fourier transform`, Annals of Math, 199 (2) 2024, 741–793, https://doi.org/10.4007/annals.2024.199.2.4 (arXiv:2103.13349). Theorem 1."
+notes = """
+Stated against Tau Ceti's SU(1,1) scattering theory of the Dirac system. For a real potential
+f with f ∈ L²(0, ∞) (Mathlib's `MemLp f 2 (volume.restrict (Set.Ioi 0))`), the scattering
+functions a(t, z), b(t, z) are the lower entries of the matrix G(t, z) solving
+G_t = [[0, e^{-2izt} f(t)], [e^{2izt} f(t), 0]] G, G(0, z) = 1 (equation (5.3) of the paper;
+Tau Ceti's `diracScatteringA`, `diracScatteringB`). The truncated transform is
+f⌃_T(x) = b(T, x)/a(T, x) (`diracScatteringRho`), and f⌃ on ℝ is the nontangential boundary
+function of b(∞, ·)/a(∞, ·) on the upper half-plane (`diracNonlinearFourierBoundary`). The
+problem asks that f⌃_T(x) → f⌃(x) as T → ∞ for almost every real x.
+"""
