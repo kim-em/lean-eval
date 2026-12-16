@@ -19,6 +19,7 @@ Haar measure.
 
 open MeasureTheory
 
+set_option linter.deprecated false in
 /-- **Riesz brothers' theorem.** Let `μ` be a complex Borel measure on
 the unit circle such that `∫ z^n dμ = 0` for every `n ≥ 1`. Then `μ` is
 absolutely continuous with respect to Haar measure. The usual density

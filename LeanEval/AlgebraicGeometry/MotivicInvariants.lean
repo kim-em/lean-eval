@@ -26,9 +26,9 @@ noncomputable section
 
 section Mathlib
 
-namespace AlgebraicGeometry.Scheme
+namespace MotivicInvariants
 
-open CategoryTheory
+open CategoryTheory AlgebraicGeometry Scheme
 
 /-- A birational map between irreducible schemes `X` and `Y`. Consists of a pair of dominant
 mutually inverse rational maps `hom : X ⤏ Y` and `inv : Y ⤏ X`. -/
@@ -51,7 +51,7 @@ namespace BirationalMap
 variable {X Y Z : Scheme.{u}} [IrreducibleSpace X] [IrreducibleSpace Y] [IrreducibleSpace Z]
 
 @[ext]
-lemma ext (f g : X.BirationalMap Y) (e : f.hom = g.hom) : f = g := by
+lemma ext (f g : BirationalMap X Y) (e : f.hom = g.hom) : f = g := by
   suffices f.inv = g.inv by grind [BirationalMap]
   calc
     f.inv = f.inv.comp (g.hom.comp g.inv) := by grind
@@ -60,38 +60,38 @@ lemma ext (f g : X.BirationalMap Y) (e : f.hom = g.hom) : f = g := by
 variable (X) in
 /-- The identity birational map on `X`. -/
 @[simps]
-def refl : X.BirationalMap X where
+def refl : BirationalMap X X where
   hom := RationalMap.id X
   inv := RationalMap.id X
 
 /-- The inverse of a birational map. -/
 @[simps]
-def symm (f : X.BirationalMap Y) : Y.BirationalMap X where
+def symm (f : BirationalMap X Y) : BirationalMap Y X where
   hom := f.inv
   inv := f.hom
 
 /-- The composition of two birational maps. -/
 @[simps]
-noncomputable def trans (f : X.BirationalMap Y) (g : Y.BirationalMap Z) :
+noncomputable def trans (f : BirationalMap X Y) (g : BirationalMap Y Z) :
     BirationalMap X Z where
   hom := f.hom.comp g.hom
   inv := g.inv.comp f.inv
 
-theorem refl_trans (f : X.BirationalMap Y) : (refl X).trans f = f := by
+theorem refl_trans (f : BirationalMap X Y) : (refl X).trans f = f := by
   ext; simp
 
-theorem trans_refl (f : X.BirationalMap Y) : f.trans (refl Y) = f := by
+theorem trans_refl (f : BirationalMap X Y) : f.trans (refl Y) = f := by
   ext; simp
 
-theorem symm_trans_self_id (f : X.BirationalMap Y) : f.symm.trans f = refl Y := by
+theorem symm_trans_self_id (f : BirationalMap X Y) : f.symm.trans f = refl Y := by
   ext; simp
 
 theorem trans_assoc {W : Scheme.{u}} [IrreducibleSpace W]
-    (f : X.BirationalMap Y) (g : Y.BirationalMap Z) (h : Z.BirationalMap W) :
+    (f : BirationalMap X Y) (g : BirationalMap Y Z) (h : BirationalMap Z W) :
     (f.trans g).trans h = f.trans (g.trans h) := by
   ext; simp only [BirationalMap.trans_hom, f.hom.comp_assoc]
 
-noncomputable instance : Group (X.BirationalMap X) where
+noncomputable instance : Group (BirationalMap X X) where
   one := refl X
   inv := symm
   mul := trans
@@ -103,7 +103,7 @@ noncomputable instance : Group (X.BirationalMap X) where
 /-- A birational map between irreducible schemes `X` and `Y` over a base scheme `S`: a
 `BirationalMap` whose underlying forward rational map is an `S`-map.
 The inverse is then automatically an `S`-map too; see `inv_compHom` below. -/
-class IsOver (S : Scheme.{u}) [X.Over S] [Y.Over S] (f : X.BirationalMap Y) : Prop where
+class IsOver (S : Scheme.{u}) [X.Over S] [Y.Over S] (f : BirationalMap X Y) : Prop where
   /-- The forward rational map commutes with the structure maps to the base. -/
   over : f.hom.compHom (Y ↘ S) = (X ↘ S).toRationalMap
 
@@ -131,11 +131,12 @@ instance isDominant_toPartialMap_hom (f : X.PartialIso Y) : IsDominant f.toParti
 
 @[simp]
 lemma Opens.morphismRestrict_ι {X : Scheme.{u}} (U : X.Opens) :
-    U.ι ∣_ U = Scheme.homOfLE _ U.ι_preimage_self.le ≫ (⊤ : Opens U).ι := by
-  simp [← cancel_mono U.ι]
+    U.ι ∣_ U = Scheme.homOfLE _ U.ι_preimage_self.le ≫ (⊤ : Opens U).ι :=
+  (cancel_mono U.ι).mp (by simp)
 
 set_option backward.isDefEq.respectTransparency.types false in
-lemma PartialIso.toPartialMap_comp_symm [PreirreducibleSpace X] [Nonempty Y] (f : X.PartialIso Y) :
+lemma PartialIso.toPartialMap_comp_symm [PreirreducibleSpace X] [Nonempty Y]
+    (f : X.PartialIso Y) :
     f.toPartialMap.comp f.symm.toPartialMap =
       (PartialMap.id X).restrict f.source f.dense_source le_top := by
   ext1
@@ -145,11 +146,13 @@ lemma PartialIso.toPartialMap_comp_symm [PreirreducibleSpace X] [Nonempty Y] (f 
       (f.iso.hom ≫ f.target.ι) ∣_ f.target ≫ f.iso.inv ≫ f.source.ι = _
     simp_rw [morphismRestrict_comp, Opens.morphismRestrict_ι, homOfLE_ι,
       morphismRestrict_ι, Category.assoc, Iso.hom_inv_id_assoc, Hom.isoImage_inv_ι, isoOfEq_hom,
-      PartialMap.restrict_hom, PartialMap.id_domain, PartialMap.id_hom, topIso_hom, homOfLE_ι]
+      PartialMap.restrict_hom, PartialMap.id_domain, PartialMap.id_hom, topIso_hom,
+      homOfLE_ι]
     exact (X.homOfLE_ι _).symm
 
 set_option backward.isDefEq.respectTransparency.types false in
-lemma PartialIso.symm_toPartialMap_comp [Nonempty X] [PreirreducibleSpace Y] (f : X.PartialIso Y) :
+lemma PartialIso.symm_toPartialMap_comp [Nonempty X] [PreirreducibleSpace Y]
+    (f : X.PartialIso Y) :
     f.symm.toPartialMap.comp f.toPartialMap =
       (PartialMap.id Y).restrict f.target f.dense_target le_top := by
   ext1
@@ -159,7 +162,8 @@ lemma PartialIso.symm_toPartialMap_comp [Nonempty X] [PreirreducibleSpace Y] (f 
       (f.iso.inv ≫ f.source.ι) ∣_ f.source ≫ f.iso.hom ≫ f.target.ι = _
     simp_rw [morphismRestrict_comp, Opens.morphismRestrict_ι, homOfLE_ι,
       morphismRestrict_ι, Category.assoc, Iso.inv_hom_id_assoc, Hom.isoImage_inv_ι, isoOfEq_hom,
-      PartialMap.restrict_hom, PartialMap.id_domain, PartialMap.id_hom, topIso_hom, homOfLE_ι]
+      PartialMap.restrict_hom, PartialMap.id_domain, PartialMap.id_hom, topIso_hom,
+      homOfLE_ι]
     exact (Y.homOfLE_ι _).symm
 
 variable [IrreducibleSpace X] [IrreducibleSpace Y]
@@ -167,7 +171,7 @@ variable [IrreducibleSpace X] [IrreducibleSpace Y]
 variable (X) in
 /-- The subgroup of the group of birational self-maps of `X` consisting of those maps
 that are defined over the base scheme `S`. -/
-def birationalAutOver (S : Scheme.{u}) [X.Over S] : Subgroup (X.BirationalMap X) where
+def birationalAutOver (S : Scheme.{u}) [X.Over S] : Subgroup (BirationalMap X X) where
   carrier := { f | f.IsOver S }
   one_mem' := ⟨by exact RationalMap.id_compHom _⟩
   mul_mem' {f g} hf hg := ⟨by
@@ -177,11 +181,11 @@ def birationalAutOver (S : Scheme.{u}) [X.Over S] : Subgroup (X.BirationalMap X)
   inv_mem' {f} hf := ⟨f.inv_compHom S hf⟩
 
 instance (S : Scheme.{u}) [X.Over S] (f : birationalAutOver X S) :
-    (f : X.BirationalMap X).IsOver S := f.2
+    (f : BirationalMap X X).IsOver S := f.2
 
 /-- A partial isomorphism gives rise to a birational map. -/
 @[simps]
-def PartialIso.toBirationalMap (f : X.PartialIso Y) : X.BirationalMap Y where
+def PartialIso.toBirationalMap (f : X.PartialIso Y) : BirationalMap X Y where
   hom := f.toRationalMap
   inv := f.symm.toRationalMap
   hom_comp_inv_id := by
@@ -193,7 +197,7 @@ def PartialIso.toBirationalMap (f : X.PartialIso Y) : X.BirationalMap Y where
       PartialIso.symm_toPartialMap_comp]
     apply PartialMap.restrict_equiv
 
-end AlgebraicGeometry.Scheme
+end MotivicInvariants
 
 end Mathlib
 
@@ -239,19 +243,19 @@ structure PseudoRegularization {X : Scheme} [Variety 𝕜 X] (φ : BirationalMap
   γ : PartialIso X' X'
   [isOver_γ : γ.IsOver (X' ↘ (Spec (.of 𝕜))) (X' ↘ (Spec (.of 𝕜)))]
   isPseudoIso : γ.IsPseudoIso
-  cond : φ = (α.trans γ.toBirationalMap).trans α.symm
+  cond : φ = (α.trans (PartialIso.toBirationalMap γ)).trans α.symm
 
 /-- Definition 4.1: A birational automorphism `φ` is pseudo-regularizable if
 `φ = α⁻¹ ∘ γ ∘ α`, where
 - `α : X ⤏ X'` is a birational map (we do not assume `X'` is smooth nor projective);
 - `γ : X' ⤏ X'` is a pseudo-automorphism, namely an isomorphism in codimension one. -/
-abbrev _root_.AlgebraicGeometry.Scheme.BirationalMap.IsPseudoRegularizable
+abbrev BirationalMap.IsPseudoRegularizable
     {X : Scheme} [Variety 𝕜 X] (φ : BirationalMap X X) : Prop :=
   Nonempty (PseudoRegularization 𝕜 φ)
 
 /-- The Cremona group `Crₙ(𝕜)` over a field `𝕜`, defined as the group of birational
 automorphisms of affine `n`-space over `𝕜`. -/
-abbrev Cr (n : ℕ) : Type := 𝔸(Fin n; Spec (.of 𝕜)).birationalAutOver (Spec (.of 𝕜))
+abbrev Cr (n : ℕ) : Type := birationalAutOver 𝔸(Fin n; Spec (.of 𝕜)) (Spec (.of 𝕜))
 
 /-- The statement that `Crₙ(𝕜)` is generated by pseudo-regularizable elements. -/
 abbrev GenByPseudoRegularizable (n : ℕ) : Prop :=

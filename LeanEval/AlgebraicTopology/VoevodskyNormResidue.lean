@@ -1,6 +1,6 @@
 import Mathlib.FieldTheory.Galois.Abelian
 import Mathlib.LinearAlgebra.TensorPower.Basic
-import TauCeti.FieldTheory.GaloisCohomology.Kummer
+import TauCeti.FieldTheory.GaloisCohomology.EquivariantKummer
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
 import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
 import EvalTools.Markers
