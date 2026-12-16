@@ -18,11 +18,11 @@ class PrepareToolchainTests(unittest.TestCase):
     def test_published_configurations_have_matching_dependency_pins(self):
         default, profiles = MODULE.configurations(ROOT)
         self.assertEqual(default, "latest")
-        self.assertEqual(set(profiles), {"leanprover/lean4:v4.37.0-rc2", "leanprover/lean4:v4.36.0", "leanprover/lean4:v4.35.0", "latest", "stacks"})
+        self.assertEqual(set(profiles), {"leanprover/lean4:v4.37.0", "leanprover/lean4:v4.36.0", "latest"})
         registry = json.loads((ROOT / "supported-toolchains.json").read_text())
-        self.assertEqual(registry["rc"], "leanprover/lean4:v4.37.0-rc2")
-        self.assertEqual(registry["stable"], "leanprover/lean4:v4.36.0")
-        self.assertEqual(registry["previous-stable"], "leanprover/lean4:v4.35.0")
+        self.assertEqual(registry["rc"], "leanprover/lean4:v4.37.0")
+        self.assertEqual(registry["stable"], "leanprover/lean4:v4.37.0")
+        self.assertEqual(registry["previous-stable"], "leanprover/lean4:v4.36.0")
         for name in MODULE.FILES:
             self.assertEqual((profiles["latest"] / name).read_bytes(),
                              (profiles[registry["rc"]] / name).read_bytes())
