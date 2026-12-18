@@ -518,3 +518,7 @@ There is also an end-to-end workflow self-check:
 ```bash
 lake exe lean-eval check-eval-workflow
 ```
+
+## Acknowledgements
+
+Submissions to LeanEval are evaluated on compute provided by the Beneficial AI Foundation and the Lean FRO.
