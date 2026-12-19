@@ -8,7 +8,7 @@ tags = []
 module = "LeanEval.Combinatorics.DiamondSaturation"
 holes = ["ivan_jaffe_diamond_saturation"]
 submitter = "Himanshu Gupta"
-source = "M.-R. Ivan and S. Jaffe, The Exact Saturation Number for the Diamond, arXiv:2604.06521 (2026). Earlier bounds: R. R. Martin, H. C. Smith and S. Walker, Improved bounds for induced poset saturation, arXiv:1908.01108 (sqrt n); M.-R. Ivan and S. Jaffe, The Saturation Number for the Diamond is Linear, arXiv:2507.05122 ((n+1)/5). The problem goes back to Ferrara et al. (2017)."
+source = "M.-R. Ivan and S. Jaffe, The Exact Saturation Number for the Diamond, arXiv:2604.06521 (2026). Earlier bounds: R. R. Martin, H. C. Smith and S. Walker, Improved bounds for induced poset saturation, arXiv:1908.01108 (sqrt n); M.-R. Ivan and S. Jaffe, The Saturation Number for the Diamond is Linear, Bull. London Math. Soc. 58 (2026), e70305, arXiv:2507.05122 ((n+1)/5). Induced poset saturation was introduced by M. Ferrara, B. Kay, L. Kramer, R. R. Martin, B. Reiniger, H. C. Smith and E. Sullivan, The saturation number of induced subposets of the Boolean lattice, Discrete Math. 340 (2017), 2479–2487."
 notes = """
 Pure Mathlib statement. A family F of subsets of [n] (modelled as Finset (Finset (Fin n))) is diamond-saturated if it contains no induced copy of the diamond D₂ (four sets a ⊂ b, a ⊂ c, b ⊂ d, c ⊂ d with b, c incomparable) but F ∪ {S} contains one for every S ∉ F. satDiam n is the least size of such a family (sInf over the achievable sizes). The statement is for every n, including n = 0, 1, 2, where the only saturated families are small and the claim can be checked by hand.
 """
