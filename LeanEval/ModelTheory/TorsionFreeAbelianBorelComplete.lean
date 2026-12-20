@@ -24,8 +24,8 @@ complete*, Ann. of Math. 199 (3) (2024), 1177–1224, https://doi.org/10.4007/an
 * `TFAB_ω` is `tfabClass` below: the configurations whose decoded identity, inverse and
   multiplication satisfy the axioms of groups (associativity, left identity, left inverse), of
   commutativity, and of torsion-freeness (`xⁿ = e → x = e` for each `n ≥ 1`). The operations are
-  read off the configuration as plain functions `ℕ → ℕ`, so that `ℕ`'s own arithmetic plays no
-  role.
+  read off the configuration as an element `e : ℕ` and plain functions `ℕ → ℕ` and
+  `ℕ → ℕ → ℕ`, so that `ℕ`'s own arithmetic plays no role.
 * `Graph_ω` is Tau Ceti's `TauCeti.RelationalConfiguration.graphClass`: the configurations of
   the language of graphs on `ℕ` whose adjacency relation is symmetric and irreflexive, with the
   product topology. Isomorphism is `TauCeti.RelationalConfiguration.isoSetoid`.
