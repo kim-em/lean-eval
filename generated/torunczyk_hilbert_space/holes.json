@@ -1,0 +1,12 @@
+{
+  "id": "torunczyk_hilbert_space",
+  "module": "LeanEval.Topology.TorunczykHilbertSpace",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.torunczyk_hilbert_space",
+      "basename": "torunczyk_hilbert_space",
+      "kind": "theorem",
+      "body": "/-- **Toru\u0144czyk's characterization of separable Hilbert space.** Every Polish\nabsolute retract with the discrete countable Hilbert-cubes property is\nhomeomorphic to $\\ell^2(\\mathbb{N}, \\mathbb{R})$. -/\ntheorem torunczyk_hilbert_space (X : Type) [TopologicalSpace X] [PolishSpace X]\n    (hAR : TorunczykHilbertSpace.IsAbsoluteRetract X)\n    (hdisc : TorunczykHilbertSpace.HasDiscreteCubes X) :\n    Nonempty (X \u2243\u209c TorunczykHilbertSpace.Ell2Real) := by\n  sorry"
+    }
+  ]
+}

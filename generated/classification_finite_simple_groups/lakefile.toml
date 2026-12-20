@@ -24,12 +24,12 @@ rev = "c496df0d9beea9deaeabcea8492605f9a0a2313b"
 [[require]]
 name = "TauCeti"
 git = "https://github.com/TauCetiProject/TauCeti"
-rev = "0be4294580a29a23dc04f8d6dc5c80ba83a11ea5"
+rev = "8da081f38942c3b2b4930ac863f772106d6ef9d8"
 
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
-rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
 
 [[lean_lib]]
 name = "Challenge"

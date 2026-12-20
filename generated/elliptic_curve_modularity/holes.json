@@ -1,0 +1,12 @@
+{
+  "id": "elliptic_curve_modularity",
+  "module": "LeanEval.NumberTheory.EllipticCurveModularity",
+  "holes": [
+    {
+      "name": "LeanEval.NumberTheory.elliptic_curve_modularity",
+      "basename": "elliptic_curve_modularity",
+      "kind": "theorem",
+      "body": "/-- **The modularity theorem for elliptic curves over $\\mathbb{Q}$\n(Wiles; Taylor\u2013Wiles; Breuil\u2013Conrad\u2013Diamond\u2013Taylor 2001).** Every elliptic curve\n$E$ over $\\mathbb{Q}$ has Hasse\u2013Weil $L$-function coefficients equal to the\n$q$-expansion coefficients of a weight-$2$ cuspidal newform of some positive\nlevel $N$ with trivial nebentypus. -/\ntheorem elliptic_curve_modularity (E : WeierstrassCurve \u211a) [E.IsElliptic] :\n    \u2203 (N : \u2115) (_ : NeZero N) (f : HeckeRing.GL2.Newform N 2),\n      f.\u03c7 = 1 \u2227\n      \u2200 n : \u2115, (qExpansion 1 f.toCuspForm).coeff n =\n        (E.LFunction n : \u2102) := by\n  sorry"
+    }
+  ]
+}

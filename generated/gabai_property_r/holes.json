@@ -1,0 +1,12 @@
+{
+  "id": "gabai_property_r",
+  "module": "LeanEval.Topology.GabaiPropertyR",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.gabai_property_r",
+      "basename": "gabai_property_r",
+      "kind": "theorem",
+      "body": "/-- **Gabai's Property R theorem.** Every smooth knot in $S^3$ that is not\nsmoothly ambient isotopic to the unknot has Property R (no longitudinal\n$0$-surgery on it is homeomorphic to $S^1 \\times S^2$). -/\ntheorem gabai_property_r\n    (K : TauCeti.SmoothCircleEmbedding (\ud835\udce1 3) (sphere (0 : EuclideanSpace \u211d (Fin 4)) 1))\n    (hK : \u00ac TauCeti.SmoothEmbedding.SmoothAmbientIsotopic K TauCeti.unknot) :\n    TauCeti.HasPropertyR\n      (TauCeti.isZero_reducedSingularHomologyFunctor_one_sphere_euclideanSpace_fin_four\n        (ModuleCat.of \u2124 \u2124))\n      (TauCeti.isZero_reducedSingularHomologyFunctor_two_sphere_euclideanSpace_fin_four\n        (ModuleCat.of \u2124 \u2124))\n      K := by\n  sorry"
+    }
+  ]
+}

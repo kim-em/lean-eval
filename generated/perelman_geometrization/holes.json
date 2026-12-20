@@ -1,0 +1,12 @@
+{
+  "id": "perelman_geometrization",
+  "module": "LeanEval.Topology.PerelmanGeometrization",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.perelman_geometrization",
+      "basename": "perelman_geometrization",
+      "kind": "theorem",
+      "body": "/-- **Perelman's geometrization theorem (Thurston's geometrization conjecture).**\nEvery closed orientable irreducible smooth $3$-manifold admits a finite\ndecomposition along pairwise disjoint locally flat incompressible tori into\nSeifert-fibred and finite-volume hyperbolic pieces. -/\ntheorem perelman_geometrization\n    (M : Type) [MetricSpace M] [ChartedSpace (EuclideanSpace \u211d (Fin 3)) M]\n    [IsManifold (\ud835\udce1 3) \u221e M] [CompactSpace M] [ConnectedSpace M]\n    [TauCeti.Orientable (\ud835\udce1 3) M] (hM : TauCeti.IsSphereBoundsBall M) :\n    \u2203 (n : \u2115) (T : Fin n \u2192 C(Circle \u00d7 Circle, M)),\n      TauCeti.IsGeometricTorusDecomposition T := by\n  sorry"
+    }
+  ]
+}

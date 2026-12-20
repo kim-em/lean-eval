@@ -1,0 +1,12 @@
+{
+  "id": "woodin_constructible_reals_determinacy",
+  "module": "LeanEval.SetTheory.WoodinConstructibleRealsDeterminacy",
+  "holes": [
+    {
+      "name": "LeanEval.SetTheory.woodin_constructible_reals_determinacy",
+      "basename": "woodin_constructible_reals_determinacy",
+      "kind": "theorem",
+      "body": "/-- **Woodin's $\\mathrm{AD}^{L(\\mathbb{R})}$ theorem.** If there exist a\nstrictly increasing $\\omega$-sequence of Woodin cardinals\n$\\delta_0 < \\delta_1 < \\cdots$ and a measurable cardinal $\\kappa$ with\n$\\sup_{n \\in \\mathbb{N}} \\delta_n < \\kappa$, then $L(\\mathbb{R})$ satisfies the\nAxiom of Determinacy: every subset $A \\subseteq \\mathbb{N}^{\\mathbb{N}}$ in\n$L(\\mathbb{R})$ is determined (via a winning strategy in $L(\\mathbb{R})$, since\n$\\mathbb{N}^{<\\omega} \\to \\mathbb{N}$ lies in $L(\\mathbb{R})$). -/\ntheorem woodin_constructible_reals_determinacy\n    {\u03b4 : \u2115 \u2192 Cardinal.{u}} {\u03ba : Cardinal.{u}}\n    (hmono : StrictMono \u03b4)\n    (hwoodin : \u2200 n : \u2115, WoodinConstructibleRealsDeterminacy.IsWoodinCardinal (\u03b4 n))\n    (hlt : (\u2a06 n : \u2115, \u03b4 n) < \u03ba)\n    (h\u03ba : WoodinConstructibleRealsDeterminacy.IsMeasurableCardinal \u03ba)\n    (A : Set (\u2115 \u2192 \u2115))\n    (hA : WoodinConstructibleRealsDeterminacy.encodeRealSet.{u} A \u2208\n      WoodinConstructibleRealsDeterminacy.constructibleReals.{u}) :\n    (\u2203 \u03c3 : List \u2115 \u2192 \u2115,\n      WoodinConstructibleRealsDeterminacy.encodeStrategy.{u} \u03c3 \u2208\n        WoodinConstructibleRealsDeterminacy.constructibleReals.{u} \u2227\n      \u2200 \u03c4 : List \u2115 \u2192 \u2115, WoodinConstructibleRealsDeterminacy.strategicPlay \u03c3 \u03c4 \u2208 A) \u2228\n    (\u2203 \u03c4 : List \u2115 \u2192 \u2115,\n      WoodinConstructibleRealsDeterminacy.encodeStrategy.{u} \u03c4 \u2208\n        WoodinConstructibleRealsDeterminacy.constructibleReals.{u} \u2227\n      \u2200 \u03c3 : List \u2115 \u2192 \u2115, WoodinConstructibleRealsDeterminacy.strategicPlay \u03c3 \u03c4 \u2209 A) := by\n  sorry"
+    }
+  ]
+}

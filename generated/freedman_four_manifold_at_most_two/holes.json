@@ -1,0 +1,12 @@
+{
+  "id": "freedman_four_manifold_at_most_two",
+  "module": "LeanEval.Topology.FreedmanFourManifoldAtMostTwo",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.freedman_four_manifold_at_most_two",
+      "basename": "freedman_four_manifold_at_most_two",
+      "kind": "theorem",
+      "body": "/-- **Freedman's at-most-two homeomorphism types theorem.** Given any three\nclosed simply connected oriented topological $4$-manifolds with pairwise\nisometric integral intersection forms, at least two of them are homeomorphic. -/\ntheorem freedman_four_manifold_at_most_two\n    {M\u2081 M\u2082 M\u2083 : Type}\n    [TopologicalSpace M\u2081] [T2Space M\u2081] [CompactSpace M\u2081] [SimplyConnectedSpace M\u2081]\n    [ChartedSpace (EuclideanSpace \u211d (Fin 4)) M\u2081]\n    [TopologicalSpace M\u2082] [T2Space M\u2082] [CompactSpace M\u2082] [SimplyConnectedSpace M\u2082]\n    [ChartedSpace (EuclideanSpace \u211d (Fin 4)) M\u2082]\n    [TopologicalSpace M\u2083] [T2Space M\u2083] [CompactSpace M\u2083] [SimplyConnectedSpace M\u2083]\n    [ChartedSpace (EuclideanSpace \u211d (Fin 4)) M\u2083]\n    (o\u2081 : TauCeti.HomologicalOrientation M\u2081 (EuclideanSpace \u211d (Fin 4)) 4)\n    (o\u2082 : TauCeti.HomologicalOrientation M\u2082 (EuclideanSpace \u211d (Fin 4)) 4)\n    (o\u2083 : TauCeti.HomologicalOrientation M\u2083 (EuclideanSpace \u211d (Fin 4)) 4)\n    (h\u2081\u2082 : Nonempty\n      ((FreedmanFourManifoldAtMostTwo.intersectionForm o\u2081).IsometryEquiv\n        (FreedmanFourManifoldAtMostTwo.intersectionForm o\u2082)))\n    (h\u2081\u2083 : Nonempty\n      ((FreedmanFourManifoldAtMostTwo.intersectionForm o\u2081).IsometryEquiv\n        (FreedmanFourManifoldAtMostTwo.intersectionForm o\u2083))) :\n    Nonempty (M\u2081 \u2243\u209c M\u2082) \u2228 Nonempty (M\u2081 \u2243\u209c M\u2083) \u2228 Nonempty (M\u2082 \u2243\u209c M\u2083) := by\n  sorry"
+    }
+  ]
+}

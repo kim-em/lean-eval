@@ -1,0 +1,17 @@
+id = "connes_injective_iff_afd"
+title = "Connes's equivalence of injectivity and hyperfiniteness for von Neumann algebras"
+group = "formalization-evaluation"
+status = "draft"
+visible = true
+statement_revision = 1
+tags = []
+module = "LeanEval.Analysis.ConnesInjective"
+holes = ["connes_injective_iff_afd"]
+submitter = "Edward Lockhart"
+source = "A. Connes, Classification of injective factors. Cases II_1, II_infinity, III_lambda, lambda != 1, Ann. of Math. (2) 104 (1976), no. 1, 73–115, Theorem 6 and Corollary 7; J. Tomiyama, On the projection of norm one in W*-algebras, Proc. Japan Acad. 33 (1957), 608–612."
+notes = """
+A von Neumann algebra M on a separable complex Hilbert space H admits a contractive linear projection E : B(H) -> B(H) onto M (which by Tomiyama's theorem is equivalent to injectivity / existence of a conditional expectation from B(H) onto M) if and only if M is approximately finite-dimensional (generated via the double commutant by an increasing sequence of finite-dimensional unital *-subalgebras of B(H)). Stated with zero custom definitions on top of Mathlib.
+"""
+informal_solution = """
+For AFD => injective, average Ad(u) over the compact unitary group of each finite-dimensional *-subalgebra F_n to obtain a norm-one projection of B(H) onto the commutant F_n'; a pointwise ultraweak cluster point of these projections along a free ultrafilter is a norm-one projection of B(H) onto the intersection of the F_n', which is M'. Hence M' is injective, and so is M = M'' (injectivity passes to commutants; Tomiyama, Arveson). For injective => AFD on a separable Hilbert space (Connes 1976), reduce via direct integral decomposition into factors, then via Takesaki's crossed-product duality for type III factors and tensor-product structure for type II_infinity to the crucial case of a separable injective II_1 factor N: composing the trace of N with a conditional expectation B(L^2(N)) -> N (Tomiyama) gives a hypertrace, from which Connes's noncommutative Day-Namioka/Følner argument produces approximate matrix subalgebras, shows N has property Gamma and is McDuff (N = N tensor R), and builds an exhausting tower of finite-dimensional *-subalgebras.
+"""

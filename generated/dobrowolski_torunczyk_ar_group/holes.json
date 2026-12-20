@@ -1,0 +1,12 @@
+{
+  "id": "dobrowolski_torunczyk_ar_group",
+  "module": "LeanEval.Topology.DobrowolskiTorunczykArGroup",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.dobrowolski_torunczyk_ar_group",
+      "basename": "dobrowolski_torunczyk_ar_group",
+      "kind": "theorem",
+      "body": "/-- **Dobrowolski\u2013Toru\u0144czyk theorem on Polish AR topological groups.** Every\nnon-locally-compact Polish topological group that is an absolute retract for\nmetrizable spaces is homeomorphic to $\\ell^2(\\mathbb{N}, \\mathbb{R})$. -/\ntheorem dobrowolski_torunczyk_ar_group\n    (G : Type) [Group G] [TopologicalSpace G] [IsTopologicalGroup G] [PolishSpace G]\n    (hAR : DobrowolskiTorunczykArGroup.IsAbsoluteRetract G)\n    (hnlc : \u00ac LocallyCompactSpace G) :\n    Nonempty (G \u2243\u209c DobrowolskiTorunczykArGroup.Ell2Real) := by\n  sorry"
+    }
+  ]
+}
