@@ -1,0 +1,12 @@
+{
+  "id": "annals_birkhoff_poritsky_centrally_symmetric",
+  "module": "LeanEval.Dynamics.BirkhoffPoritsky",
+  "holes": [
+    {
+      "name": "BirkhoffPoritsky.birkhoff_poritsky_centrally_symmetric",
+      "basename": "birkhoff_poritsky_centrally_symmetric",
+      "kind": "theorem",
+      "body": "/-- **Bialy\u2013Mironov, Theorem 1.1.** A centrally symmetric `C\u00b2` billiard table of positive\ncurvature, whose billiard map has an invariant curve `\u03b1 = {v = \u03c8\u2080(s)}` of rotation number `1/4`\nconsisting of `4`-periodic orbits such that the domain between `\u03b1` and the boundary\n`{\u03b4 = 0} = {v = 1}` is foliated by invariant curves, is an ellipse. -/\ntheorem birkhoff_poritsky_centrally_symmetric {o : Orientation \u211d E (Fin 2)}\n    (\u03c7 : StrictConvexBilliardTable o) (h\u03c7 : ContDiff \u211d 2 \u03c7)\n    (h\u03ba : \u2200 s, deriv (deriv \u03c7) s \u2260 0)\n    (hsymm : IsCentrallySymmetric (range \u03c7))\n    (\u03c8\u2080 : \u211d \u2192 \u211d) (h\u03b1 : \u03c7.IsInvariantGraph \u03c8\u2080) (h\u03c1 : h\u03b1.rotationNumber h\u03c7 = 1 / 4)\n    (hper : \u2200 s, \u2203 k : \u2124, \u03c7.nextCollision^[4] (s, \u03c8\u2080 s) = (s + k * \u03c7.period, \u03c8\u2080 s))\n    (hfol : \u2203 F : Set (\u211d \u2192 \u211d),\n      (\u2200 \u03c8 \u2208 F, \u03c7.IsInvariantGraph \u03c8 \u2227 \u2200 s, \u03c8\u2080 s < \u03c8 s) \u2227\n      (\u2200 s v, \u03c8\u2080 s < v \u2192 v < 1 \u2192 \u2203 \u03c8 \u2208 F, \u03c8 s = v) \u2227\n      (\u2200 \u03c8 \u2208 F, \u2200 \u03c8' \u2208 F, \u2200 s, \u03c8 s = \u03c8' s \u2192 \u03c8 = \u03c8')) :\n    IsEllipse (range \u03c7) := by\n  sorry"
+    }
+  ]
+}

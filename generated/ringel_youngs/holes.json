@@ -1,0 +1,12 @@
+{
+  "id": "ringel_youngs",
+  "module": "LeanEval.GraphTheory.SurfaceEmbedding",
+  "holes": [
+    {
+      "name": "LeanEval.GraphTheory.ringel_youngs",
+      "basename": "ringel_youngs",
+      "kind": "theorem",
+      "body": "/-- The **Ringel\u2013Youngs theorem** (1968, formerly **Heawood conjecture**), which determines the\nchromatic number of every closed surface (except the sphere, which is later work of Appel and Haken\nin 1976). Allowing surfaces with boundaries (e.g. replacing `OrientableRel g 0` by\n`OrientableRel g n`) should not change the chromatic number.\n\nReferences:\nRingel, G. and Youngs, J. W. T. \"Solution of the Heawood Map-Coloring Problem.\"\nProc. Nat. Acad. Sci. USA 60, 438-445, 1968.\nhttps://en.wikipedia.org/wiki/Heawood_conjecture\nhttps://mathworld.wolfram.com/HeawoodConjecture.html -/\ntheorem ringel_youngs (g : \u2115+) :\n    let \u03b3 (n : \u211d) := Nat.floor ((7 + \u221a(48 * n + 1)) / 2)\n    iSupChromaticNumber (Quot (OrientableRel g 0)) = \u03b3 g \u2227\n    iSupChromaticNumber (Quot (NonOrientableRel g 0)) = if g = 2 then 6 else \u03b3 (g / 2) := by\n  sorry"
+    }
+  ]
+}

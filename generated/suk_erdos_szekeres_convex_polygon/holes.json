@@ -1,0 +1,12 @@
+{
+  "id": "suk_erdos_szekeres_convex_polygon",
+  "module": "LeanEval.ConvexGeometry.ErdosSzekeresConvexPolygon",
+  "holes": [
+    {
+      "name": "LeanEval.ConvexGeometry.ErdosSzekeresConvexPolygon.suk_erdos_szekeres_convex_polygon",
+      "basename": "suk_erdos_szekeres_convex_polygon",
+      "kind": "theorem",
+      "body": "/-- **Suk's theorem on the Erd\u0151s\u2013Szekeres convex polygon problem** (Theorem 1.1):\nthere exists `N\u2080 : \u2115` such that for all `n \u2265 N\u2080`, every finite set `P` of points in `\u211d\u00b2`\nin general position of cardinality at least `2 ^ (n + 6 * n ^ (2 / 3) * log\u2082 n)`\ncontains a subset `Q \u2286 P` of cardinality `n` in convex position. -/\ntheorem suk_erdos_szekeres_convex_polygon :\n    \u2203 N\u2080 : \u2115, \u2200 n : \u2115, N\u2080 \u2264 n \u2192\n      \u2200 P : Finset (EuclideanSpace \u211d (Fin 2)),\n        InGeneralPosition P \u2192\n        (2 : \u211d) ^ ((n : \u211d) + 6 * (n : \u211d) ^ ((2 : \u211d) / 3) * (Real.log (n : \u211d) / Real.log 2)) \u2264\n          (P.card : \u211d) \u2192\n        \u2203 Q \u2286 P, Q.card = n \u2227 InConvexPosition Q := by\n  sorry"
+    }
+  ]
+}

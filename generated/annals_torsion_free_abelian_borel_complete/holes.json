@@ -1,0 +1,12 @@
+{
+  "id": "annals_torsion_free_abelian_borel_complete",
+  "module": "LeanEval.ModelTheory.TorsionFreeAbelianBorelComplete",
+  "holes": [
+    {
+      "name": "PaoliniShelah.tfab_borelComplete",
+      "basename": "tfab_borelComplete",
+      "kind": "theorem",
+      "body": "/-- **Paolini\u2013Shelah, Main Theorem.** The class `TFAB_\u03c9` of torsion-free abelian groups with\ndomain `\u03c9` is Borel complete. In fact there is a continuous map `B` from the codes of countable\ngraphs on `\u2115` to `TFAB_\u03c9` such that `H\u2081 \u2245 H\u2082` if and only if `B(H\u2081) \u2245 B(H\u2082)`. -/\ntheorem tfab_borelComplete :\n    FunctionalConfiguration.BorelComplete tfabClass \u2227\n      \u2203 B : RelationalConfiguration.graphClass \u2192 tfabClass, Continuous B \u2227\n        \u2200 H\u2081 H\u2082 : RelationalConfiguration.graphClass,\n          RelationalConfiguration.isoSetoid Language.graph \u2115 H\u2081 H\u2082 \u2194\n            FunctionalConfiguration.isoSetoid Language.group \u2115 (B H\u2081) (B H\u2082) := by\n  sorry"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MongeAmpereLInfinity.theorem_1",
+    "MongeAmpereLInfinity.theorem_1_rescaled",
+    "MongeAmpereLInfinity.theorem_2",
+    "MongeAmpereLInfinity.theorem_4",
+    "MongeAmpereLInfinity.theorem_5",
+    "MongeAmpereLInfinity.theorem_6"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

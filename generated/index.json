@@ -169,6 +169,40 @@
     "generated_path": "generated/annals_algebraic_integers"
   },
   {
+    "id": "annals_anosov_flows_exponentially_mixing",
+    "title": "Smooth mixing Anosov flows in dimension three are exponentially mixing",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [
+      "annals"
+    ],
+    "submitter": "Kim Morrison",
+    "module": "LeanEval.Dynamics.TsujiiZhang",
+    "holes": [
+      "TsujiiZhang.exponentially_mixing"
+    ],
+    "generated_path": "generated/annals_anosov_flows_exponentially_mixing"
+  },
+  {
+    "id": "annals_birkhoff_poritsky_centrally_symmetric",
+    "title": "The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [
+      "annals"
+    ],
+    "submitter": "Kim Morrison",
+    "module": "LeanEval.Dynamics.BirkhoffPoritsky",
+    "holes": [
+      "BirkhoffPoritsky.birkhoff_poritsky_centrally_symmetric"
+    ],
+    "generated_path": "generated/annals_birkhoff_poritsky_centrally_symmetric"
+  },
+  {
     "id": "annals_bose_gases",
     "title": "The energy of dilute Bose gases",
     "group": "formalization-evaluation",
@@ -278,6 +312,23 @@
     "generated_path": "generated/annals_duffin_schaeffer_conjecture"
   },
   {
+    "id": "annals_ellipse_spectral_rigidity",
+    "title": "One can hear the shape of ellipses of small eccentricity",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [
+      "annals"
+    ],
+    "submitter": "Kim Morrison",
+    "module": "LeanEval.Analysis.PDE.EllipseSpectralRigidity",
+    "holes": [
+      "HezariZelditch.ellipse_spectrally_determined"
+    ],
+    "generated_path": "generated/annals_ellipse_spectral_rigidity"
+  },
+  {
     "id": "annals_enumerating_number_fields",
     "title": "Enumerating number fields",
     "group": "formalization-evaluation",
@@ -348,6 +399,23 @@
     "generated_path": "generated/annals_erdos_supersingular_primes"
   },
   {
+    "id": "annals_exponential_mixing_implies_bernoulli",
+    "title": "Exponential mixing implies Bernoulli",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [
+      "annals"
+    ],
+    "submitter": "Kim Morrison",
+    "module": "LeanEval.Dynamics.DolgopyatKanigowskiRodriguezHertz",
+    "holes": [
+      "DolgopyatKanigowskiRodriguezHertz.bernoulli_of_exponentiallyMixing"
+    ],
+    "generated_path": "generated/annals_exponential_mixing_implies_bernoulli"
+  },
+  {
     "id": "annals_finite_time_singularity",
     "title": "Finite-time singularity formation for C^{1,\u03b1} solutions to the incompressible Euler equations on \u211d\u00b3",
     "group": "formalization-evaluation",
@@ -415,6 +483,24 @@
       "theorem_1_1"
     ],
     "generated_path": "generated/annals_fractional_expectation_thresholds"
+  },
+  {
+    "id": "annals_fully_nonlinear_l_infinity",
+    "title": "L-infinity estimates for fully non-linear equations on Hermitian manifolds",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [
+      "annals"
+    ],
+    "submitter": "Kim Morrison",
+    "module": "LeanEval.Geometry.FullyNonlinearLInfinity",
+    "holes": [
+      "FullyNonlinearLInfinity.theorem_1",
+      "FullyNonlinearLInfinity.corollary_1"
+    ],
+    "generated_path": "generated/annals_fully_nonlinear_l_infinity"
   },
   {
     "id": "annals_good_lt_codes",
@@ -589,6 +675,23 @@
     "generated_path": "generated/annals_lorentzian_polynomials"
   },
   {
+    "id": "annals_mcg_finite_representations",
+    "title": "MCG-finite representations of low rank have finite image",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [
+      "annals"
+    ],
+    "submitter": "Kim Morrison",
+    "module": "LeanEval.Topology.LandesmanLitt",
+    "holes": [
+      "LandesmanLitt.finite_image_of_mcg_finite"
+    ],
+    "generated_path": "generated/annals_mcg_finite_representations"
+  },
+  {
     "id": "annals_mckay_conjecture",
     "title": "The McKay Conjecture on character degrees",
     "group": "formalization-evaluation",
@@ -604,6 +707,28 @@
       "theorem_1_1"
     ],
     "generated_path": "generated/annals_mckay_conjecture"
+  },
+  {
+    "id": "annals_monge_ampere_l_infinity",
+    "title": "L-infinity estimates for complex Monge\u2013Amp\u00e8re and fully non-linear equations on K\u00e4hler manifolds",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [
+      "annals"
+    ],
+    "submitter": "Kim Morrison",
+    "module": "LeanEval.Geometry.MongeAmpereLInfinity",
+    "holes": [
+      "MongeAmpereLInfinity.theorem_1",
+      "MongeAmpereLInfinity.theorem_1_rescaled",
+      "MongeAmpereLInfinity.theorem_2",
+      "MongeAmpereLInfinity.theorem_4",
+      "MongeAmpereLInfinity.theorem_5",
+      "MongeAmpereLInfinity.theorem_6"
+    ],
+    "generated_path": "generated/annals_monge_ampere_l_infinity"
   },
   {
     "id": "annals_motivic_invariants",
@@ -626,6 +751,23 @@
       "theorem_1_2_3"
     ],
     "generated_path": "generated/annals_motivic_invariants"
+  },
+  {
+    "id": "annals_nonlinear_fourier_pointwise_convergence",
+    "title": "Pointwise convergence of the non-linear Fourier transform",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [
+      "annals"
+    ],
+    "submitter": "Kim Morrison",
+    "module": "LeanEval.Analysis.ODE.PoltoratskiNonlinearFourier",
+    "holes": [
+      "Poltoratski.pointwise_convergence"
+    ],
+    "generated_path": "generated/annals_nonlinear_fourier_pointwise_convergence"
   },
   {
     "id": "annals_on_approximation_of_reals",
@@ -858,6 +1000,26 @@
     "generated_path": "generated/annals_spread_of_a_finite_group"
   },
   {
+    "id": "annals_super_rigidity",
+    "title": "Transversality and super-rigidity for multiply covered holomorphic curves",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [
+      "annals"
+    ],
+    "submitter": "Kim Morrison",
+    "module": "LeanEval.Geometry.SuperRigidity",
+    "holes": [
+      "SuperRigidity.super_rigidity",
+      "SuperRigidity.super_rigidity_four",
+      "SuperRigidity.transversality_unbranched",
+      "SuperRigidity.transversality_branched"
+    ],
+    "generated_path": "generated/annals_super_rigidity"
+  },
+  {
     "id": "annals_supremum_of_selector_processes",
     "title": "On a conjecture of Talagrand on selector processes and a consequence on positive empirical processes",
     "group": "formalization-evaluation",
@@ -880,6 +1042,23 @@
     "generated_path": "generated/annals_supremum_of_selector_processes"
   },
   {
+    "id": "annals_surface_measures_of_maximal_entropy",
+    "title": "Measures of maximal entropy for surface diffeomorphisms",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [
+      "annals"
+    ],
+    "submitter": "Kim Morrison",
+    "module": "LeanEval.Dynamics.BuzziCrovisierSarig",
+    "holes": [
+      "BuzziCrovisierSarig.measures_of_maximal_entropy"
+    ],
+    "generated_path": "generated/annals_surface_measures_of_maximal_entropy"
+  },
+  {
     "id": "annals_symplectic_monodromy",
     "title": "Symplectic monodromy at radius zero and equimultiplicity of \u03bc-constant families",
     "group": "formalization-evaluation",
@@ -895,6 +1074,40 @@
       "theorem_1_1"
     ],
     "generated_path": "generated/annals_symplectic_monodromy"
+  },
+  {
+    "id": "annals_torsion_free_abelian_borel_complete",
+    "title": "Torsion-free abelian groups are Borel complete",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [
+      "annals"
+    ],
+    "submitter": "Kim Morrison",
+    "module": "LeanEval.ModelTheory.TorsionFreeAbelianBorelComplete",
+    "holes": [
+      "PaoliniShelah.tfab_borelComplete"
+    ],
+    "generated_path": "generated/annals_torsion_free_abelian_borel_complete"
+  },
+  {
+    "id": "annals_triangles_no_hot_spots",
+    "title": "Euclidean triangles have no hot spots",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [
+      "annals"
+    ],
+    "submitter": "Kim Morrison",
+    "module": "LeanEval.Analysis.PDE.HotSpotsTriangles",
+    "holes": [
+      "JudgeMondal.triangle_no_hot_spots"
+    ],
+    "generated_path": "generated/annals_triangles_no_hot_spots"
   },
   {
     "id": "annals_ulam",
@@ -4714,6 +4927,21 @@
     "generated_path": "generated/riesz_brothers_theorem"
   },
   {
+    "id": "ringel_youngs",
+    "title": "Ringel\u2013Youngs theorem (Heawood conjecture)",
+    "group": "formalization-evaluation",
+    "status": "active",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Junyan Xu",
+    "module": "LeanEval.GraphTheory.SurfaceEmbedding",
+    "holes": [
+      "ringel_youngs"
+    ],
+    "generated_path": "generated/ringel_youngs"
+  },
+  {
     "id": "rising_sun_lemma",
     "title": "Riesz's rising sun lemma",
     "group": "formalization-evaluation",
@@ -5177,6 +5405,21 @@
       "substInv_X_sub_X_sq_eq_catalan"
     ],
     "generated_path": "generated/substInv_X_sub_X_sq_eq_catalan"
+  },
+  {
+    "id": "suk_erdos_szekeres_convex_polygon",
+    "title": "Suk's upper bound for the Erd\u0151s\u2013Szekeres convex polygon problem",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Nisarg Patel",
+    "module": "LeanEval.ConvexGeometry.ErdosSzekeresConvexPolygon",
+    "holes": [
+      "suk_erdos_szekeres_convex_polygon"
+    ],
+    "generated_path": "generated/suk_erdos_szekeres_convex_polygon"
   },
   {
     "id": "sylvester",

@@ -1,0 +1,12 @@
+{
+  "id": "annals_exponential_mixing_implies_bernoulli",
+  "module": "LeanEval.Dynamics.DolgopyatKanigowskiRodriguezHertz",
+  "holes": [
+    {
+      "name": "DolgopyatKanigowskiRodriguezHertz.bernoulli_of_exponentiallyMixing",
+      "basename": "bernoulli_of_exponentiallyMixing",
+      "kind": "theorem",
+      "body": "/-- **Dolgopyat\u2013Kanigowski\u2013Rodriguez Hertz, Theorem 1.1.** A `C^{1+\u03b1}` diffeomorphism `f` of a\ncompact manifold `M` preserving a smooth probability measure `\u03bc`, for which `f` is exponentially\nmixing, is Bernoulli. -/\ntheorem bernoulli_of_exponentiallyMixing [T2Space M] [CompactSpace M]\n    [IsManifold \ud835\udcd8(\u211d, Model d) \u221e M] [MeasurableSpace M] [BorelSpace M]\n    {\u03b1 : \u211d\u22650} (h\u03b1 : 0 < \u03b1) (h\u03b1\u2081 : \u03b1 \u2264 1)\n    (f : HolderDiffeomorph \ud835\udcd8(\u211d, Model d) \ud835\udcd8(\u211d, Model d) M M 1 \u03b1)\n    (\u03bc : Measure M) [IsProbabilityMeasure \u03bc] (h\u03bc : IsSmoothMeasure (d := d) \u03bc)\n    (hf : MeasurePreserving f \u03bc \u03bc) (hmix : IsExponentiallyMixing (d := d) f \u03bc) :\n    IsBernoulli f \u03bc := by\n  sorry"
+    }
+  ]
+}

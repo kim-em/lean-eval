@@ -1,0 +1,18 @@
+{
+  "id": "annals_fully_nonlinear_l_infinity",
+  "module": "LeanEval.Geometry.FullyNonlinearLInfinity",
+  "holes": [
+    {
+      "name": "FullyNonlinearLInfinity.theorem_1",
+      "basename": "theorem_1",
+      "kind": "theorem",
+      "body": "/-- **Guo\u2013Phong, Theorem 1.** Let `(X, \u03c9)` be a compact connected Hermitian manifold of complex\ndimension `n`, `p > n`, `\u03b3 > 0` and `K`. There is `C` such that for every `(f, \u0393)` satisfying the\nstructural conditions with constant `\u03b3` and `f > 0` on `\u0393`, every smooth `F` and every `C\u00b2`\nsolution `\u03c6` of `f(\u03bb[h_\u03c6]) = e^F`, `\u03bb[h_\u03c6] \u2208 \u0393`, with `sup_X \u03c6 = 0` and\n`\u222b_X (1 + |F|^p) e^{nF} \u03c9^n \u2264 K`, we have `sup_X |\u03c6| \u2264 C`. -/\ntheorem theorem_1 [T2Space X] [CompactSpace X] [ConnectedSpace X]\n    (\u03c9 : SmoothTwoForm \ud835\udcd8(\u211d, E) X)\n    (h\u03c9 : \u03c9.Compatible (SmoothAlmostComplexStructure.ofComplexManifold E X))\n    (p : \u211d) (hp : (finrank \u2102 E : \u211d) < p) (\u03b3 : \u211d) (h\u03b3 : 0 < \u03b3) (K : \u211d) :\n    \u2203 C : \u211d, \u2200 (\u0393 : Set (Fin (finrank \u2102 E) \u2192 \u211d)) (f : (Fin (finrank \u2102 E) \u2192 \u211d) \u2192 \u211d),\n      IsAdmissiblePair \u0393 f \u2192 HasStructuralConstant \u0393 f \u03b3 \u2192 (\u2200 \u03bc \u2208 \u0393, 0 < f \u03bc) \u2192\n      \u2200 (F \u03c6 : X \u2192 \u211d), ContMDiff \ud835\udcd8(\u211d, E) \ud835\udcd8(\u211d) \u221e F \u2192\n        IsNormalizedSolution \u03c9 \u03c9.val \u0393 f F 1 \u03c6 \u2192\n        formPowIntegral \u03c9 (fun x \u21a6 (1 + |F x| ^ p) * Real.exp (finrank \u2102 E * F x)) \u2264 K \u2192\n        \u2200 x, |\u03c6 x| \u2264 C := by\n  sorry"
+    },
+    {
+      "name": "FullyNonlinearLInfinity.corollary_1",
+      "basename": "corollary_1",
+      "kind": "theorem",
+      "body": "/-- **Guo\u2013Phong, Corollary 1.** Let `(X, \u03c9)` be a compact connected Hermitian manifold of\ncomplex dimension `n`, `p > n` and `K > 0`. There is `c > 0` such that for every `C\u00b2` function `\u03c6`\nwith `\u03c9_\u03c6 = \u03c9 + i\u2202\u2202\u0304\u03c6 > 0`, writing `e^{nF} = \u03c9_\u03c6^n / \u03c9^n = det h_\u03c6 = \u220f_j \u03bb_j[h_\u03c6]`: if\n`\u222b_X e^{nF} |F|^p \u03c9^n \u2264 K` then `\u222b_X \u03c9_\u03c6^n = \u222b_X e^{nF} \u03c9^n \u2265 c`.\n\nThe relative volume `e^{nF}` is the function `D` below, and `\u03c9_\u03c6 > 0` is `\u03bb[h_\u03c6] \u2208 \u0393_n`. -/\ntheorem corollary_1 [T2Space X] [CompactSpace X] [ConnectedSpace X]\n    (\u03c9 : SmoothTwoForm \ud835\udcd8(\u211d, E) X)\n    (h\u03c9 : \u03c9.Compatible (SmoothAlmostComplexStructure.ofComplexManifold E X))\n    (p : \u211d) (hp : (finrank \u2102 E : \u211d) < p) (K : \u211d) (hK : 0 < K) :\n    \u2203 c : \u211d, 0 < c \u2227 \u2200 \u03c6 : X \u2192 \u211d, IsAdmissiblePotential \u03c9 \u03c9.val {\u03bc | \u2200 i, 0 < \u03bc i} \u03c6 \u2192\n      \u2200 D : X \u2192 \u211d, (\u2200 x, D x = \u220f i, relEigenvalueFunction E \u03c9 \u03c9.val \u03c6 x i) \u2192\n        formPowIntegral \u03c9 (fun x \u21a6 D x * |Real.log (D x) / finrank \u2102 E| ^ p) \u2264 K \u2192\n        c \u2264 formPowIntegral \u03c9 D := by\n  sorry"
+    }
+  ]
+}

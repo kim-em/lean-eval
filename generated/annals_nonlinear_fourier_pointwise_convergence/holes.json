@@ -1,0 +1,12 @@
+{
+  "id": "annals_nonlinear_fourier_pointwise_convergence",
+  "module": "LeanEval.Analysis.ODE.PoltoratskiNonlinearFourier",
+  "holes": [
+    {
+      "name": "Poltoratski.pointwise_convergence",
+      "basename": "pointwise_convergence",
+      "kind": "theorem",
+      "body": "/-- **Poltoratski, Theorem 1.** For a real potential `f \u2208 L\u00b2(\u211d\u208a)`, the truncated non-linear\nFourier transforms `b(T, x) / a(T, x)` converge to the non-linear Fourier transform `f\u2303(x)` as\n`T \u2192 \u221e`, for almost every real `x`. -/\ntheorem pointwise_convergence (f : \u211d \u2192 \u211d) (hf : MemLp f 2 (volume.restrict (Set.Ioi 0))) :\n    \u2200\u1d50 x : \u211d, Tendsto (fun T : \u211d \u21a6 diracScatteringRho (fun t \u21a6 (f t : \u2102)) T x) atTop\n      (\ud835\udcdd (diracNonlinearFourierBoundary (fun t \u21a6 (f t : \u2102)) x)) := by\n  sorry"
+    }
+  ]
+}

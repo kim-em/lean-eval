@@ -1,0 +1,12 @@
+{
+  "id": "annals_ellipse_spectral_rigidity",
+  "module": "LeanEval.Analysis.PDE.EllipseSpectralRigidity",
+  "holes": [
+    {
+      "name": "HezariZelditch.ellipse_spectrally_determined",
+      "basename": "ellipse_spectrally_determined",
+      "kind": "theorem",
+      "body": "/-- **Hezari\u2013Zelditch, Theorem 1.1.** There is `\u03b5 > 0` such that every smooth domain with the\nDirichlet spectrum, or the Neumann spectrum, of an ellipse of eccentricity less than `\u03b5` is\nisometric to that ellipse. -/\ntheorem ellipse_spectrally_determined :\n    \u2203 \u03b5 > 0, \u2200 a b : \u211d, 0 < b \u2192 b \u2264 a \u2192 eccentricity a b < \u03b5 \u2192\n      \u2200 \u03a9 : Opens (EuclideanSpace \u211d (Fin 2)), IsSmoothDomain \u03a9 \u2192\n        ((\u2200 k, dirichletEigenvalue \u03a9 k = dirichletEigenvalue (ellipse a b) k) \u2228\n          (\u2200 k, neumannEigenvalue \u03a9 k = neumannEigenvalue (ellipse a b) k)) \u2192\n        \u2203 \u03c6 : EuclideanSpace \u211d (Fin 2) \u2243\u1d62 EuclideanSpace \u211d (Fin 2),\n          \u03c6 '' (ellipse a b : Set (EuclideanSpace \u211d (Fin 2))) = \u03a9 := by\n  sorry"
+    }
+  ]
+}

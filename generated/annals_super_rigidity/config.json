@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SuperRigidity.super_rigidity",
+    "SuperRigidity.super_rigidity_four",
+    "SuperRigidity.transversality_unbranched",
+    "SuperRigidity.transversality_branched"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

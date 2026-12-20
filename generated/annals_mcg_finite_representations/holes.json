@@ -1,0 +1,12 @@
+{
+  "id": "annals_mcg_finite_representations",
+  "module": "LeanEval.Topology.LandesmanLitt",
+  "holes": [
+    {
+      "name": "LandesmanLitt.finite_image_of_mcg_finite",
+      "basename": "finite_image_of_mcg_finite",
+      "kind": "theorem",
+      "body": "/-- **Landesman\u2013Litt, Theorem 1.2.1.** Let `X \u2216 P` be a closed oriented surface `X` of genus `g`\nwith finitely many punctures `P`, and `\u03c1 : \u03c0\u2081(X \u2216 P, x) \u2192 GL_r(\u2102)` a representation whose\nconjugacy class has finite orbit under the orientation-preserving mapping class group of `X \u2216 P`.\nIf `r < \u221a(g + 1)`, then `\u03c1` has finite image. -/\ntheorem finite_image_of_mcg_finite {X : Type} [TopologicalSpace X] [T2Space X]\n    [ChartedSpace (EuclideanHalfSpace 2) X] [BoundarylessManifold (\ud835\udce1\u2202 2) X]\n    (S : PuncturedSurface X) (x : S.carrier) (r : \u2115)\n    (\u03c1 : FundamentalGroup S.carrier x \u2192* GL (Fin r) \u2102)\n    (h\u03c1 : (MulAction.orbit S.orientationPreservingCarrierMappingClasses \u03c1.conjugacyClass).Finite)\n    (hr : (r : \u211d) < \u221a((surfaceGenus X : \u211d) + 1)) :\n    (Set.range \u03c1).Finite := by\n  sorry"
+    }
+  ]
+}

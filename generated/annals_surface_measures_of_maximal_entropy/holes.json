@@ -1,0 +1,12 @@
+{
+  "id": "annals_surface_measures_of_maximal_entropy",
+  "module": "LeanEval.Dynamics.BuzziCrovisierSarig",
+  "holes": [
+    {
+      "name": "BuzziCrovisierSarig.measures_of_maximal_entropy",
+      "basename": "measures_of_maximal_entropy",
+      "kind": "theorem",
+      "body": "/-- **Buzzi\u2013Crovisier\u2013Sarig, Main Theorem.** Let `f` be a `C^\u221e` diffeomorphism of a closed\nsurface `X` with positive topological entropy. Then `f` has finitely many ergodic measures of\nmaximal entropy. If some point has dense forward and backward orbits, `f` has exactly one measure\nof maximal entropy. If `f` is topologically mixing, it has exactly one measure of maximal entropy,\nand that measure is isomorphic mod 0 to a Bernoulli scheme. -/\ntheorem measures_of_maximal_entropy {X : Type u} [MetricSpace X] [CompactSpace X]\n    [MeasurableSpace X] [BorelSpace X] [ChartedSpace SurfaceModel X]\n    [IsManifold \ud835\udcd8(\u211d, SurfaceModel) \u221e X]\n    (f : X \u2243\u2098^\u221e\u27ee\ud835\udcd8(\u211d, SurfaceModel), \ud835\udcd8(\u211d, SurfaceModel)\u27ef X)\n    (hpos : 0 < coverEntropy (f : X \u2192 X) univ) :\n    {\u03bc : ProbabilityMeasure X | Ergodic (f : X \u2192 X) (\u03bc : Measure X) \u2227\n      IsMeasureOfMaximalEntropy (f : X \u2192 X) \u03bc}.Finite \u2227\n    ((\u2203 x : X, DenseRange (fun n : \u2115 \u21a6 (f : X \u2192 X)^[n] x) \u2227\n      DenseRange (fun n : \u2115 \u21a6 (f.symm : X \u2192 X)^[n] x)) \u2192\n        \u2203! \u03bc : ProbabilityMeasure X, IsMeasureOfMaximalEntropy (f : X \u2192 X) \u03bc) \u2227\n    (IsTopologicallyMixing (f : X \u2192 X) \u2192\n      \u2203 \u03bc : ProbabilityMeasure X, IsMeasureOfMaximalEntropy (f : X \u2192 X) \u03bc \u2227\n        (\u2200 \u03bd : ProbabilityMeasure X, IsMeasureOfMaximalEntropy (f : X \u2192 X) \u03bd \u2192 \u03bd = \u03bc) \u2227\n        IsBernoulli (f : X \u2192 X) (\u03bc : Measure X)) := by\n  sorry"
+    }
+  ]
+}

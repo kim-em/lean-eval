@@ -1,0 +1,12 @@
+{
+  "id": "annals_triangles_no_hot_spots",
+  "module": "LeanEval.Analysis.PDE.HotSpotsTriangles",
+  "holes": [
+    {
+      "name": "JudgeMondal.triangle_no_hot_spots",
+      "basename": "triangle_no_hot_spots",
+      "kind": "theorem",
+      "body": "/-- **Judge\u2013Mondal: Euclidean triangles have no hot spots.** Let `T` be a Euclidean triangle,\n`\u03bc\u2082` its second Neumann eigenvalue, and `u \u2208 H\u00b9(T)` a nonzero weak solution of `-\u0394u = \u03bc\u2082 u` with\nthe Neumann condition. If `f` is continuous on the closed triangle and agrees with `u` almost\neverywhere on `T`, then every point of the closed triangle at which `f` attains its maximum or\nits minimum over the closed triangle lies on the boundary of `T`. -/\ntheorem triangle_no_hot_spots (t : Affine.Triangle \u211d (EuclideanSpace \u211d (Fin 2)))\n    (u : W1p volume (openTriangle t) 2) (hu : u \u2260 0)\n    (heig : \u2200 v : W1p volume (openTriangle t) 2,\n      \u27eaW1p.gradient u, W1p.gradient v\u27eb_\u211d =\n        PDE.mixedEigenvalue volume (openTriangle t) \u2205 (fun _ \u21a6 1) 0 0 1 *\n          \u27eaW1p.value u, W1p.value v\u27eb_\u211d)\n    (f : EuclideanSpace \u211d (Fin 2) \u2192 \u211d) (hf : ContinuousOn f (closedTriangle t))\n    (hfu : (W1p.value u : EuclideanSpace \u211d (Fin 2) \u2192 \u211d) =\u1d50[volume.restrict (openTriangle t)] f)\n    (x : EuclideanSpace \u211d (Fin 2)) (hx : x \u2208 closedTriangle t)\n    (hext : IsMaxOn f (closedTriangle t) x \u2228 IsMinOn f (closedTriangle t) x) :\n    x \u2208 frontier (closedTriangle t) := by\n  sorry"
+    }
+  ]
+}

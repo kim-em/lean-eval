@@ -1,0 +1,12 @@
+{
+  "id": "annals_anosov_flows_exponentially_mixing",
+  "module": "LeanEval.Dynamics.TsujiiZhang",
+  "holes": [
+    {
+      "name": "TsujiiZhang.exponentially_mixing",
+      "basename": "exponentially_mixing",
+      "kind": "theorem",
+      "body": "/-- **Tsujii\u2013Zhang, Theorem 1.1, (1) \u21d2 (2).** A topologically mixing `C^\u221e` Anosov flow `g` on a\ncompact three-dimensional Riemannian manifold `M` is exponentially mixing, for H\u00f6lder test\nfunctions, with respect to every equilibrium measure of every H\u00f6lder potential `F`. -/\ntheorem exponentially_mixing {M : Type*} [EMetricSpace M] [CompactSpace M]\n    [MeasurableSpace M] [BorelSpace M] [ChartedSpace Model M] [IsManifold \ud835\udcd8(\u211d, Model) \u221e M]\n    [RiemannianBundle (fun x : M \u21a6 TangentSpace \ud835\udcd8(\u211d, Model) x)]\n    [IsContMDiffRiemannianBundle \ud835\udcd8(\u211d, Model) \u221e Model (fun x : M \u21a6 TangentSpace \ud835\udcd8(\u211d, Model) x)]\n    [IsContinuousRiemannianBundle Model (fun x : M \u21a6 TangentSpace \ud835\udcd8(\u211d, Model) x)]\n    [IsRiemannianManifold \ud835\udcd8(\u211d, Model) M]\n    (g : Flow \u211d M) (hsmooth : ContMDiff (\ud835\udcd8(\u211d).prod \ud835\udcd8(\u211d, Model)) \ud835\udcd8(\u211d, Model) \u221e\n      (Function.uncurry g.toFun))\n    (hAnosov : IsAnosovFlow \ud835\udcd8(\u211d, Model) g) (hmix : g.IsTopologicallyMixing)\n    (\u03b8 : \u211d\u22650) (h\u03b8 : 0 < \u03b8) (F : C(M, \u211d)) (hF : MemHolder \u03b8 F)\n    (\u03bd : ProbabilityMeasure M) (h\u03bd : Flow.IsFlowEquilibriumState g F \u03bd) :\n    IsExponentiallyMixingHolder g \u03bd := by\n  sorry"
+    }
+  ]
+}
