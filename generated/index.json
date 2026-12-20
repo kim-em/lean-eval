@@ -60,6 +60,51 @@
     "generated_path": "generated/adoIwasawa"
   },
   {
+    "id": "affine_plane_cancellation",
+    "title": "Fujita\u2013Miyanishi\u2013Sugie\u2013Russell affine plane cancellation theorem",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.AlgebraicGeometry.AffinePlaneCancellation",
+    "holes": [
+      "affine_plane_cancellation"
+    ],
+    "generated_path": "generated/affine_plane_cancellation"
+  },
+  {
+    "id": "agol_virtual_fibering",
+    "title": "Agol's virtual fibering theorem",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.AgolVirtualFibering",
+    "holes": [
+      "agol_virtual_fibering"
+    ],
+    "generated_path": "generated/agol_virtual_fibering"
+  },
+  {
+    "id": "agol_virtual_haken",
+    "title": "Agol's virtual Haken theorem",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.AgolVirtualHaken",
+    "holes": [
+      "agol_virtual_haken"
+    ],
+    "generated_path": "generated/agol_virtual_haken"
+  },
+  {
     "id": "alternating_sign_matrix_count",
     "title": "The alternating sign matrix theorem",
     "group": "formalization-evaluation",
@@ -73,6 +118,21 @@
       "alternating_sign_matrix_count"
     ],
     "generated_path": "generated/alternating_sign_matrix_count"
+  },
+  {
+    "id": "andre_balanced_big_cohen_macaulay",
+    "title": "Andr\u00e9's existence of balanced big Cohen\u2013Macaulay algebras",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.RingTheory.AndreBigCohenMacaulay",
+    "holes": [
+      "andre_balanced_big_cohen_macaulay"
+    ],
+    "generated_path": "generated/andre_balanced_big_cohen_macaulay"
   },
   {
     "id": "annals_absolute_profinite_rigidity",
@@ -1120,6 +1180,21 @@
     "generated_path": "generated/bauer_extreme_point_uniqueness"
   },
   {
+    "id": "beke_janzer_odd_cycles",
+    "title": "Beke\u2013Janzer: exact generalized Tur\u00e1n extremal characterization for odd cycles",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Raj Parekh",
+    "module": "LeanEval.Combinatorics.BekeJanzerOddCycles",
+    "holes": [
+      "beke_janzer_odd_cycles"
+    ],
+    "generated_path": "generated/beke_janzer_odd_cycles"
+  },
+  {
     "id": "bender_suzuki",
     "title": "Bender\u2013Suzuki theorem (classification of finite simple groups with a strongly-embedded subgroup)",
     "group": "formalization-evaluation",
@@ -1148,6 +1223,21 @@
       "bezout_multiplicity"
     ],
     "generated_path": "generated/bezout_projective_multiplicity"
+  },
+  {
+    "id": "bigelow_krammer_braid_linearity",
+    "title": "Bigelow\u2013Krammer linearity of Artin braid groups",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.GroupTheory.BigelowKrammerBraidLinearity",
+    "holes": [
+      "bigelow_krammer_braid_linearity"
+    ],
+    "generated_path": "generated/bigelow_krammer_braid_linearity"
   },
   {
     "id": "boone_higman_embedding",
@@ -1253,6 +1343,21 @@
       "brauer_suzuki"
     ],
     "generated_path": "generated/brauer_suzuki"
+  },
+  {
+    "id": "bray_riemannian_penrose",
+    "title": "Bray's Riemannian Penrose inequality",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Geometry.BrayRiemannianPenrose",
+    "holes": [
+      "bray_riemannian_penrose"
+    ],
+    "generated_path": "generated/bray_riemannian_penrose"
   },
   {
     "id": "brouwer_fixed_point",
@@ -1465,6 +1570,21 @@
     "generated_path": "generated/classification_finite_simple_groups"
   },
   {
+    "id": "clique_density",
+    "title": "Reiher's clique density theorem (Lov\u00e1sz\u2013Simonovits conjecture)",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Raj Parekh",
+    "module": "LeanEval.Combinatorics.CliqueDensity",
+    "holes": [
+      "clique_density"
+    ],
+    "generated_path": "generated/clique_density"
+  },
+  {
     "id": "coc_strong_normalization",
     "title": "Strong normalization and consistency for the calculus of constructions with a universe hierarchy",
     "group": "software-verification",
@@ -1528,6 +1648,21 @@
       "compact_group_semisimple"
     ],
     "generated_path": "generated/compact_group_semisimple"
+  },
+  {
+    "id": "connes_injective_iff_afd",
+    "title": "Connes's equivalence of injectivity and hyperfiniteness for von Neumann algebras",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Analysis.ConnesInjective",
+    "holes": [
+      "connes_injective_iff_afd"
+    ],
+    "generated_path": "generated/connes_injective_iff_afd"
   },
   {
     "id": "contractibleSpace_houseWithTwoRooms",
@@ -1697,6 +1832,21 @@
     "generated_path": "generated/dehn_sommerville"
   },
   {
+    "id": "del_pino_kowalczyk_wei_de_giorgi",
+    "title": "The del Pino\u2013Kowalczyk\u2013Wei counterexample to De Giorgi's conjecture in dimensions n \u2265 9",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Analysis.DelPinoKowalczykWeiDeGiorgi",
+    "holes": [
+      "del_pino_kowalczyk_wei_de_giorgi"
+    ],
+    "generated_path": "generated/del_pino_kowalczyk_wei_de_giorgi"
+  },
+  {
     "id": "derived_solidification_free_CW_homology",
     "title": "Derived solidification of free CW complexes (light condensed mathematics)",
     "group": "formalization-evaluation",
@@ -1789,6 +1939,36 @@
     "generated_path": "generated/dirichlet_eigenvalues_eq_nat_sq"
   },
   {
+    "id": "dobrowolski_torunczyk_ar_group",
+    "title": "Dobrowolski\u2013Toru\u0144czyk characterization of non-locally-compact Polish AR groups",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.DobrowolskiTorunczykArGroup",
+    "holes": [
+      "dobrowolski_torunczyk_ar_group"
+    ],
+    "generated_path": "generated/dobrowolski_torunczyk_ar_group"
+  },
+  {
+    "id": "donaldson_diagonalizability",
+    "title": "Donaldson's diagonalizability theorem for smooth definite 4-manifolds",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.DonaldsonDiagonalizability",
+    "holes": [
+      "donaldson_diagonalizability"
+    ],
+    "generated_path": "generated/donaldson_diagonalizability"
+  },
+  {
     "id": "duffin_schaeffer",
     "title": "Duffin-Schaeffer conjecture",
     "group": "formalization-evaluation",
@@ -1847,6 +2027,21 @@
       "einsiedler_katok_lindenstrauss"
     ],
     "generated_path": "generated/einsiedler_katok_lindenstrauss"
+  },
+  {
+    "id": "elliptic_curve_modularity",
+    "title": "The modularity theorem for elliptic curves over Q",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.NumberTheory.EllipticCurveModularity",
+    "holes": [
+      "elliptic_curve_modularity"
+    ],
+    "generated_path": "generated/elliptic_curve_modularity"
   },
   {
     "id": "entropy_dimension_lyapunov",
@@ -2136,6 +2331,21 @@
     "generated_path": "generated/finite_group_isSolvable_of_card_eq_prime_pow_mul_prime_pow"
   },
   {
+    "id": "fintushel_stern_exotic_k3",
+    "title": "Fintushel\u2013Stern infinitely many exotic smooth structures on K3",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.FintushelSternExoticK3",
+    "holes": [
+      "fintushel_stern_exotic_k3"
+    ],
+    "generated_path": "generated/fintushel_stern_exotic_k3"
+  },
+  {
     "id": "five_transitive_card_classification",
     "title": "Possible orders of 5-transitive finite permutation groups",
     "group": "formalization-evaluation",
@@ -2195,6 +2405,51 @@
       "fraser_kakeya_fourier_decay_and_sharp"
     ],
     "generated_path": "generated/fraser_kakeya_fourier_decay"
+  },
+  {
+    "id": "freedman_four_manifold_at_most_two",
+    "title": "Freedman's at-most-two homeomorphism types theorem for simply connected 4-manifolds",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.FreedmanFourManifoldAtMostTwo",
+    "holes": [
+      "freedman_four_manifold_at_most_two"
+    ],
+    "generated_path": "generated/freedman_four_manifold_at_most_two"
+  },
+  {
+    "id": "freedman_four_manifold_even_classification",
+    "title": "Freedman's homeomorphism classification of even simply connected 4-manifolds",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.FreedmanFourManifoldEvenClassification",
+    "holes": [
+      "freedman_four_manifold_even_classification"
+    ],
+    "generated_path": "generated/freedman_four_manifold_even_classification"
+  },
+  {
+    "id": "freedman_four_manifold_realization",
+    "title": "Freedman's realization theorem for unimodular intersection forms of 4-manifolds",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.FreedmanFourManifoldRealization",
+    "holes": [
+      "freedman_four_manifold_realization"
+    ],
+    "generated_path": "generated/freedman_four_manifold_realization"
   },
   {
     "id": "friedlander_iwaniec",
@@ -2287,6 +2542,21 @@
     "generated_path": "generated/furstenberg_topological"
   },
   {
+    "id": "furuta_ten_eighths",
+    "title": "Furuta's 10/8 theorem for smooth spin 4-manifolds",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.FurutaTenEighths",
+    "holes": [
+      "furuta_ten_eighths"
+    ],
+    "generated_path": "generated/furuta_ten_eighths"
+  },
+  {
     "id": "g2_irrep_tensor_square_decomp",
     "title": "Existence of a 64-dim irreducible g\u2082-representation with 14 tensor-square isotypic components",
     "group": "formalization-evaluation",
@@ -2300,6 +2570,36 @@
       "g2_irrep_tensor_square_decomp"
     ],
     "generated_path": "generated/g2_irrep_tensor_square_decomp"
+  },
+  {
+    "id": "gabai_property_r",
+    "title": "Gabai's Property R theorem",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.GabaiPropertyR",
+    "holes": [
+      "gabai_property_r"
+    ],
+    "generated_path": "generated/gabai_property_r"
+  },
+  {
+    "id": "gabai_zero_surgery_genus",
+    "title": "Gabai's zero-surgery genus theorem",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.GabaiZeroSurgeryGenus",
+    "holes": [
+      "gabai_zero_surgery_genus"
+    ],
+    "generated_path": "generated/gabai_zero_surgery_genus"
   },
   {
     "id": "gauss_wantzel_constructible_polygon",
@@ -2377,6 +2677,21 @@
     "generated_path": "generated/gleason_theorem_separable"
   },
   {
+    "id": "goldfeld_gross_zagier_class_number",
+    "title": "Goldfeld\u2013Gross\u2013Zagier\u2013Oesterl\u00e9 effective lower bound on imaginary quadratic class numbers",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.NumberTheory.GoldfeldGrossZagier",
+    "holes": [
+      "goldfeld_gross_zagier_class_number"
+    ],
+    "generated_path": "generated/goldfeld_gross_zagier_class_number"
+  },
+  {
     "id": "golod_shafarevich_inequality",
     "title": "The Golod\u2013Shafarevich inequality",
     "group": "formalization-evaluation",
@@ -2390,6 +2705,21 @@
       "golod_shafarevich_inequality"
     ],
     "generated_path": "generated/golod_shafarevich_inequality"
+  },
+  {
+    "id": "gordon_luecke_knot_complement",
+    "title": "Gordon\u2013Luecke knot complement theorem",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.GordonLueckeKnotComplement",
+    "holes": [
+      "gordon_luecke_knot_complement"
+    ],
+    "generated_path": "generated/gordon_luecke_knot_complement"
   },
   {
     "id": "gorenstein_walter",
@@ -2420,6 +2750,51 @@
       "green_tao"
     ],
     "generated_path": "generated/green_tao"
+  },
+  {
+    "id": "green_tao_ziegler_gowers_inverse",
+    "title": "Green\u2013Tao\u2013Ziegler inverse theorem for the Gowers U^{s+1}[N] norms",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Combinatorics.GreenTaoZiegler",
+    "holes": [
+      "green_tao_ziegler_gowers_inverse"
+    ],
+    "generated_path": "generated/green_tao_ziegler_gowers_inverse"
+  },
+  {
+    "id": "gross_zagier_kolyvagin",
+    "title": "The Gross\u2013Zagier\u2013Kolyvagin theorem (BSD in analytic rank \u2264 1)",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.NumberTheory.GrossZagierKolyvagin",
+    "holes": [
+      "gross_zagier_kolyvagin"
+    ],
+    "generated_path": "generated/gross_zagier_kolyvagin"
+  },
+  {
+    "id": "guth_katz_distinct_distances",
+    "title": "Guth\u2013Katz planar distinct distances theorem",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Combinatorics.GuthKatzDistinctDistances",
+    "holes": [
+      "guth_katz_distinct_distances"
+    ],
+    "generated_path": "generated/guth_katz_distinct_distances"
   },
   {
     "id": "hSpace_sphere_iff",
@@ -2465,6 +2840,21 @@
       "generic_weakly_mixing"
     ],
     "generated_path": "generated/halmos_generic_weak_mixing"
+  },
+  {
+    "id": "hanselman_cosmetic_surgery",
+    "title": "Hanselman's theorem on purely cosmetic surgeries on knots in S^3",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.HanselmanCosmeticSurgery",
+    "holes": [
+      "hanselman_cosmetic_surgery"
+    ],
+    "generated_path": "generated/hanselman_cosmetic_surgery"
   },
   {
     "id": "hausdorff_absolute_continuity",
@@ -2633,6 +3023,21 @@
     "generated_path": "generated/hopf_umlaufsatz"
   },
   {
+    "id": "host_kra_ziegler_structure",
+    "title": "Host\u2013Kra\u2013Ziegler structure theorem for characteristic pronilfactors",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Dynamics.HostKraZieglerStructure",
+    "holes": [
+      "host_kra_ziegler_structure"
+    ],
+    "generated_path": "generated/host_kra_ziegler_structure"
+  },
+  {
     "id": "hurewicz_h1_abelianization",
     "title": "Hurewicz theorem in degree 1 (H\u2081 = abelianization of \u03c0\u2081)",
     "group": "formalization-evaluation",
@@ -2724,6 +3129,36 @@
     "generated_path": "generated/isoperimetric_inequality"
   },
   {
+    "id": "ivan_jaffe_diamond_saturation",
+    "title": "Ivan\u2013Jaffe: the induced saturation number of the diamond is n + 1",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Himanshu Gupta",
+    "module": "LeanEval.Combinatorics.DiamondSaturation",
+    "holes": [
+      "ivan_jaffe_diamond_saturation"
+    ],
+    "generated_path": "generated/ivan_jaffe_diamond_saturation"
+  },
+  {
+    "id": "ivanov_burnside_even",
+    "title": "Ivanov's solution of the bounded Burnside problem for even exponents",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.GroupTheory.IvanovBurnsideEven",
+    "holes": [
+      "ivanov_burnside_even"
+    ],
+    "generated_path": "generated/ivanov_burnside_even"
+  },
+  {
     "id": "jacobian_challenge_alggeo",
     "title": "Jacobian of a smooth proper curve (Merten challenge)",
     "group": "formalization-evaluation",
@@ -2783,6 +3218,21 @@
       "JacobianChallenge.Jacobian.pushforward_pullback"
     ],
     "generated_path": "generated/jacobian_challenge_diffgeo"
+  },
+  {
+    "id": "jensen_covering_lemma",
+    "title": "Jensen's covering lemma for Godel's constructible universe L",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.SetTheory.JensenCoveringLemma",
+    "holes": [
+      "jensen_covering_lemma"
+    ],
+    "generated_path": "generated/jensen_covering_lemma"
   },
   {
     "id": "jordan_brouwer",
@@ -2860,6 +3310,21 @@
     "generated_path": "generated/kam_invariant_curve"
   },
   {
+    "id": "kamienny_merel_uniform_torsion",
+    "title": "Kamienny\u2013Merel uniform boundedness of elliptic curve torsion",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.NumberTheory.KamiennyMerel",
+    "holes": [
+      "kamienny_merel_uniform_torsion"
+    ],
+    "generated_path": "generated/kamienny_merel_uniform_torsion"
+  },
+  {
     "id": "kepler_conjecture",
     "title": "Kepler conjecture (optimal sphere packing in \u211d\u00b3)",
     "group": "formalization-evaluation",
@@ -2888,6 +3353,21 @@
       "kirk_normal_structure"
     ],
     "generated_path": "generated/kirk_normal_structure"
+  },
+  {
+    "id": "klartag_lehec_bourgain_slicing",
+    "title": "Klartag\u2013Lehec resolution of Bourgain's slicing problem",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.ConvexGeometry.BourgainSlicing",
+    "holes": [
+      "klartag_lehec_bourgain_slicing"
+    ],
+    "generated_path": "generated/klartag_lehec_bourgain_slicing"
   },
   {
     "id": "klartag_packing",
@@ -2948,6 +3428,21 @@
       "koszul_formula"
     ],
     "generated_path": "generated/koszul_formula"
+  },
+  {
+    "id": "kronheimer_mrowka_property_p",
+    "title": "Kronheimer\u2013Mrowka Property P theorem",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.KronheimerMrowkaPropertyP",
+    "holes": [
+      "kronheimer_mrowka_property_p"
+    ],
+    "generated_path": "generated/kronheimer_mrowka_property_p"
   },
   {
     "id": "landsberg_schaar",
@@ -3221,6 +3716,21 @@
     "generated_path": "generated/margulis_ruelle"
   },
   {
+    "id": "martin_steel_projective_determinacy",
+    "title": "Martin\u2013Steel projective determinacy theorem",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.SetTheory.MartinSteelProjectiveDeterminacy",
+    "holes": [
+      "martin_steel_projective_determinacy"
+    ],
+    "generated_path": "generated/martin_steel_projective_determinacy"
+  },
+  {
     "id": "martinet_totally_real_towers",
     "title": "Martinet's asymptotically-good totally real towers",
     "group": "formalization-evaluation",
@@ -3234,6 +3744,21 @@
       "exists_totallyReal_discr_le"
     ],
     "generated_path": "generated/martinet_totally_real_towers"
+  },
+  {
+    "id": "maynard_primes_restricted_digits",
+    "title": "Maynard's theorem on primes with restricted decimal digits",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.NumberTheory.MaynardRestrictedDigits",
+    "holes": [
+      "maynard_primes_restricted_digits"
+    ],
+    "generated_path": "generated/maynard_primes_restricted_digits"
   },
   {
     "id": "mazur_torsion",
@@ -3309,6 +3834,21 @@
       "milnor_exotic_sphere_seven"
     ],
     "generated_path": "generated/milnor_exotic_sphere_seven"
+  },
+  {
+    "id": "miyanishi_lnd_kernel",
+    "title": "Miyanishi's kernel theorem for locally nilpotent derivations on k[X, Y, Z]",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.AlgebraicGeometry.MiyanishiLndKernel",
+    "holes": [
+      "miyanishi_lnd_kernel"
+    ],
+    "generated_path": "generated/miyanishi_lnd_kernel"
   },
   {
     "id": "monge_kantorovich",
@@ -3556,6 +4096,21 @@
     "generated_path": "generated/normal_spectral_theorem"
   },
   {
+    "id": "novikov_adian_burnside_odd",
+    "title": "Novikov\u2013Adian solution of the bounded Burnside problem for odd exponents",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.GroupTheory.NovikovAdianBurnsideOdd",
+    "holes": [
+      "novikov_adian_burnside_odd"
+    ],
+    "generated_path": "generated/novikov_adian_burnside_odd"
+  },
+  {
     "id": "novikov_unsolvable",
     "title": "Novikov's theorem: the word problem is undecidable for finitely presented groups",
     "group": "formalization-evaluation",
@@ -3584,6 +4139,21 @@
       "nyquist_shannon_sampling"
     ],
     "generated_path": "generated/nyquist_shannon_sampling"
+  },
+  {
+    "id": "off_diagonal_ramsey_lower_bound",
+    "title": "Ma\u2013Shen\u2013Xie: exponential improvement for off-diagonal Ramsey lower bounds",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Raj Parekh",
+    "module": "LeanEval.Combinatorics.OffDiagonalRamseyLowerBound",
+    "holes": [
+      "off_diagonal_ramsey_lower_bound"
+    ],
+    "generated_path": "generated/off_diagonal_ramsey_lower_bound"
   },
   {
     "id": "olshanskii_tarski_monster",
@@ -3719,6 +4289,21 @@
       "pell_solution_is_convergent"
     ],
     "generated_path": "generated/pell_solution_convergent"
+  },
+  {
+    "id": "perelman_geometrization",
+    "title": "Perelman's proof of Thurston's geometrization conjecture",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.PerelmanGeometrization",
+    "holes": [
+      "perelman_geometrization"
+    ],
+    "generated_path": "generated/perelman_geometrization"
   },
   {
     "id": "permute_to_unimodal",
@@ -4036,6 +4621,36 @@
     "generated_path": "generated/ramanujan_petersson"
   },
   {
+    "id": "ratner_measure_classification",
+    "title": "Ratner's measure classification theorem for unipotent actions",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Dynamics.RatnerMeasureClassification",
+    "holes": [
+      "ratner_measure_classification"
+    ],
+    "generated_path": "generated/ratner_measure_classification"
+  },
+  {
+    "id": "ratner_orbit_closure",
+    "title": "Ratner's topological orbit-closure theorem (Raghunathan's conjecture)",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Dynamics.RatnerOrbitClosure",
+    "holes": [
+      "ratner_orbit_closure"
+    ],
+    "generated_path": "generated/ratner_orbit_closure"
+  },
+  {
     "id": "rcf_quantifier_elimination",
     "title": "Quantifier elimination for the theory of real closed fields",
     "group": "software-verification",
@@ -4129,6 +4744,21 @@
     "generated_path": "generated/rokhlin_lemma"
   },
   {
+    "id": "rokhlin_signature",
+    "title": "Rokhlin's signature theorem for smooth 4-manifolds",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.RokhlinSignature",
+    "holes": [
+      "rokhlin_signature"
+    ],
+    "generated_path": "generated/rokhlin_signature"
+  },
+  {
     "id": "rouche_zero_count_eq",
     "title": "Rouche theorem via zero counting",
     "group": "formalization-evaluation",
@@ -4172,6 +4802,21 @@
       "sard"
     ],
     "generated_path": "generated/sard_theorem"
+  },
+  {
+    "id": "savin_de_giorgi_conjecture",
+    "title": "Savin's theorem on De Giorgi's conjecture in dimensions 1 \u2264 n \u2264 8",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Analysis.SavinDeGiorgi",
+    "holes": [
+      "savin_de_giorgi_conjecture"
+    ],
+    "generated_path": "generated/savin_de_giorgi_conjecture"
   },
   {
     "id": "schauder_fixed_point",
@@ -4219,6 +4864,21 @@
     "generated_path": "generated/schmidt_subspace"
   },
   {
+    "id": "schoen_yau_positive_mass",
+    "title": "Schoen\u2013Yau positive mass theorem",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Geometry.SchoenYauPositiveMass",
+    "holes": [
+      "schoen_yau_positive_mass"
+    ],
+    "generated_path": "generated/schoen_yau_positive_mass"
+  },
+  {
     "id": "schoenflies",
     "title": "Schoenflies theorem",
     "group": "formalization-evaluation",
@@ -4262,6 +4922,21 @@
       "semilinear_poisson_radial_symmetry"
     ],
     "generated_path": "generated/semilinear_poisson_radial_symmetry"
+  },
+  {
+    "id": "serre_modularity",
+    "title": "Serre's modularity conjecture (Khare\u2013Wintenberger theorem)",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.NumberTheory.SerreModularity",
+    "holes": [
+      "serre_modularity"
+    ],
+    "generated_path": "generated/serre_modularity"
   },
   {
     "id": "shafarevich_relation_rank_bound",
@@ -4609,6 +5284,36 @@
     "generated_path": "generated/topological_classification_of_surfaces"
   },
   {
+    "id": "torunczyk_hilbert_cube",
+    "title": "Toru\u0144czyk's topological characterization of the Hilbert cube",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.TorunczykHilbertCube",
+    "holes": [
+      "torunczyk_hilbert_cube"
+    ],
+    "generated_path": "generated/torunczyk_hilbert_cube"
+  },
+  {
+    "id": "torunczyk_hilbert_space",
+    "title": "Toru\u0144czyk's topological characterization of separable Hilbert space",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Topology.TorunczykHilbertSpace",
+    "holes": [
+      "torunczyk_hilbert_space"
+    ],
+    "generated_path": "generated/torunczyk_hilbert_space"
+  },
+  {
     "id": "trace_cayley_hamilton_newton",
     "title": "Trace Cayley-Hamilton / Newton identity",
     "group": "formalization-evaluation",
@@ -4787,6 +5492,21 @@
       "vinogradov_mean_value"
     ],
     "generated_path": "generated/vinogradov_mean_value"
+  },
+  {
+    "id": "voevodsky_norm_residue",
+    "title": "Voevodsky's norm residue isomorphism theorem (Bloch\u2013Kato conjecture)",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.AlgebraicTopology.VoevodskyNormResidue",
+    "holes": [
+      "voevodsky_norm_residue"
+    ],
+    "generated_path": "generated/voevodsky_norm_residue"
   },
   {
     "id": "vonNeumann_doubleCommutant_tfae",
@@ -4997,6 +5717,36 @@
       "wigner_semicircle"
     ],
     "generated_path": "generated/wigner_semicircle"
+  },
+  {
+    "id": "woodin_constructible_reals_determinacy",
+    "title": "Woodin's theorem that L(R) satisfies the Axiom of Determinacy",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.SetTheory.WoodinConstructibleRealsDeterminacy",
+    "holes": [
+      "woodin_constructible_reals_determinacy"
+    ],
+    "generated_path": "generated/woodin_constructible_reals_determinacy"
+  },
+  {
+    "id": "yamabe_problem",
+    "title": "The Yamabe problem on conformal metrics of constant scalar curvature",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Edward Lockhart",
+    "module": "LeanEval.Geometry.Yamabe",
+    "holes": [
+      "yamabe_problem"
+    ],
+    "generated_path": "generated/yamabe_problem"
   },
   {
     "id": "zelmanov_restricted_burnside",

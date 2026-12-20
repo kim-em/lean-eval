@@ -234,9 +234,22 @@ class BenchmarkVariantScanTests(unittest.TestCase):
         for name in ["supported-toolchains.json", "toolchains", "manifests/problems"]:
             (shutil.copytree if (ROOT / name).is_dir() else shutil.copy)(ROOT / name, self.project / name)
         self.registry = json.loads((ROOT / "supported-toolchains.json").read_text())
+        # A synthetic variant of previous-stable that excludes the TauCeti problem.
+        # Its profile differs from the role's only by a comment, so the root
+        # checkout identifies as the variant.
+        base = self.project / self.registry["configurations"][self.registry["previous-stable"]]
+        variant = self.project / "toolchains/variant"
+        shutil.copytree(base, variant)
+        with (variant / "lakefile.toml").open("a") as lakefile:
+            lakefile.write("# synthetic library variant\n")
+        self.registry["configurations"]["variant"] = "toolchains/variant"
+        self.registry["variants"] = {"variant": {
+            "support_role": "previous-stable",
+            "unsupported_modules": ["LeanEval.GroupTheory.ClassificationFiniteSimpleGroups"]}}
+        (self.project / "supported-toolchains.json").write_text(json.dumps(self.registry))
         for path in (ROOT / "manifests/problems").glob("*.toml"):
             module = tomllib.loads(path.read_text())["module"]
-            if module in self.registry["variants"]["stacks"]["unsupported_modules"]:
+            if module in self.registry["variants"]["variant"]["unsupported_modules"]:
                 for source in [self.project.joinpath(*module.split(".")).with_suffix(".lean"),
                                self.project / "generated" / path.stem / "ChallengeDeps.lean"]:
                     source.parent.mkdir(parents=True, exist_ok=True)
@@ -250,8 +263,8 @@ class BenchmarkVariantScanTests(unittest.TestCase):
                               env=dict(os.environ, GITHUB_ENV=""), capture_output=True,
                               text=True, check=False, timeout=90)
 
-    def test_stacks_root_skips_unsupported_problem_imports(self):
-        result = self.run_on("stacks")
+    def test_variant_root_skips_unsupported_problem_imports(self):
+        result = self.run_on("variant")
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("nothing to fetch", result.stderr)
 

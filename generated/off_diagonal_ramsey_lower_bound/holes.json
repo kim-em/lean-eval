@@ -1,0 +1,12 @@
+{
+  "id": "off_diagonal_ramsey_lower_bound",
+  "module": "LeanEval.Combinatorics.OffDiagonalRamseyLowerBound",
+  "holes": [
+    {
+      "name": "LeanEval.Combinatorics.OffDiagonalRamseyLowerBound.off_diagonal_ramsey_lower_bound",
+      "basename": "off_diagonal_ramsey_lower_bound",
+      "kind": "theorem",
+      "body": "/-- **Ma\u2013Shen\u2013Xie off-diagonal Ramsey lower bound** (Theorem 1.1): for every\nconstant `C > 1` and the unique `p \u2208 (0, 1 / 2)` satisfying\n`C = Real.log p / Real.log (1 - p)`, there exist `\u03b5 > 0` and `\u2113\u2080 : \u2115` such that\nfor all `\u2113 \u2265 \u2113\u2080`, `r(\u2113, \u2308C\u2113\u2309) \u2265 (p ^ (-1 / 2) + \u03b5) ^ \u2113`, i.e., every\n`n < (p ^ (-1 / 2) + \u03b5) ^ \u2113` admits a simple graph `G` on `Fin n` with no\n`\u2113`-clique in `G` and no `\u2308C * \u2113\u2309\u208a`-clique in `G\u1d9c`. -/\ntheorem off_diagonal_ramsey_lower_bound (C p : \u211d) (hC : 1 < C)\n    (hp0 : 0 < p) (hp1 : p < 1 / 2)\n    (hCp : C = Real.log p / Real.log (1 - p)) :\n    \u2203 \u03b5 : \u211d, 0 < \u03b5 \u2227 \u2203 \u2113\u2080 : \u2115, \u2200 \u2113 : \u2115, \u2113\u2080 \u2264 \u2113 \u2192\n      \u2200 n : \u2115, (n : \u211d) < (p ^ (-(1 / 2 : \u211d)) + \u03b5) ^ \u2113 \u2192\n        \u2203 G : SimpleGraph (Fin n), G.CliqueFree \u2113 \u2227 G\u1d9c.CliqueFree \u2308C * (\u2113 : \u211d)\u2309\u208a := by\n  sorry"
+    }
+  ]
+}

@@ -224,11 +224,17 @@ def runRunEval (root : System.FilePath) (selectedIds : Array String)
     (workspacesRoot : System.FilePath) (emitJson : Bool) : IO UInt32 := do
   try
     let problems ← loadManifest root
-    -- Validate every module supported on these dependencies before narrowing
-    -- to requested problems. Keep all metadata in each module for inventory.
-    let compatible ← compatibleManifestEntries root problems
-    validateManifestAgainstInventory root compatible
     let selected ← selectedProblems problems selectedIds
+    -- Validate only the modules that hold the selected problems, keeping every
+    -- supported entry in those modules so the inventory still detects untracked
+    -- declarations there. Each validated module costs a separate serial
+    -- `lake build`, so catalog-wide validation belongs to `validate-manifest`
+    -- in CI, not to every evaluation.
+    let selectedModules : Std.HashSet String :=
+      selected.foldl (fun acc p => acc.insert p.moduleName) {}
+    let compatible ← compatibleManifestEntries root problems
+    validateManifestAgainstInventory root
+      (compatible.filter fun entry => selectedModules.contains entry.moduleName)
     -- `score_problems` builds the extractor on demand; pre-build here so the
     -- output stays clean of "Built ..." noise once scoring begins.
     buildExtractor root selected

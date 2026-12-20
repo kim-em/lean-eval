@@ -1,0 +1,12 @@
+{
+  "id": "ivan_jaffe_diamond_saturation",
+  "module": "LeanEval.Combinatorics.DiamondSaturation",
+  "holes": [
+    {
+      "name": "LeanEval.Combinatorics.DiamondSaturation.ivan_jaffe_diamond_saturation",
+      "basename": "ivan_jaffe_diamond_saturation",
+      "kind": "theorem",
+      "body": "/-- Ivan\u2013Jaffe: `sat*(n, D\u2082) = n + 1` for every `n`. -/\ntheorem ivan_jaffe_diamond_saturation (n : \u2115) : satDiam n = n + 1 := by\n  sorry"
+    }
+  ]
+}

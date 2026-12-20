@@ -1,0 +1,12 @@
+{
+  "id": "klartag_lehec_bourgain_slicing",
+  "module": "LeanEval.ConvexGeometry.BourgainSlicing",
+  "holes": [
+    {
+      "name": "LeanEval.ConvexGeometry.klartag_lehec_bourgain_slicing",
+      "basename": "klartag_lehec_bourgain_slicing",
+      "kind": "theorem",
+      "body": "/-- **Klartag\u2013Lehec theorem (Bourgain's slicing conjecture).** There exists a\nuniversal constant $C > 0$ such that for every dimension $n \\ge 1$ and every\nconvex body (compact convex set with nonempty interior) $K \\subset \\mathbb{R}^n$,\nthe isotropic constant satisfies $L_K \\le C$. -/\ntheorem klartag_lehec_bourgain_slicing :\n    \u2203 C : \u211d, 0 < C \u2227\n      \u2200 (n : \u2115), 0 < n \u2192\n        \u2200 K : Set (EuclideanSpace \u211d (Fin n)),\n          Convex \u211d K \u2192 IsCompact K \u2192 (interior K).Nonempty \u2192\n            BourgainSlicing.isotropicConstant K \u2264 C := by\n  sorry"
+    }
+  ]
+}

@@ -27,6 +27,7 @@ series of a `C¹` function need not converge absolutely.
 
 open Filter Topology
 
+set_option linter.deprecated false in
 /-- The symmetric Fourier partial sum of `f : ℝ → ℂ` on the period `[0, 2π]`:
 `S_N(f)(x) = ∑_{n = -N}^{N} f̂_n · e^{inx}`, with `f̂_n = fourierCoeffOn _ f n`. -/
 noncomputable def fourierPartialSum (f : ℝ → ℂ) (N : ℕ) (x : ℝ) : ℂ :=
