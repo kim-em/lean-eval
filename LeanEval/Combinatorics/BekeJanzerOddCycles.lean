@@ -16,7 +16,7 @@ balanced blow-up of `C_k`.
 
 Two subtleties noted in the paper are reflected directly in the statement:
 - **Non-uniqueness up to isomorphism:** Footnote 1 notes that the balanced blow-up
-  is not necessarily unique; e.g., for `n ≢ 0, ±1 (mod k)`, different cyclic
+  is not necessarily unique; e.g., for `n ≢ 0, ±1 (mod k)`, some cyclic
   placements of the larger parts yield non-isomorphic balanced blow-ups of `C_k`,
   all of which are `C_{k-2}`-free and contain the exact same number
   `∏ i : Fin k, (n + i.val) / k` of `k`-cycles (at most `(n / k)^k` by AM-GM).
@@ -24,8 +24,9 @@ Two subtleties noted in the paper are reflected directly in the statement:
   partition `f : Fin n → Fin k` rather than isomorphism to a single canonical
   blow-up.
 - **Necessity of `n ≥ n₀` (Proposition 3.1):** For every odd `k ≥ 7` and every
-  `k ≤ n ≤ 3(k - 1)/2`, attaching `n - k + 1` vertices to consecutive triples of
-  a `(k - 1)`-cycle gives a `C_{k-2}`-free graph with `(n - k + 1) · 2^{n - k + 1}`
+  `k ≤ n ≤ 3(k - 1)/2`, taking a `(k - 1)`-cycle `v₁ … v_{k-1}` and new vertices
+  `w₁, …, w_{n-k+1}` with `wᵢ` adjacent to `v_{2i-1}, v_{2i}, v_{2i+1}` (indices
+  mod `k - 1`) gives a `C_{k-2}`-free graph with `(n - k + 1) · 2^{n - k + 1}`
   copies of `C_k`, strictly exceeding the `2^{n - k}` copies in a balanced blow-up
   of `C_k`.
 
