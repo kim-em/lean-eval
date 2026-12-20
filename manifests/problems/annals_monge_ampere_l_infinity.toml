@@ -20,7 +20,7 @@ eigenvalues `relEigenvalueFunction` of ω_t + i∂∂̄φ relative to ω_X, the 
 volumes `degeneratingKahlerVolume`, and the Gårding cones `hessianCone`. Theorem 1 appears twice:
 `theorem_1` as stated in the paper (right-hand side e^F with F normalised), and
 `theorem_1_rescaled` in the form its proof establishes (right-hand side c e^F with c^n bounded),
-which implies the first. The energy of Theorem 2 is the paper's (1.8),
+which implies the first and follows from it applied to (f / c, Γ) with structural constant γ / A. The energy of Theorem 2 is the paper's (1.8),
 V_t⁻¹ ∫ (-φ) f(λ)^n ω_X^n. The Monge–Ampère and Hessian equations of Theorems 4 and 6 are the
 equations of the pairs ((∏ λ_j)^{1/n}, Γ_n) and ((σ_k / binom(n, k))^{1/k}, Γ_k), that is
 (ω_t + i∂∂̄φ)^n = c^n e^{nF} ω_X^n and (ω_t + i∂∂̄φ)^k ∧ ω_X^(n-k) = c^k e^{kF} ω_X^n. Constants are

@@ -84,7 +84,8 @@ theorem theorem_1 [T2Space X] [CompactSpace X] [ConnectedSpace X]
 /-- **Guo–Phong–Tong, Theorem 1** (fixed background), in the form its proof establishes: the
 right-hand side is `c e^F` with `F` normalised and `c^n` bounded by `A`. With `c = 1` this is
 `theorem_1`; unlike `theorem_1` it has instances for the Hessian pairs `(σ_k^{1/k}, Γ_k)`,
-`k < n`, which admit no solution with `c = 1` and normalised `F`. -/
+`k < n`, which admit no solution with `c = 1` and normalised `F`. Conversely it follows from
+`theorem_1` with structural constant `γ / A`, applied to the pair `(f / c, Γ)`. -/
 @[eval_problem]
 theorem theorem_1_rescaled [T2Space X] [CompactSpace X] [ConnectedSpace X]
     (ω : SmoothTwoForm 𝓘(ℝ, E) X)
