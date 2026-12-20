@@ -26,12 +26,12 @@ the maximum and the minimum of `u` over the closed triangle are attained only on
   `0`, with the constants as its only eigenfunctions, so the eigenvalue of index `1` is the least
   positive Neumann eigenvalue, the paper's `μ₂`.
 * A second Neumann eigenfunction is a nonzero `u ∈ H¹(T)` (`TauCeti.W1p volume T 2`) with
-  `∫_T ∇u · ∇v = μ₂ ∫_T u v` for every `v ∈ H¹(T)`: the weak form of `Δu = μ₂ u` in `T` with
+  `∫_T ∇u · ∇v = μ₂ ∫_T u v` for every `v ∈ H¹(T)`: the weak form of `-Δu = μ₂ u` in `T` with
   `∂u/∂n = 0` on `∂T`.
 * `u` is an element of `L²(T)`, defined only almost everywhere. The extremum condition is stated
   for every function `f` continuous on the closed triangle that agrees with `u` almost everywhere
-  on `T`. Such an `f` exists (by elliptic regularity and the corner analysis at the vertices) and
-  is unique, since `T` is dense in the closed triangle.
+  on `T`. Such an `f` exists (by elliptic regularity and the corner analysis at the vertices), and
+  its restriction to the closed triangle is unique, since `T` is dense in the closed triangle.
 -/
 
 open MeasureTheory Set TopologicalSpace
@@ -54,7 +54,7 @@ def openTriangle (t : Affine.Triangle ℝ (EuclideanSpace ℝ (Fin 2))) :
   ⟨interior (closedTriangle t), isOpen_interior⟩
 
 /-- **Judge–Mondal: Euclidean triangles have no hot spots.** Let `T` be a Euclidean triangle,
-`μ₂` its second Neumann eigenvalue, and `u ∈ H¹(T)` a nonzero weak solution of `Δu = μ₂ u` with
+`μ₂` its second Neumann eigenvalue, and `u ∈ H¹(T)` a nonzero weak solution of `-Δu = μ₂ u` with
 the Neumann condition. If `f` is continuous on the closed triangle and agrees with `u` almost
 everywhere on `T`, then every point of the closed triangle at which `f` attains its maximum or
 its minimum over the closed triangle lies on the boundary of `T`. -/
