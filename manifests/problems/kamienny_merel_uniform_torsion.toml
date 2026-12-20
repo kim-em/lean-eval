@@ -1,0 +1,17 @@
+id = "kamienny_merel_uniform_torsion"
+title = "Kamienny–Merel uniform boundedness of elliptic curve torsion"
+group = "formalization-evaluation"
+status = "draft"
+visible = true
+statement_revision = 1
+tags = []
+module = "LeanEval.NumberTheory.KamiennyMerel"
+holes = ["kamienny_merel_uniform_torsion"]
+submitter = "Edward Lockhart"
+source = "L. Merel, Bornes pour la torsion des courbes elliptiques sur les corps de nombres, Invent. Math. 124 (1996), 437–449; building on B. Mazur, Modular curves and the Eisenstein ideal, Publ. Math. IHÉS 47 (1977), 33–186, and S. Kamienny, Torsion points on elliptic curves and q-coefficients of modular forms, Invent. Math. 109 (1992), 221–229."
+notes = """
+For every d >= 1, there exists a uniform bound B such that for every number field K with [K : Q] <= d and every elliptic curve E over K, the K-rational torsion subgroup E(K)_tors (represented via Mathlib's WeierstrassCurve.Affine.Point, which includes the point at infinity 0) is finite and has cardinality at most B. Stated with zero new definitions on top of Mathlib.
+"""
+informal_solution = """
+By an argument of Faltings and Frey, uniform boundedness of |E(K)_tors| reduces to showing that no elliptic curve over a number field of degree d has a K-rational point of prime order p > p_0(d). Such a point gives a K-point of X_1(p) and hence a point of the symmetric power X_0(p)^(d). Following Mazur and Kamienny, Merel maps X_0(p)^(d) to the winding quotient J_e of J_0(p) (which has rank 0 by Kolyvagin-Logachev), proves this map is a formal immersion at the cusp infinity for large p by showing T_1, ..., T_d act linearly independently on the winding element (modular symbols), and concludes that for d > 1 there is no such torsion point when p > d^(3 d^2). Degree 1 is Mazur's theorem.
+"""

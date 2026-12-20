@@ -1,0 +1,12 @@
+{
+  "id": "torunczyk_hilbert_cube",
+  "module": "LeanEval.Topology.TorunczykHilbertCube",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.torunczyk_hilbert_cube",
+      "basename": "torunczyk_hilbert_cube",
+      "kind": "theorem",
+      "body": "/-- **Toru\u0144czyk's characterization of the Hilbert cube.** Every compact metric\nabsolute retract with the disjoint Hilbert-cube maps property is homeomorphic\nto the Hilbert cube $[0, 1]^{\\mathbb{N}}$. -/\ntheorem torunczyk_hilbert_cube (X : Type) [MetricSpace X] [CompactSpace X]\n    (hAR : TorunczykHilbertCube.IsAbsoluteRetract X)\n    (hdisj : TorunczykHilbertCube.HasDisjointCubeMaps X) :\n    Nonempty (X \u2243\u209c TorunczykHilbertCube.HilbertCube) := by\n  sorry"
+    }
+  ]
+}

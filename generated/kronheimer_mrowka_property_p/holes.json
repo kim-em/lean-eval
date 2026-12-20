@@ -1,0 +1,12 @@
+{
+  "id": "kronheimer_mrowka_property_p",
+  "module": "LeanEval.Topology.KronheimerMrowkaPropertyP",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.kronheimer_mrowka_property_p",
+      "basename": "kronheimer_mrowka_property_p",
+      "kind": "theorem",
+      "body": "/-- **Kronheimer\u2013Mrowka Property P theorem.** Every smooth knot in $S^3$ that is\nnot smoothly ambient isotopic to the unknot has Property P (no Dehn filling of\nits exterior along a non-meridional slope is simply connected). -/\ntheorem kronheimer_mrowka_property_p\n    (K : TauCeti.SmoothCircleEmbedding (\ud835\udce1 3) (sphere (0 : EuclideanSpace \u211d (Fin 4)) 1))\n    (hK : \u00ac TauCeti.SmoothEmbedding.SmoothAmbientIsotopic K TauCeti.unknot) :\n    TauCeti.HasPropertyP K := by\n  sorry"
+    }
+  ]
+}

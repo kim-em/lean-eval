@@ -24,6 +24,7 @@ supplied here.
 
 open MeasureTheory Filter Topology Real Complex
 
+set_option linter.deprecated false in
 /-- The `k`-th Fourier coefficient of a Borel measure `μ` on the circle
 `AddCircle (2π)`: `μ̂_k := ∫ exp(i k x) dμ(x)`. With mathlib's normalisation
 `fourier k x = exp(2π i k x / T)`, taking `T = 2π` gives `exp(i k x)`. -/
