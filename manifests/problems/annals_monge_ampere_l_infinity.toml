@@ -7,9 +7,9 @@ statement_revision = 1
 tags = ["annals"]
 module = "LeanEval.Geometry.MongeAmpereLInfinity"
 holes = ["MongeAmpereLInfinity.theorem_1", "MongeAmpereLInfinity.theorem_1_rescaled", "MongeAmpereLInfinity.theorem_2", "MongeAmpereLInfinity.theorem_4", "MongeAmpereLInfinity.theorem_5", "MongeAmpereLInfinity.theorem_6"]
-supported_configurations = ["latest", "rc"]
+supported_configurations = ["latest", "rc", "stable"]
 submitter = "Kim Morrison"
-source = "B. Guo, D. H. Phong and F. Tong, `On L^∞ estimates for complex Monge–Ampère equations`, Annals of Math, 198 (1) 2023, https://doi.org/10.4007/annals.2023.198.1.4 (arXiv:2106.02224). Theorems 1, 2, 4, 5 and 6, numbered as in the arXiv text."
+source = "B. Guo, D. H. Phong and F. Tong, `On L^∞ estimates for complex Monge–Ampère equations`, Annals of Math, 198 (1) 2023, 393–418, https://doi.org/10.4007/annals.2023.198.1.4 (arXiv:2106.02224). Theorems 1, 2, 4, 5 and 6, numbered as in the arXiv text."
 notes = """
 Stated against Tau Ceti's complex Hessian equation: admissible pairs `IsAdmissiblePair` with the
 structural condition `HasStructuralConstant` (∏ ∂f/∂λ_j ≥ γ), the equation `IsNormalizedSolution`
@@ -25,6 +25,5 @@ V_t⁻¹ ∫ (-φ) f(λ)^n ω_X^n. The Monge–Ampère and Hessian equations of 
 equations of the pairs ((∏ λ_j)^{1/n}, Γ_n) and ((σ_k / binom(n, k))^{1/k}, Γ_k), that is
 (ω_t + i∂∂̄φ)^n = c^n e^{nF} ω_X^n and (ω_t + i∂∂̄φ)^k ∧ ω_X^(n-k) = c^k e^{kF} ω_X^n. Constants are
 uniform over t ∈ (0, 1] and over all admissible pairs with the given γ. X is compact, Hausdorff
-and connected; without connectedness the statements are false. Needs a Tau Ceti pin containing
-`TauCeti.Geometry.Manifold.Complex.HessianEquation`, `HessianEntropy` and `DegeneratingKahler`.
+and connected; without connectedness the statements are false.
 """

@@ -5,7 +5,7 @@ import EvalTools.Markers
 # Main statements from "On `L^∞` estimates for fully non-linear partial differential equations"
 
 We formalise Theorem 1 and Corollary 1 of B. Guo and D. H. Phong, *On `L^∞` estimates for fully
-non-linear partial differential equations*, Ann. of Math. 200 (1) (2024),
+non-linear partial differential equations*, Ann. of Math. 200 (1) (2024), 365–398,
 https://doi.org/10.4007/annals.2024.200.1.6 (arXiv:2204.12549), stated with Tau Ceti's complex
 Hessian equation.
 

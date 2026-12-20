@@ -8,7 +8,7 @@ import EvalTools.Markers
 # Main statements from "On `L^∞` estimates for complex Monge–Ampère equations"
 
 We formalise Theorems 1, 2, 4, 5 and 6 of B. Guo, D. H. Phong and F. Tong, *On `L^∞` estimates
-for complex Monge–Ampère equations*, Ann. of Math. 198 (1) (2023),
+for complex Monge–Ampère equations*, Ann. of Math. 198 (1) (2023), 393–418,
 https://doi.org/10.4007/annals.2023.198.1.4 (arXiv:2106.02224), stated with Tau Ceti's complex
 Hessian equation. Theorem numbers are those of the arXiv text.
 
