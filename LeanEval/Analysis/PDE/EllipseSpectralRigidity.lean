@@ -59,11 +59,13 @@ def ellipse (a b : ℝ) : Opens (EuclideanSpace ℝ (Fin 2)) :=
 semi-minor axis `b`. -/
 def eccentricity (a b : ℝ) : ℝ := Real.sqrt (1 - (b / a) ^ 2)
 
-/-- The `k`-th **Dirichlet eigenvalue** of `-Δ` on `Ω`, from `k = 0`, with multiplicity. -/
+/-- The `k`-th Courant–Fischer min–max value of `-Δ` on `H¹₀(Ω)`, from `k = 0`. On a bounded
+smooth domain it is the `k`-th **Dirichlet eigenvalue**, with multiplicity. -/
 abbrev dirichletEigenvalue (Ω : Opens (EuclideanSpace ℝ (Fin 2))) (k : ℕ) : ℝ :=
   TauCeti.PDE.dirichletEigenvalue volume Ω (fun _ ↦ 1) 0 0 k
 
-/-- The `k`-th **Neumann eigenvalue** of `-Δ` on `Ω`, from `k = 0`, with multiplicity. -/
+/-- The `k`-th Courant–Fischer min–max value of `-Δ` on `H¹_∅(Ω)`, from `k = 0`. On a bounded
+smooth domain it is the `k`-th **Neumann eigenvalue**, with multiplicity. -/
 abbrev neumannEigenvalue (Ω : Opens (EuclideanSpace ℝ (Fin 2))) (k : ℕ) : ℝ :=
   TauCeti.PDE.mixedEigenvalue volume Ω ∅ (fun _ ↦ 1) 0 0 k
 
