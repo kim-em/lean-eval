@@ -1,0 +1,12 @@
+{
+  "id": "martin_steel_projective_determinacy",
+  "module": "LeanEval.SetTheory.MartinSteelProjectiveDeterminacy",
+  "holes": [
+    {
+      "name": "LeanEval.SetTheory.martin_steel_projective_determinacy",
+      "basename": "martin_steel_projective_determinacy",
+      "kind": "theorem",
+      "body": "/-- **Martin\u2013Steel projective determinacy theorem.** If $n \\ge 1$ and there\nexist $n$ strictly increasing Woodin cardinals $\\delta_0 < \\cdots < \\delta_{n-1}$\nstrictly below a measurable cardinal $\\kappa$, then every\n$\\boldsymbol{\\Pi}^1_{n+1}$ subset of Baire space $\\mathbb{N}^{\\mathbb{N}}$ is\ndetermined. -/\ntheorem martin_steel_projective_determinacy {n : \u2115} (hn : 1 \u2264 n)\n    {\u03b4 : Fin n \u2192 Cardinal.{u}} {\u03ba : Cardinal.{u}}\n    (hmono : StrictMono \u03b4)\n    (hwoodin : \u2200 i : Fin n, MartinSteelProjectiveDeterminacy.IsWoodinCardinal (\u03b4 i))\n    (hlt : \u2200 i : Fin n, \u03b4 i < \u03ba)\n    (h\u03ba : MartinSteelProjectiveDeterminacy.IsMeasurableCardinal \u03ba)\n    {A : Set (\u2115 \u2192 \u2115)} (hA : MartinSteelProjectiveDeterminacy.IsProjectivePi (n + 1) A) :\n    MartinSteelProjectiveDeterminacy.IsDetermined A := by\n  sorry"
+    }
+  ]
+}

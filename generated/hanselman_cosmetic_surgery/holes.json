@@ -1,0 +1,12 @@
+{
+  "id": "hanselman_cosmetic_surgery",
+  "module": "LeanEval.Topology.HanselmanCosmeticSurgery",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.hanselman_cosmetic_surgery",
+      "basename": "hanselman_cosmetic_surgery",
+      "kind": "theorem",
+      "body": "/-- **Hanselman's cosmetic surgery theorem.** If two distinct slopes $s_1, s_2$\non the exterior of a nontrivial smooth knot $K$ in $S^3$ are purely cosmetic\n(their Dehn fillings admit an orientation-preserving homeomorphism respecting\nthe ambient orientation $o$ of $S^3$), then their surgery coefficients in the\npreferred framing are $r$ and $-r$ for some rational $r$ with $|r| = 2$ or\n$|r| = 1 / q$ ($q \\in \\mathbb{N}$, $q > 0$). -/\ntheorem hanselman_cosmetic_surgery\n    (o : TauCeti.HomologicalOrientation (sphere (0 : EuclideanSpace \u211d (Fin 4)) 1)\n      (EuclideanSpace \u211d (Fin 3)) 3)\n    (K : TauCeti.SmoothCircleEmbedding (\ud835\udce1 3) (sphere (0 : EuclideanSpace \u211d (Fin 4)) 1))\n    (\u03a6 : TauCeti.SolidTorus \u2192 sphere (0 : EuclideanSpace \u211d (Fin 4)) 1)\n    (h : TauCeti.IsSolidTorusNeighborhood K \u03a6)\n    (s\u2081 s\u2082 : TauCeti.Slope h.framedBoundaryTorus.H)\n    (hK : \u00ac TauCeti.SmoothEmbedding.SmoothAmbientIsotopic K TauCeti.unknot)\n    (hc : h.IsPurelyCosmetic o s\u2081 s\u2082) (hne : s\u2081 \u2260 s\u2082) :\n    \u2203 r : \u211a,\n      (h.preferredFramedBoundaryTorus\n        (TauCeti.isZero_reducedSingularHomologyFunctor_one_sphere_euclideanSpace_fin_four\n          (ModuleCat.of \u2124 \u2124))\n        (TauCeti.isZero_reducedSingularHomologyFunctor_two_sphere_euclideanSpace_fin_four\n          (ModuleCat.of \u2124 \u2124))).value s\u2081 = r \u2227\n      (h.preferredFramedBoundaryTorus\n        (TauCeti.isZero_reducedSingularHomologyFunctor_one_sphere_euclideanSpace_fin_four\n          (ModuleCat.of \u2124 \u2124))\n        (TauCeti.isZero_reducedSingularHomologyFunctor_two_sphere_euclideanSpace_fin_four\n          (ModuleCat.of \u2124 \u2124))).value s\u2082 = ((-r : \u211a) : OnePoint \u211a) \u2227\n      (|r| = 2 \u2228 \u2203 q : \u2115, 0 < q \u2227 |r| = (q : \u211a)\u207b\u00b9) := by\n  sorry"
+    }
+  ]
+}
