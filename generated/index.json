@@ -3099,6 +3099,21 @@
     "generated_path": "generated/isoperimetric_inequality"
   },
   {
+    "id": "ivan_jaffe_diamond_saturation",
+    "title": "Ivan\u2013Jaffe: the induced saturation number of the diamond is n + 1",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Himanshu Gupta",
+    "module": "LeanEval.Combinatorics.DiamondSaturation",
+    "holes": [
+      "ivan_jaffe_diamond_saturation"
+    ],
+    "generated_path": "generated/ivan_jaffe_diamond_saturation"
+  },
+  {
     "id": "ivanov_burnside_even",
     "title": "Ivanov's solution of the bounded Burnside problem for even exponents",
     "group": "formalization-evaluation",
