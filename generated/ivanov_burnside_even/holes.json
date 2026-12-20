@@ -1,0 +1,12 @@
+{
+  "id": "ivanov_burnside_even",
+  "module": "LeanEval.GroupTheory.IvanovBurnsideEven",
+  "holes": [
+    {
+      "name": "LeanEval.GroupTheory.ivanov_burnside_even",
+      "basename": "ivanov_burnside_even",
+      "kind": "theorem",
+      "body": "/-- **Ivanov's solution of the bounded Burnside problem for even exponents.**\nFor every $m \\ge 2$ and every $n \\ge 2^{48}$ divisible by $2^9$, there exists an\ninfinite $m$-generated group of exponent dividing $n$. -/\ntheorem ivanov_burnside_even {m n : \u2115} (hm : 2 \u2264 m) (hn : 2 ^ 48 \u2264 n) (hdvd : 2 ^ 9 \u2223 n) :\n    \u2203 (G : Type) (_ : Group G),\n      Infinite G \u2227\n      (\u2203 g : Fin m \u2192 G, Subgroup.closure (Set.range g) = \u22a4) \u2227\n      \u2200 x : G, x ^ n = 1 := by\n  sorry"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "goldfeld_gross_zagier_class_number",
+  "module": "LeanEval.NumberTheory.GoldfeldGrossZagier",
+  "holes": [
+    {
+      "name": "LeanEval.NumberTheory.goldfeld_gross_zagier_class_number",
+      "basename": "goldfeld_gross_zagier_class_number",
+      "kind": "theorem",
+      "body": "/-- **Goldfeld\u2013Gross\u2013Zagier\u2013Oesterl\u00e9 effective imaginary quadratic class number\nbound.** For every quadratic number field $K$ of negative discriminant\n$D = \\mathrm{discr}(K) < 0$, with $\\Delta = |D|$, the class number $h(K)$\nsatisfies\n$\\frac{1}{7000} (\\log \\Delta) \\prod_{p \\mid \\Delta,\\, p \\ne \\Delta}\n  (1 - \\lfloor 2\\sqrt{p}\\rfloor / (p + 1)) < h(K)$. -/\ntheorem goldfeld_gross_zagier_class_number\n    (K : Type) [Field K] [NumberField K]\n    (hdeg : Module.finrank \u211a K = 2) (hneg : NumberField.discr K < 0) :\n    let \u0394 : \u2115 := (NumberField.discr K).natAbs\n    (1 / 7000 : \u211d) * Real.log (\u0394 : \u211d) *\n      (\u220f p \u2208 \u0394.primeFactors.erase \u0394,\n        (1 - (Nat.floor (2 * Real.sqrt (p : \u211d)) : \u211d) / ((p : \u211d) + 1))) <\n      (NumberField.classNumber K : \u211d) := by\n  sorry"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+id = "jensen_covering_lemma"
+title = "Jensen's covering lemma for Godel's constructible universe L"
+group = "formalization-evaluation"
+status = "draft"
+visible = true
+statement_revision = 1
+tags = []
+module = "LeanEval.SetTheory.JensenCoveringLemma"
+holes = ["jensen_covering_lemma"]
+supported_configurations = ["latest", "rc", "stable"]
+submitter = "Edward Lockhart"
+source = "K. J. Devlin and R. B. Jensen, Marginalia to a theorem of Silver, in ISILC Logic Conference (Proc. Internat. Summer Inst. and Logic Colloq., Kiel, 1974), Lecture Notes in Math. 499, Springer (1975), 115–142; T. Jech, Set Theory, 3rd Millennium ed., Springer (2003), Theorems 18.20 and 18.30."
+notes = """
+Stated purely in Mathlib (universe-polymorphic in u) using ZFSet, Ordinal, Cardinal, and FirstOrder.Language: L is defined via transfinite recursion of first-order definable powersets, 0^# is defined via Kunen's equivalent existence of a nontrivial elementary embedding j : L -> L, and assuming not 0^#, every set X of ordinals with aleph_1 <= |X| is contained in a set Y in L of ordinals with |Y| = |X|.
+"""
+informal_solution = """
+Follow the proof of Jech, Set Theory (3rd ed.), Theorem 18.30. Assume 0^# does not exist and fix a counterexample X subseteq tau, with tau and then |X| minimal; minimality makes tau a cardinal of L. Take a suitably closed elementary submodel N of L_tau containing X with |N| = |X|, let pi : L_eta -> L_tau be the inverse of its transitive collapse, and use the minimality assumptions to show that pi is not the identity and that eta is a cardinal of L. Extend pi, via the L-ultrafilter it induces at its critical point, to an elementary embedding L_delta -> L_epsilon between larger levels of L with critical point below |delta|. Such an embedding yields 0^#, a contradiction. By Kunen's theorem (Jech, Theorem 18.20) the existence of 0^# is equivalent to the existence of a nontrivial elementary embedding j : L -> L, which is the form of the hypothesis used in the formal statement.
+"""

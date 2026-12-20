@@ -1,0 +1,12 @@
+{
+  "id": "miyanishi_lnd_kernel",
+  "module": "LeanEval.AlgebraicGeometry.MiyanishiLndKernel",
+  "holes": [
+    {
+      "name": "LeanEval.AlgebraicGeometry.miyanishi_lnd_kernel",
+      "basename": "miyanishi_lnd_kernel",
+      "kind": "theorem",
+      "body": "/-- **Miyanishi's kernel theorem for locally nilpotent derivations on\n$k[X_0, X_1, X_2]$.** Over any field $k$ of characteristic zero, if $D$ is a\nnonzero locally nilpotent $k$-derivation on $k[X_0, X_1, X_2]$, then its kernel\nis generated as a $k$-algebra by two algebraically independent polynomials\n(equivalently, $\\ker D \\cong_k k[Y_0, Y_1]$). -/\ntheorem miyanishi_lnd_kernel\n    {k : Type} [Field k] [CharZero k]\n    (D : Derivation k (MvPolynomial (Fin 3) k) (MvPolynomial (Fin 3) k))\n    (hD_ne : D \u2260 0)\n    (hD_nil : \u2200 f : MvPolynomial (Fin 3) k, \u2203 n : \u2115, (D^[n]) f = 0) :\n    \u2203 f g : MvPolynomial (Fin 3) k,\n      AlgebraicIndependent k ![f, g] \u2227\n      (Algebra.adjoin k ({f, g} : Set (MvPolynomial (Fin 3) k)) :\n        Set (MvPolynomial (Fin 3) k)) = {p | D p = 0} := by\n  sorry"
+    }
+  ]
+}

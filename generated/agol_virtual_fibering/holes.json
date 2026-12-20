@@ -1,0 +1,12 @@
+{
+  "id": "agol_virtual_fibering",
+  "module": "LeanEval.Topology.AgolVirtualFibering",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.agol_virtual_fibering",
+      "basename": "agol_virtual_fibering",
+      "kind": "theorem",
+      "body": "/-- **Agol's virtual fibering theorem.** Every closed hyperbolic smooth\n$3$-manifold admits a connected finite-sheeted covering space that fibers over\nthe circle $S^1$. -/\ntheorem agol_virtual_fibering\n    (M : Type) [MetricSpace M] [ChartedSpace (EuclideanSpace \u211d (Fin 3)) M]\n    [IsManifold (\ud835\udce1 3) \u221e M] [CompactSpace M] [ConnectedSpace M]\n    (hM : TauCeti.IsHyperbolic (I := \ud835\udce1 3) (M := M)) :\n    TauCeti.IsVirtuallyFibered M := by\n  sorry"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "furuta_ten_eighths",
+  "module": "LeanEval.Topology.FurutaTenEighths",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.furuta_ten_eighths",
+      "basename": "furuta_ten_eighths",
+      "kind": "theorem",
+      "body": "/-- **Furuta's $10/8$ theorem.** For every closed simply connected oriented\nsmooth $4$-manifold $(M, o)$ with even indefinite intersection form\n($b_2^+(M) > 0$ and $b_2^-(M) > 0$), $10 |\\sigma(M)| + 16 \\le 8 b_2(M)$. -/\ntheorem furuta_ten_eighths\n    {M : Type} [TopologicalSpace M] [T2Space M] [CompactSpace M] [SimplyConnectedSpace M]\n    [ChartedSpace (EuclideanSpace \u211d (Fin 4)) M] [IsManifold (\ud835\udce1 4) \u221e M]\n    (o : TauCeti.HomologicalOrientation M (EuclideanSpace \u211d (Fin 4)) 4)\n    (heven : \u2200 x, Even (FurutaTenEighths.intersectionForm o x x))\n    (hpos : 0 < FurutaTenEighths.b2Pos o) (hneg : 0 < FurutaTenEighths.b2Neg o) :\n    10 * |FurutaTenEighths.signature o| + 16 \u2264 8 * (FurutaTenEighths.b2 M : \u2124) := by\n  sorry"
+    }
+  ]
+}

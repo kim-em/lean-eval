@@ -1,0 +1,12 @@
+{
+  "id": "agol_virtual_haken",
+  "module": "LeanEval.Topology.AgolVirtualHaken",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.agol_virtual_haken",
+      "basename": "agol_virtual_haken",
+      "kind": "theorem",
+      "body": "/-- **Agol's virtual Haken theorem.** Every closed hyperbolic smooth\n$3$-manifold admits a connected finite-sheeted Haken cover. -/\ntheorem agol_virtual_haken\n    (M : Type) [MetricSpace M] [ChartedSpace (EuclideanSpace \u211d (Fin 3)) M]\n    [IsManifold (\ud835\udce1 3) \u221e M] [CompactSpace M] [ConnectedSpace M]\n    (hM : TauCeti.IsHyperbolic (I := \ud835\udce1 3) (M := M)) :\n    TauCeti.IsVirtuallyHaken M := by\n  sorry"
+    }
+  ]
+}
