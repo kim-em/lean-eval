@@ -19,8 +19,8 @@ continuous rotational invariant curves, then `γ` is an ellipse.
 
 * The table is Tau Ceti's `TauCeti.StrictConvexBilliardTable o`: an `L`-periodic unit-speed
   parametrization `χ : ℝ → E` of a strictly convex curve in an oriented Euclidean plane `E`,
-  positively oriented, injective on `[0, L)`. It is `C²` (`ContDiff ℝ 2 χ`) with positive
-  curvature (`χ'' ≠ 0`, the curvature of a unit-speed curve being `‖χ''‖`).
+  positively oriented, injective on `[0, L)`. It is additionally assumed `C²` (`ContDiff ℝ 2 χ`)
+  with positive curvature (`χ'' ≠ 0`, the curvature of a unit-speed curve being `‖χ''‖`).
 * States are written in the coordinates `(s, v)` with `v = cos δ ∈ (-1, 1)`, and the billiard
   map is lifted to `χ.nextCollision` on the strip `ℝ × (-1, 1)`. The boundary `{δ = 0}` is
   `{v = 1}`, where rotation numbers tend to `0`.

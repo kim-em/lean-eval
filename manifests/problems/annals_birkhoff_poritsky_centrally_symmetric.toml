@@ -11,7 +11,7 @@ supported_configurations = ["latest", "rc", "stable"]
 submitter = "Kim Morrison"
 source = "M. Bialy and A. E. Mironov, `The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables`, Annals of Math, 196 (1) 2022, 389–413, https://doi.org/10.4007/annals.2022.196.1.2 (arXiv:2008.03566). Theorem 1.1."
 notes = """
-Stated against Tau Ceti's `StrictConvexBilliardTable` (a C² table with χ'' ≠ 0) and its lifted
+Stated against Tau Ceti's `StrictConvexBilliardTable`, additionally assumed C² with χ'' ≠ 0, and its lifted
 billiard map `nextCollision` on the strip ℝ × (-1, 1), in the coordinates (s, v = cos δ), where the
 boundary {δ = 0} is {v = 1}. Rotational invariant curves are taken as invariant graphs
 (`IsInvariantGraph`) with rotation numbers `IsInvariantGraph.rotationNumber`; by Birkhoff's theorem
