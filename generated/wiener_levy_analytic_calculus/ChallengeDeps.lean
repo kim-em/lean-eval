@@ -22,6 +22,7 @@ noncomputable section
 
 variable {T : ℝ} [Fact (0 < T)]
 
+set_option linter.deprecated false in
 /-- The Wiener-algebra predicate on the additive circle: a continuous
 complex-valued function whose Fourier coefficients are absolutely summable.
 For complex series, `Summable` is equivalent to absolute summability of the

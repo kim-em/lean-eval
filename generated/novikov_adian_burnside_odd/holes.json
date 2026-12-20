@@ -1,0 +1,12 @@
+{
+  "id": "novikov_adian_burnside_odd",
+  "module": "LeanEval.GroupTheory.NovikovAdianBurnsideOdd",
+  "holes": [
+    {
+      "name": "LeanEval.GroupTheory.novikov_adian_burnside_odd",
+      "basename": "novikov_adian_burnside_odd",
+      "kind": "theorem",
+      "body": "/-- **Novikov\u2013Adian solution of the bounded Burnside problem for odd\nexponents.** For every $m \\ge 2$ and every odd $n \\ge 665$, there exists an\ninfinite $m$-generated group of exponent dividing $n$. -/\ntheorem novikov_adian_burnside_odd {m n : \u2115} (hm : 2 \u2264 m) (hodd : Odd n) (hn : 665 \u2264 n) :\n    \u2203 (G : Type) (_ : Group G),\n      Infinite G \u2227\n      (\u2203 g : Fin m \u2192 G, Subgroup.closure (Set.range g) = \u22a4) \u2227\n      \u2200 x : G, x ^ n = 1 := by\n  sorry"
+    }
+  ]
+}

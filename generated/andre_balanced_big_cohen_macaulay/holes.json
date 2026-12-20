@@ -1,0 +1,12 @@
+{
+  "id": "andre_balanced_big_cohen_macaulay",
+  "module": "LeanEval.RingTheory.AndreBigCohenMacaulay",
+  "holes": [
+    {
+      "name": "LeanEval.RingTheory.andre_balanced_big_cohen_macaulay",
+      "basename": "andre_balanced_big_cohen_macaulay",
+      "kind": "theorem",
+      "body": "/-- **Existence of balanced big Cohen\u2013Macaulay algebras (Hochster\u2013Huneke;\nAndr\u00e9 2018).** Every $\\mathfrak{m}$-adically complete Noetherian local integral\ndomain $(R, \\mathfrak{m})$ admits a commutative $R$-algebra $B$ such that\n$\\mathfrak{m} B \\ne B$ and every system of parameters of $R$ (a list of length\n$\\dim R$ whose spanned ideal has radical $\\mathfrak{m}$) is a $B$-regular\nsequence. -/\ntheorem andre_balanced_big_cohen_macaulay\n    (R : Type) [CommRing R] [IsLocalRing R] [IsNoetherianRing R] [IsDomain R]\n    [IsAdicComplete (IsLocalRing.maximalIdeal R) R] :\n    \u2203 (B : Type) (_ : CommRing B) (_ : Algebra R B),\n      IsLocalRing.maximalIdeal R \u2022 (\u22a4 : Submodule R B) \u2260 \u22a4 \u2227\n      \u2200 x : List R,\n        (x.length : WithBot \u2115\u221e) = ringKrullDim R \u2192\n        (Ideal.span {r : R | r \u2208 x}).radical = IsLocalRing.maximalIdeal R \u2192\n        RingTheory.Sequence.IsRegular B x := by\n  sorry"
+    }
+  ]
+}

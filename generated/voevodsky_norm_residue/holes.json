@@ -1,0 +1,12 @@
+{
+  "id": "voevodsky_norm_residue",
+  "module": "LeanEval.AlgebraicTopology.VoevodskyNormResidue",
+  "holes": [
+    {
+      "name": "LeanEval.AlgebraicTopology.voevodsky_norm_residue",
+      "basename": "voevodsky_norm_residue",
+      "kind": "theorem",
+      "body": "/-- **Voevodsky's norm residue isomorphism theorem (Bloch\u2013Kato conjecture).**\nFor every field $F$, every natural number $m$ invertible in $F$, and every\n$n \\in \\mathbb{N}$, there is an isomorphism of abelian groups\n$K_n^{\\mathrm{M}}(F) / m K_n^{\\mathrm{M}}(F) \\xrightarrow{\\sim}\nH_{\\mathrm{cont}}^n(G_F, \\mu_m^{\\otimes n})$ mapping every pure Milnor symbol\n$\\{u_0, \\dots, u_{n-1}\\} \\bmod m$ to the iterated cup product\n$\\kappa(u_0) \\smile \\cdots \\smile \\kappa(u_{n-1})$ of Kummer classes. -/\ntheorem voevodsky_norm_residue\n    (F : Type) [Field F] {m : \u2115} (hm : IsUnit (m : F)) (n : \u2115) :\n    \u2203 e : VoevodskyNormResidue.MilnorKGroupMod F m n \u2243+\n        continuousCohomology n (VoevodskyNormResidue.tateTwistRep F m n),\n      \u2200 u : Fin n \u2192 F\u02e3,\n        e (VoevodskyNormResidue.milnorSymbolMod F m n u) =\n          VoevodskyNormResidue.iteratedKummerCup F m hm n u := by\n  sorry"
+    }
+  ]
+}

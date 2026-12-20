@@ -1,0 +1,12 @@
+{
+  "id": "maynard_primes_restricted_digits",
+  "module": "LeanEval.NumberTheory.MaynardRestrictedDigits",
+  "holes": [
+    {
+      "name": "LeanEval.NumberTheory.maynard_primes_restricted_digits",
+      "basename": "maynard_primes_restricted_digits",
+      "kind": "theorem",
+      "body": "/-- **Maynard's missing-digit primes theorem.** For every decimal digit\n$d \\in \\{0, \\dots, 9\\}$, infinitely many prime numbers omit $d$ in their\nbase-$10$ expansion. -/\ntheorem maynard_primes_restricted_digits {d : \u2115} (hd : d < 10) :\n    {p : \u2115 | p.Prime \u2227 d \u2209 Nat.digits 10 p}.Infinite := by\n  sorry"
+    }
+  ]
+}
