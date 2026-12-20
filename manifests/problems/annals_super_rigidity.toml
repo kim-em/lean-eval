@@ -1,0 +1,28 @@
+id = "annals_super_rigidity"
+title = "Transversality and super-rigidity for multiply covered holomorphic curves"
+group = "formalization-evaluation"
+status = "draft"
+visible = true
+statement_revision = 1
+tags = ["annals"]
+module = "LeanEval.Geometry.SuperRigidity"
+holes = ["SuperRigidity.super_rigidity", "SuperRigidity.super_rigidity_four", "SuperRigidity.transversality_unbranched", "SuperRigidity.transversality_branched"]
+supported_configurations = ["latest", "rc", "stable"]
+submitter = "Kim Morrison"
+source = "C. Wendl, `Transversality and super-rigidity for multiply covered holomorphic curves`, Annals of Math, 198 (1) 2023, 93–230, https://doi.org/10.4007/annals.2023.198.1.2 (arXiv:1609.09867). Theorems A, B and C."
+notes = """
+Stated against Tau Ceti. Theorem A is split by dimension: `super_rigidity` (dim M ≥ 6) and
+`super_rigidity_four` (dim M = 4, genus 0 or 1). n is the complex dimension of a model fibre G
+with dim_ℝ M = 2n. The linearized Cauchy–Riemann operator is Tau Ceti's
+`linearizedCauchyRiemannOperator` on the complex bundle u*(TM, J)
+(`pullbackComplexStructure`), which is half of Wendl's D_u; smooth sections are
+`ContMDiffSection`s and smooth (0,1)-forms are Tau Ceti's `smoothZeroOneSections`. The index is
+Wendl's ind(u) = (n - 3)χ(S) + 2c₁(u), with c₁(u) Tau Ceti's `firstChernClass` of u*(TM, J)
+evaluated on the complex fundamental class of S. The generalized tangent bundle T_u is Tau Ceti's
+`generalizedTangentSpace`. Tau Ceti's normal operator exists only for embeddings, so D^N on
+N = u*TM / T_u is expressed through D_u and T_u: super-rigidity (injectivity of D^N for all
+covers) and Fredholm regularity (surjectivity of D^N, the criterion of the paper's
+Proposition 2.2) are stated as D_u modulo T_u-valued sections and forms. In Theorem C, a
+perturbed complex structure on a domain is a Riemann surface with a diffeomorphism from the
+original, and closeness is in the C^∞ topologies of Tau Ceti.
+"""
