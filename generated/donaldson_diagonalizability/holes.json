@@ -1,0 +1,12 @@
+{
+  "id": "donaldson_diagonalizability",
+  "module": "LeanEval.Topology.DonaldsonDiagonalizability",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.donaldson_diagonalizability",
+      "basename": "donaldson_diagonalizability",
+      "kind": "theorem",
+      "body": "/-- **Donaldson's diagonalizability theorem.** If a closed connected oriented\nsmooth $4$-manifold $(M, o)$ has positive-definite intersection form modulo\ntorsion ($Q_M(\\alpha, \\alpha) > 0$ for every non-torsion class\n$\\alpha \\in H^2(M; \\mathbb{Z})$), then $(H^2(M; \\mathbb{Z}) / \\mathrm{Tors}, Q_M)$\nis isometric over $\\mathbb{Z}$ to the standard diagonal lattice\n$(\\mathbb{Z}^n, \\sum_{i=1}^n x_i y_i)$ for some $n \\in \\mathbb{N}$: there exists\na surjective $\\mathbb{Z}$-linear map $f : H^2(M; \\mathbb{Z}) \\to \\mathbb{Z}^n$\nwith kernel $\\mathrm{Tors}(H^2(M; \\mathbb{Z}))$ such that\n$Q_M(\\alpha, \\beta) = \\sum_{i=1}^n f(\\alpha)_i f(\\beta)_i$ for all\n$\\alpha, \\beta \\in H^2(M; \\mathbb{Z})$. -/\ntheorem donaldson_diagonalizability\n    {M : Type} [TopologicalSpace M] [T2Space M] [CompactSpace M] [ConnectedSpace M]\n    [ChartedSpace (EuclideanSpace \u211d (Fin 4)) M] [IsManifold (\ud835\udce1 4) \u221e M]\n    (o : TauCeti.HomologicalOrientation M (EuclideanSpace \u211d (Fin 4)) 4)\n    (hpos : \u2200 \u03b1 : (TopCat.of M).integralCohomology 2,\n      \u03b1 \u2209 Submodule.torsion \u2124 ((TopCat.of M).integralCohomology 2) \u2192\n      0 < DonaldsonDiagonalizability.intersectionForm o \u03b1 \u03b1) :\n    \u2203 (n : \u2115) (f : (TopCat.of M).integralCohomology 2 \u2192\u2097[\u2124] (Fin n \u2192 \u2124)),\n      Function.Surjective f \u2227\n      LinearMap.ker f = Submodule.torsion \u2124 ((TopCat.of M).integralCohomology 2) \u2227\n      \u2200 \u03b1 \u03b2 : (TopCat.of M).integralCohomology 2,\n        DonaldsonDiagonalizability.intersectionForm o \u03b1 \u03b2 =\n          \u2211 i : Fin n, f \u03b1 i * f \u03b2 i := by\n  sorry"
+    }
+  ]
+}

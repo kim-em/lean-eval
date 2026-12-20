@@ -1,0 +1,12 @@
+{
+  "id": "affine_plane_cancellation",
+  "module": "LeanEval.AlgebraicGeometry.AffinePlaneCancellation",
+  "holes": [
+    {
+      "name": "LeanEval.AlgebraicGeometry.affine_plane_cancellation",
+      "basename": "affine_plane_cancellation",
+      "kind": "theorem",
+      "body": "/-- **Fujita\u2013Miyanishi\u2013Sugie\u2013Russell\u2013Kambayashi affine plane cancellation\ntheorem.** Over any perfect field $k$, if a commutative $k$-algebra $A$\nsatisfies $A[T_0, \\dots, T_{m-1}] \\cong_k k[X_0, \\dots, X_{m+1}]$ for some\n$m \\in \\mathbb{N}$, then $A \\cong_k k[X_0, X_1]$. -/\ntheorem affine_plane_cancellation\n    {k A : Type} [Field k] [PerfectField k] [CommRing A] [Algebra k A]\n    (m : \u2115) (h : Nonempty (MvPolynomial (Fin m) A \u2243\u2090[k] MvPolynomial (Fin (m + 2)) k)) :\n    Nonempty (A \u2243\u2090[k] MvPolynomial (Fin 2) k) := by\n  sorry"
+    }
+  ]
+}

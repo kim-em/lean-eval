@@ -1,0 +1,12 @@
+{
+  "id": "host_kra_ziegler_structure",
+  "module": "LeanEval.Dynamics.HostKraZieglerStructure",
+  "holes": [
+    {
+      "name": "LeanEval.Dynamics.host_kra_ziegler_structure",
+      "basename": "host_kra_ziegler_structure",
+      "kind": "theorem",
+      "body": "/-- **Host\u2013Kra\u2013Ziegler structure theorem.** For every ergodic invertible\nmeasure-preserving transformation $T$ on a standard Borel probability space\n$(X, \\mu)$ and every integer $s \\ge 1$, there exist an ergodic $s$-step\npronilsystem $(Z, \\nu, S)$ and a measurable factor map $\\pi : X \\to Z$\n($\\pi_* \\mu = \\nu$ and $\\pi(T x) = S(\\pi(x))$ for $\\mu$-a.e. $x$) whose\npullback $\\sigma$-algebra $\\pi^{-1}(\\mathcal{B}_Z)$ is the exact characteristic\nfactor for the Gowers\u2013Host\u2013Kra uniformity seminorm $\\|\\cdot\\|_{U^{s+1}}$: for\nevery $f \\in L^\\infty(X, \\mu)$, $\\|f\\|_{U^{s+1}}^{2^{s+1}} = 0$ if and only if\n$\\mathbb{E}_\\mu[f \\mid \\pi^{-1}(\\mathcal{B}_Z)] = 0$ $\\mu$-almost everywhere. -/\ntheorem host_kra_ziegler_structure\n    {X : Type} [mX : MeasurableSpace X] [StandardBorelSpace X]\n    {\u03bc : Measure X} [IsProbabilityMeasure \u03bc]\n    (T : X \u2243\u1d50 X) (hT : Ergodic T \u03bc) {s : \u2115} (hs : 1 \u2264 s) :\n    \u2203 (Z : Type) (_ : TopologicalSpace Z) (mZ : MeasurableSpace Z)\n      (\u03bd : Measure Z) (S : Z \u2192 Z) (\u03c0 : X \u2192 Z),\n      HostKraZieglerStructure.IsPronilsystem s \u03bd S \u2227\n      Ergodic S \u03bd \u2227\n      Measurable \u03c0 \u2227\n      Measure.map \u03c0 \u03bc = \u03bd \u2227\n      (\u2200\u1d50 x \u2202\u03bc, \u03c0 (T x) = S (\u03c0 x)) \u2227\n      \u2200 f : X \u2192 \u2102, MemLp f \u22a4 \u03bc \u2192\n        (HostKraZieglerStructure.hostKraBoxFunctional \u03bc T (s + 1) f = 0 \u2194\n          \u03bc[f | mZ.comap \u03c0] =\u1d50[\u03bc] 0) := by\n  sorry"
+    }
+  ]
+}

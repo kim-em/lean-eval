@@ -1,0 +1,12 @@
+{
+  "id": "clique_density",
+  "module": "LeanEval.Combinatorics.CliqueDensity",
+  "holes": [
+    {
+      "name": "LeanEval.Combinatorics.CliqueDensity.clique_density",
+      "basename": "clique_density",
+      "kind": "theorem",
+      "body": "/-- **Reiher's clique density theorem** (Lov\u00e1sz\u2013Simonovits conjecture):\nfor every `r \u2265 3`, `s \u2265 1`, `\u03b1 \u2208 [0, 1 / s]`, and every simple graph `G` on `n`\nvertices with at least `(s / (2 * (s + 1))) * (1 - \u03b1 ^ 2) * n ^ 2` edges, `G`\ncontains at least\n`(1 / (s + 1) ^ r) * Nat.choose (s + 1) r * (1 + \u03b1) ^ (r - 1) * (1 - (r - 1) * \u03b1) * n ^ r`\ncliques of size `r`. -/\ntheorem clique_density (n r s : \u2115) (hr : 3 \u2264 r) (hs : 1 \u2264 s) (\u03b1 : \u211d)\n    (h\u03b10 : 0 \u2264 \u03b1) (h\u03b11 : \u03b1 \u2264 1 / (s : \u211d))\n    (G : SimpleGraph (Fin n)) [DecidableRel G.Adj]\n    (hE : (s : \u211d) / (2 * ((s : \u211d) + 1)) * (1 - \u03b1 ^ 2) * (n : \u211d) ^ 2 \u2264 (G.edgeFinset.card : \u211d)) :\n    (1 / ((s : \u211d) + 1) ^ r) * (Nat.choose (s + 1) r : \u211d) *\n      (1 + \u03b1) ^ (r - 1) * (1 - ((r : \u211d) - 1) * \u03b1) * (n : \u211d) ^ r \u2264\n        ((G.cliqueFinset r).card : \u211d) := by\n  sorry"
+    }
+  ]
+}

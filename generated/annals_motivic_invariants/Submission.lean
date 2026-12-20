@@ -23,14 +23,15 @@ namespace Submission
 
 open _root_.AlgebraicGeometry
 open _root_.AlgebraicGeometry.Scheme
-open _root_.AlgebraicGeometry.Scheme.BirationalMap
-open _root_.AlgebraicGeometry.Scheme.BirationalMap.IsOver
-open _root_.AlgebraicGeometry.Scheme.BirationalMap.mk
-open _root_.AlgebraicGeometry.Scheme.Opens
 open _root_.AlgebraicGeometry.Scheme.PartialIso
 open _root_.AlgebraicGeometry.Scheme.PartialIso.IsPseudoIso
-open _root_.AlgebraicGeometry.Scheme.PartialMap
 open _root_.MotivicInvariants
+open _root_.MotivicInvariants.BirationalMap
+open _root_.MotivicInvariants.BirationalMap.IsOver
+open _root_.MotivicInvariants.BirationalMap.mk
+open _root_.MotivicInvariants.Opens
+open _root_.MotivicInvariants.PartialIso
+open _root_.MotivicInvariants.PartialMap
 open _root_.MotivicInvariants.PseudoRegularization
 open _root_.MotivicInvariants.Variety
 set_option autoImplicit false
@@ -41,9 +42,9 @@ noncomputable section
 
 section Mathlib
 
-namespace AlgebraicGeometry.Scheme
+namespace MotivicInvariants
 
-open CategoryTheory
+open CategoryTheory AlgebraicGeometry Scheme
 
 
 
@@ -98,11 +99,11 @@ variable [IrreducibleSpace X] [IrreducibleSpace Y]
 
 
 instance (S : Scheme.{u}) [X.Over S] (f : birationalAutOver X S) :
-    (f : X.BirationalMap X).IsOver S := f.2
+    (f : BirationalMap X X).IsOver S := f.2
 
 
 
-end AlgebraicGeometry.Scheme
+end MotivicInvariants
 
 end Mathlib
 

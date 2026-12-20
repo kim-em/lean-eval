@@ -1,0 +1,12 @@
+{
+  "id": "rokhlin_signature",
+  "module": "LeanEval.Topology.RokhlinSignature",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.rokhlin_signature",
+      "basename": "rokhlin_signature",
+      "kind": "theorem",
+      "body": "/-- **Rokhlin's signature theorem.** For every closed simply connected oriented\nsmooth $4$-manifold $(M, o)$ with even intersection form, the signature\n$\\sigma(M)$ is divisible by $16$. -/\ntheorem rokhlin_signature\n    {M : Type} [TopologicalSpace M] [T2Space M] [CompactSpace M] [SimplyConnectedSpace M]\n    [ChartedSpace (EuclideanSpace \u211d (Fin 4)) M] [IsManifold (\ud835\udce1 4) \u221e M]\n    (o : TauCeti.HomologicalOrientation M (EuclideanSpace \u211d (Fin 4)) 4)\n    (heven : \u2200 x, Even (RokhlinSignature.intersectionForm o x x)) :\n    (16 : \u2124) \u2223 RokhlinSignature.signature o := by\n  sorry"
+    }
+  ]
+}

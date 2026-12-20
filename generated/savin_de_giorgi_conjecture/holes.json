@@ -1,0 +1,12 @@
+{
+  "id": "savin_de_giorgi_conjecture",
+  "module": "LeanEval.Analysis.SavinDeGiorgi",
+  "holes": [
+    {
+      "name": "LeanEval.Analysis.savin_de_giorgi_conjecture",
+      "basename": "savin_de_giorgi_conjecture",
+      "kind": "theorem",
+      "body": "/-- **Savin's theorem on De Giorgi's conjecture ($1 \\le n \\le 8$).** Every\nbounded $C^2$ solution $u : \\mathbb{R}^n \\to \\mathbb{R}$ ($1 \\le n \\le 8$) to\n$-\\Delta u = u - u^3$ that is strictly increasing in a unit direction $\\nu$ and\ntends pointwise to $\\pm 1$ along every line $s \\mapsto x + s \\nu$ as\n$s \\to \\pm\\infty$ is a one-dimensional planar wave\n$u(x) = \\tanh\\!\\big((\\langle e, x \\rangle - c) / \\sqrt{2}\\big)$ for some unit\nvector $e$ with $\\langle e, \\nu \\rangle > 0$ and shift $c \\in \\mathbb{R}$. -/\ntheorem savin_de_giorgi_conjecture {n : \u2115} (hn\u2081 : 1 \u2264 n) (hn\u2088 : n \u2264 8)\n    {u : EuclideanSpace \u211d (Fin n) \u2192 \u211d} (hu_reg : ContDiff \u211d 2 u)\n    (hu_bdd : \u2200 x : EuclideanSpace \u211d (Fin n), |u x| \u2264 1)\n    (hu_pde : \u2200 x : EuclideanSpace \u211d (Fin n), -\u0394 u x = u x - u x ^ 3)\n    {\u03bd : EuclideanSpace \u211d (Fin n)} (h\u03bd : \u2016\u03bd\u2016 = 1)\n    (hu_mono : \u2200 x : EuclideanSpace \u211d (Fin n), 0 < fderiv \u211d u x \u03bd)\n    (hu_top : \u2200 x : EuclideanSpace \u211d (Fin n), Tendsto (fun s : \u211d \u21a6 u (x + s \u2022 \u03bd)) atTop (\ud835\udcdd 1))\n    (hu_bot : \u2200 x : EuclideanSpace \u211d (Fin n), Tendsto (fun s : \u211d \u21a6 u (x + s \u2022 \u03bd)) atBot (\ud835\udcdd (-1))) :\n    \u2203 (e : EuclideanSpace \u211d (Fin n)) (c : \u211d),\n      \u2016e\u2016 = 1 \u2227 0 < \u27eae, \u03bd\u27eb_\u211d \u2227\n        \u2200 x : EuclideanSpace \u211d (Fin n), u x = SavinDeGiorgi.allenCahnPlanarWave e c x := by\n  sorry"
+    }
+  ]
+}

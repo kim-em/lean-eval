@@ -1,0 +1,12 @@
+{
+  "id": "freedman_four_manifold_even_classification",
+  "module": "LeanEval.Topology.FreedmanFourManifoldEvenClassification",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.freedman_four_manifold_even_classification",
+      "basename": "freedman_four_manifold_even_classification",
+      "kind": "theorem",
+      "body": "/-- **Freedman's classification theorem for even intersection forms.** Any two\nclosed simply connected oriented topological $4$-manifolds with isometric even\nintegral intersection forms are homeomorphic. -/\ntheorem freedman_four_manifold_even_classification\n    {M\u2081 M\u2082 : Type}\n    [TopologicalSpace M\u2081] [T2Space M\u2081] [CompactSpace M\u2081] [SimplyConnectedSpace M\u2081]\n    [ChartedSpace (EuclideanSpace \u211d (Fin 4)) M\u2081]\n    [TopologicalSpace M\u2082] [T2Space M\u2082] [CompactSpace M\u2082] [SimplyConnectedSpace M\u2082]\n    [ChartedSpace (EuclideanSpace \u211d (Fin 4)) M\u2082]\n    (o\u2081 : TauCeti.HomologicalOrientation M\u2081 (EuclideanSpace \u211d (Fin 4)) 4)\n    (o\u2082 : TauCeti.HomologicalOrientation M\u2082 (EuclideanSpace \u211d (Fin 4)) 4)\n    (heven : \u2200 x, Even (FreedmanFourManifoldEvenClassification.intersectionForm o\u2081 x x))\n    (hiso : Nonempty\n      ((FreedmanFourManifoldEvenClassification.intersectionForm o\u2081).IsometryEquiv\n        (FreedmanFourManifoldEvenClassification.intersectionForm o\u2082))) :\n    Nonempty (M\u2081 \u2243\u209c M\u2082) := by\n  sorry"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kamienny_merel_uniform_torsion",
+  "module": "LeanEval.NumberTheory.KamiennyMerel",
+  "holes": [
+    {
+      "name": "LeanEval.NumberTheory.kamienny_merel_uniform_torsion",
+      "basename": "kamienny_merel_uniform_torsion",
+      "kind": "theorem",
+      "body": "/-- **Kamienny\u2013Merel uniform torsion theorem.** For every integer $d \\ge 1$,\nthere exists $B \\in \\mathbb{N}$ such that for every number field $K$ with\n$[K : \\mathbb{Q}] \\le d$ and every elliptic curve $E$ over $K$, the set of\n$K$-rational torsion points of $E$ is finite and has cardinality at most $B$. -/\ntheorem kamienny_merel_uniform_torsion {d : \u2115} (hd : 1 \u2264 d) :\n    \u2203 B : \u2115,\n      \u2200 (K : Type) [Field K] [DecidableEq K] [NumberField K],\n        Module.finrank \u211a K \u2264 d \u2192\n        \u2200 (E : WeierstrassCurve K) [E.IsElliptic],\n          Finite {P : E.toAffine.Point // IsOfFinAddOrder P} \u2227\n          Nat.card {P : E.toAffine.Point // IsOfFinAddOrder P} \u2264 B := by\n  sorry"
+    }
+  ]
+}

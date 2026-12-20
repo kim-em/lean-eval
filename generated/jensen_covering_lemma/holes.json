@@ -1,0 +1,12 @@
+{
+  "id": "jensen_covering_lemma",
+  "module": "LeanEval.SetTheory.JensenCoveringLemma",
+  "holes": [
+    {
+      "name": "LeanEval.SetTheory.jensen_covering_lemma",
+      "basename": "jensen_covering_lemma",
+      "kind": "theorem",
+      "body": "/-- **Jensen's covering lemma.** If $0^\\#$ does not exist, then for every\nuncountable set of ordinals $X$ ($\\aleph_1 \\le |X|$), there exists a\nconstructible set of ordinals $Y \\in L$ such that $X \\subseteq Y$ and\n$|Y| = |X|$ (in $V$). -/\ntheorem jensen_covering_lemma\n    (h0 : \u00ac JensenCoveringLemma.ZeroSharpExists.{u})\n    {X : ZFSet.{u}} (hX_ord : \u2200 x \u2208 X, ZFSet.IsOrdinal x)\n    (hX_uncount : aleph 1 \u2264 #X.toSet) :\n    \u2203 Y \u2208 JensenCoveringLemma.constructibleClass.{u},\n      X \u2286 Y \u2227 (\u2200 y \u2208 Y, ZFSet.IsOrdinal y) \u2227 #Y.toSet = #X.toSet := by\n  sorry"
+    }
+  ]
+}

@@ -62,6 +62,7 @@ noncomputable def cubeShift (n : ℕ) {d : ℕ}
     (k : Fin d → Fin n) (i : Fin d) : AddCircle (1 : ℝ) :=
   ((((((σ k) i : ℤ) - (k i : ℤ) : ℝ) / (n : ℝ)) : ℝ) : AddCircle (1 : ℝ))
 
+set_option linter.deprecated false in
 /-- A **cyclic cube exchange**: a single full `nᵈ`-cycle `σ` acting on each
 cube `k` by the rigid translation carrying it to cube `σ k`. -/
 def IsCyclicCubeExchange {d : ℕ} (T : VolumePreservingEquiv d) (n : ℕ) : Prop :=

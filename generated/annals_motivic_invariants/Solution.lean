@@ -26,9 +26,9 @@ noncomputable section
 
 section Mathlib
 
-namespace AlgebraicGeometry.Scheme
+namespace MotivicInvariants
 
-open CategoryTheory
+open CategoryTheory AlgebraicGeometry Scheme
 
 
 
@@ -83,11 +83,11 @@ variable [IrreducibleSpace X] [IrreducibleSpace Y]
 
 
 instance (S : Scheme.{u}) [X.Over S] (f : birationalAutOver X S) :
-    (f : X.BirationalMap X).IsOver S := f.2
+    (f : BirationalMap X X).IsOver S := f.2
 
 
 
-end AlgebraicGeometry.Scheme
+end MotivicInvariants
 
 end Mathlib
 

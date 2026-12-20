@@ -1,0 +1,12 @@
+{
+  "id": "fintushel_stern_exotic_k3",
+  "module": "LeanEval.Topology.FintushelSternExoticK3",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.fintushel_stern_exotic_k3",
+      "basename": "fintushel_stern_exotic_k3",
+      "kind": "theorem",
+      "body": "/-- **Fintushel\u2013Stern exotic $K3$ surfaces theorem.** Every closed simply\nconnected smooth $4$-manifold whose integral intersection form (for some\norientation) is isometric to $(-E_8) \\oplus (-E_8) \\oplus 3H$ admits an\ninfinite sequence of smooth $4$-manifolds homeomorphic to it and pairwise not\n$C^\\infty$-diffeomorphic. -/\ntheorem fintushel_stern_exotic_k3\n    (X : Type) [TopologicalSpace X] [T2Space X] [CompactSpace X]\n    [SimplyConnectedSpace X] [ChartedSpace (EuclideanSpace \u211d (Fin 4)) X]\n    [IsManifold (\ud835\udce1 4) \u221e X]\n    (hK3 : \u2203 o : TauCeti.HomologicalOrientation X (EuclideanSpace \u211d (Fin 4)) 4,\n      Nonempty ((FintushelSternExoticK3.intersectionForm o).IsometryEquiv\n        FintushelSternExoticK3.k3IntersectionForm)) :\n    \u2203 Y : \u2115 \u2192 FintushelSternExoticK3.SmoothFourManifold,\n      (\u2200 i : \u2115, Nonempty (X \u2243\u209c (Y i).Carrier)) \u2227\n      (\u2200 i j : \u2115, i \u2260 j \u2192 IsEmpty (Diffeomorph (\ud835\udce1 4) (\ud835\udce1 4) (Y i).Carrier (Y j).Carrier \u221e)) := by\n  sorry"
+    }
+  ]
+}
