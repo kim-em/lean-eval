@@ -1,14 +1,14 @@
 import TauCeti.AlgebraicTopology.FundamentalGroup.RepresentationAction
 import TauCeti.AlgebraicTopology.Singular.SurfaceGenus
-import TauCeti.LowDimTopology.Surface.OrientationMappingClass
+import TauCeti.LowDimTopology.Surface.Orientation.MappingClass
 import EvalTools.Markers
 
 /-!
 # Canonical representations of surface groups
 
 We formalise Theorem 1.2.1 of A. Landesman and D. Litt, *Canonical representations of surface
-groups*, Ann. of Math. 199 (2) (2024), https://doi.org/10.4007/annals.2024.199.2.6
-(arXiv:2205.15352).
+groups*, Ann. of Math. 199 (2) (2024), 823–897,
+https://doi.org/10.4007/annals.2024.199.2.6 (arXiv:2205.15352).
 
 **Theorem 1.2.1.** For `g, n, r ≥ 0`, let `ρ : π₁(Σ_{g,n}) → GL_r(ℂ)` be an MCG-finite
 representation, that is, one whose conjugacy class has finite orbit under the action of the
