@@ -1,4 +1,4 @@
-import TauCeti.Analysis.ODE.DiracSystem.Scattering.NonlinearFourier
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.NonlinearFourier.Basic
 import EvalTools.Markers
 
 /-!
@@ -14,12 +14,13 @@ https://doi.org/10.4007/annals.2024.199.2.4 (arXiv:2103.13349), Theorem 1.
 ## Conventions
 
 * The scattering matrix `G(t, z) = [[a#, b#], [b, a]]` of the potential `f` solves
-  `G_t = [[0, e^{-2izt} f(t)], [e^{2izt} f(t), 0]] G` with `G(0, z) = 1`, as in (5.3) of the
-  paper (Tau Ceti's `TauCeti.diracScatteringMatrix`, with `a = TauCeti.diracScatteringA` and
-  `b = TauCeti.diracScatteringB`).
-* The truncated transform is `f⌃_T(x) = b(T, x) / a(T, x)` (`TauCeti.diracScatteringRho f T x`).
-  Since `a(T, ·)` and `b(T, ·)` depend only on `f` on `[0, T]`, this is the transform of the
-  truncation `f_T`.
+  `G_t = [[0, e^{-2izt} f(t)], [e^{2izt} f(t), 0]] G` with `G(0, z) = 1`, as in §5 of the paper
+  (equation (5.3) in arXiv v14). This is Tau Ceti's `TauCeti.diracScatteringMatrix`, with
+  `a = TauCeti.diracScatteringA` and `b = TauCeti.diracScatteringB`.
+* For `T ≥ 0`, the truncated transform is `f⌃_T(x) = b(T, x) / a(T, x)`
+  (`TauCeti.diracScatteringRho f T x`). Since `a(T, ·)` and `b(T, ·)` depend only on `f` on
+  `[0, T]`, this is the transform of the truncation `f_T`. Negative `T` play no role, since the
+  limit is taken along `atTop`.
 * The transform `f⌃` on `ℝ` is the nontangential boundary function of the holomorphic function
   `b(∞, ·) / a(∞, ·)` on the upper half-plane (`TauCeti.diracNonlinearFourierBoundary`). Tau Ceti
   shows it agrees with `b(T, ·) / a(T, ·)` on `ℝ` for potentials vanishing after `T`, and with the
