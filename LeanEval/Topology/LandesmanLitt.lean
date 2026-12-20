@@ -1,6 +1,7 @@
 import TauCeti.AlgebraicTopology.FundamentalGroup.RepresentationAction
 import TauCeti.AlgebraicTopology.Singular.SurfaceGenus
 import TauCeti.LowDimTopology.Surface.Orientation.MappingClass
+import TauCeti.LowDimTopology.Surface.Puncture.Connected
 import EvalTools.Markers
 
 /-!
@@ -28,9 +29,8 @@ mapping class group `Mod_{g,n}`. If `r < √(g + 1)`, then `ρ` has finite image
   conjugacy classes `MonoidHom.ConjugacyClass (FundamentalGroup S.carrier x) (GL (Fin r) ℂ)` of
   representations through the outer action of mapping classes on `π₁(X ∖ P, x)`
   (`TauCeti.mappingClassOuterAction`).
-* This outer action is defined for path-connected spaces, so the path-connectedness of `X ∖ P`
-  is a hypothesis. It holds for every punctured surface (a connected surface minus finitely many
-  interior points), so the hypothesis does not restrict the statement.
+* This outer action is defined for path-connected spaces. A punctured surface is path-connected
+  (Tau Ceti's instance `TauCeti.PuncturedSurface.pathConnectedSpace_carrier`).
 -/
 
 open scoped Manifold
@@ -46,7 +46,7 @@ If `r < √(g + 1)`, then `ρ` has finite image. -/
 @[eval_problem]
 theorem finite_image_of_mcg_finite {X : Type} [TopologicalSpace X] [T2Space X]
     [ChartedSpace (EuclideanHalfSpace 2) X] [BoundarylessManifold (𝓡∂ 2) X]
-    (S : PuncturedSurface X) [PathConnectedSpace S.carrier] (x : S.carrier) (r : ℕ)
+    (S : PuncturedSurface X) (x : S.carrier) (r : ℕ)
     (ρ : FundamentalGroup S.carrier x →* GL (Fin r) ℂ)
     (hρ : (MulAction.orbit S.orientationPreservingCarrierMappingClasses ρ.conjugacyClass).Finite)
     (hr : (r : ℝ) < √((surfaceGenus X : ℝ) + 1)) :

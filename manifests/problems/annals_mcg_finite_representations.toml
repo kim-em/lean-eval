@@ -18,6 +18,6 @@ of H₁(X; ℚ). Mod_{g,n} is `S.orientationPreservingCarrierMappingClasses`, th
 mapping classes of X ∖ P, acting on conjugacy classes of representations
 π₁(X ∖ P, x) → GL_r(ℂ) through the outer action of mapping classes on the fundamental group. A
 representation is MCG-finite when the orbit of its conjugacy class is finite. The outer action needs
-X ∖ P path-connected, which is a hypothesis (true for every punctured surface). The conclusion is
+X ∖ P path-connected, which Tau Ceti proves for every punctured surface. The conclusion is
 that the image of ρ is finite when r < √(g + 1).
 """
