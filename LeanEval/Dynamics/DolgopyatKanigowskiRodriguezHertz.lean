@@ -10,8 +10,8 @@ import EvalTools.Markers
 # Exponential mixing implies Bernoulli
 
 We formalise Theorem 1.1 of D. Dolgopyat, A. Kanigowski and F. Rodriguez Hertz, *Exponential
-mixing implies Bernoulli*, Ann. of Math. 199 (3) (2024), https://doi.org/10.4007/annals.2024.199.3.5
-(arXiv:2106.03147).
+mixing implies Bernoulli*, Ann. of Math. 199 (3) (2024), 1225–1292,
+https://doi.org/10.4007/annals.2024.199.3.5 (arXiv:2106.03147).
 
 **Theorem 1.1.** Let `f` be a `C^{1+α}` diffeomorphism of a compact manifold `M` preserving a
 smooth measure `μ`. If `f` is exponentially mixing, then it is Bernoulli.
@@ -22,7 +22,8 @@ smooth measure `μ`. If `f` is exponentially mixing, then it is Bernoulli.
   `EuclideanSpace ℝ (Fin d)`, with its Borel `σ`-algebra. Connectedness is not assumed.
 * `f` is a `C^{1+α}` diffeomorphism for some `0 < α ≤ 1`: Tau Ceti's
   `TauCeti.HolderDiffeomorph I I M M 1 α`, a `C^1` diffeomorphism which, with its inverse, has
-  `α`-Hölder first derivatives in charts.
+  `α`-Hölder first derivatives in charts. At `α = 1` this is `C^{1,1}` (Lipschitz first
+  derivatives), not `C^2`; such a map is also `C^{1+α'}` for every `α' < 1`.
 * A smooth measure is a probability measure with a smooth positive density against Lebesgue measure
   in every chart.
 * Exponential mixing is the paper's definition (1.1): there are `r ∈ ℕ`, `C` and `η > 0` with
