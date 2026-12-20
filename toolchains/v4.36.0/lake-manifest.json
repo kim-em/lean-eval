@@ -151,10 +151,10 @@
       "type": "git",
       "subDir": null,
       "scope": "",
-      "rev": "5437cdc31389dd9aeaa5c2a9465a4e164f8dea33",
+      "rev": "b78a4e29973b8eaa19bd9f951f597338d80ff356",
       "name": "cfsg",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "5437cdc31389dd9aeaa5c2a9465a4e164f8dea33",
+      "inputRev": "b78a4e29973b8eaa19bd9f951f597338d80ff356",
       "inherited": false,
       "configFile": "lakefile.toml"
     },

@@ -1,0 +1,12 @@
+{
+  "id": "gross_zagier_kolyvagin",
+  "module": "LeanEval.NumberTheory.GrossZagierKolyvagin",
+  "holes": [
+    {
+      "name": "LeanEval.NumberTheory.gross_zagier_kolyvagin",
+      "basename": "gross_zagier_kolyvagin",
+      "kind": "theorem",
+      "body": "/-- **Gross\u2013Zagier\u2013Kolyvagin theorem.** If $E$ is an elliptic curve over\n$\\mathbb{Q}$ and $F$ is an analytic continuation of its Hasse\u2013Weil $L$-series to\na connected open set $U$ containing $1$ with $\\operatorname{ord}_{s=1} F(s) \\le 1$,\nthen the order of vanishing at $s = 1$ equals the Mordell\u2013Weil rank of\n$E(\\mathbb{Q})$ and the Tate\u2013Shafarevich group $\\mathrm{\u0428}(E/\\mathbb{Q})$ is\nfinite. -/\ntheorem gross_zagier_kolyvagin (E : WeierstrassCurve \u211a) [E.IsElliptic]\n    {F : \u2102 \u2192 \u2102} {U : Set \u2102}\n    (hF : LSeries.IsContinuationOn ((\u2191) \u2218 E.LFunction) F U) (h\u2081 : 1 \u2208 U)\n    (hord : analyticOrderAt F 1 \u2264 1) :\n    analyticOrderAt F 1 = (Module.finrank \u2124 E.toAffine.Point : \u2115\u221e) \u2227 Finite E.sha := by\n  sorry"
+    }
+  ]
+}

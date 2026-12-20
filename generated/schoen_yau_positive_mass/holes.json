@@ -1,0 +1,12 @@
+{
+  "id": "schoen_yau_positive_mass",
+  "module": "LeanEval.Geometry.SchoenYauPositiveMass",
+  "holes": [
+    {
+      "name": "LeanEval.Geometry.schoen_yau_positive_mass",
+      "basename": "schoen_yau_positive_mass",
+      "kind": "theorem",
+      "body": "/-- **Schoen\u2013Yau positive mass theorem.** Let $(M^{n+1}, g)$ be a complete,\nconnected, boundaryless smooth Riemannian manifold of dimension\n$3 \\le n + 1 \\le 7$ ($2 \\le n \\le 6$) with nonnegative scalar curvature\n$R_g \\ge 0$ and a single asymptotically flat end of order $\\tau > (n - 1) / 2$\nhaving ADM mass $m$. Then $m \\ge 0$, and if $m = 0$ then $(M, g)$ is globally\nRiemannian-isometric to Euclidean space $\\mathbb{R}^{n+1}$. -/\ntheorem schoen_yau_positive_mass\n    {E : Type} [NormedAddCommGroup E] [NormedSpace \u211d E] [FiniteDimensional \u211d E]\n    {H : Type} [TopologicalSpace H] (I : ModelWithCorners \u211d E H) [I.Boundaryless]\n    (M : Type) [TopologicalSpace M] [ChartedSpace H M] [T3Space M] [ConnectedSpace M]\n    [IsManifold I \u221e M]\n    [RiemannianBundle (fun x : M \u21a6 TangentSpace I x)]\n    [IsContMDiffRiemannianBundle I \u221e E (fun x : M \u21a6 TangentSpace I x)]\n    [IsContinuousRiemannianBundle E (fun x : M \u21a6 TangentSpace I x)]\n    {n : \u2115} (hn2 : 2 \u2264 n) (hn6 : n \u2264 6) (hdim : Module.finrank \u211d E = n + 1)\n    (hcomp : @CompleteSpace M (TauCeti.MetricSpace.ofRiemannianMetric I M).toUniformSpace)\n    (hR : \u2200 x : M, 0 \u2264 (leviCivitaConnection I M).scalarCurvature x)\n    {R \u03c4 m : \u211d} {\u03a8 : EuclideanSpace \u211d (Fin (n + 1)) \u2192 M}\n    (haf : SchoenYauPositiveMass.IsAsymptoticallyFlatSingleEnd I M n R \u03c4 \u03a8)\n    (hm : SchoenYauPositiveMass.HasADMMass I \u03a8 m) :\n    0 \u2264 m \u2227\n      (m = 0 \u2192 Nonempty (TauCeti.RiemannianIsometry I \ud835\udcd8(\u211d, EuclideanSpace \u211d (Fin (n + 1)))\n        M (EuclideanSpace \u211d (Fin (n + 1))))) := by\n  sorry"
+    }
+  ]
+}

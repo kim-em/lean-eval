@@ -35,8 +35,9 @@ dependency set.
 
 Some solution libraries publish a different compatible Mathlib snapshot on the
 same Lean release. Register these as library variants, preserving the canonical
-four support roles. For example, `stacks` uses the published Lean 4.35.0/Mathlib
-release cache, while canonical `previous-stable` uses TauCeti's later Mathlib pin.
+four support roles. For example, the retired `stacks` variant used the published
+Lean 4.35.0/Mathlib release cache, while canonical `previous-stable` used TauCeti's
+later Mathlib pin.
 The registry's `variants` entry assigns a `support_role` and lists any
 `unsupported_modules` requiring unavailable library artifacts.
 Retain all configured solution-library requires: the workspace generator validates
@@ -44,7 +45,7 @@ them even when unused. A variant must use the same
 Lean toolchain as that role. Validate all remaining modules and real solver
 imports with compilation disabled for dependency restoration.
 
-CFSG currently needs no variant: its published Lean 4.35.0 build matches
+CFSG currently needs no variant: its published Lean 4.36.0 build matches
 canonical `previous-stable`'s Mathlib and TauCeti pins. Update that profile's
 CFSG require and manifest entry together, including `configFile` if upstream
 moves between `lakefile.lean` and `lakefile.toml`. Keep the working core pins;
@@ -232,7 +233,7 @@ narrowed declarations, while compilation checks actual compatibility.
 ## 4. Validate each profile and its caches
 
 Repeat this sequence for `latest`, `rc`, `stable`, `previous-stable`, and registered
-variants, currently `stacks`. Restore libraries only for eligible problem modules
+variants (none are currently registered). Restore libraries only for eligible problem modules
 and submitted imports; a whole-root import scan includes excluded modules too.
 
 ```bash
@@ -267,8 +268,9 @@ artifact cache from another checkout or profile.
 Run Lean unit tests and representative generated workspace builds, including
 problems changed during the upgrade and one importing TauCeti. CI also requires
 cache restoration and comparator sandbox/scoring checks on all four profiles.
-The Stacks variant additionally restores an actual Stacks import from the public
-cache and runs comparator/scoring smoke tests with that import in the submission.
+A registered library variant should additionally restore an actual library import
+from the public cache and run comparator/scoring smoke tests with that import in
+the submission, as the retired `stacks` variant's CI steps did.
 Unexpected warnings must be fixed; benchmark placeholder `sorry` warnings are
 the existing exception.
 

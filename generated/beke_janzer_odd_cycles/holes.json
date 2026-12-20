@@ -1,0 +1,12 @@
+{
+  "id": "beke_janzer_odd_cycles",
+  "module": "LeanEval.Combinatorics.BekeJanzerOddCycles",
+  "holes": [
+    {
+      "name": "LeanEval.Combinatorics.BekeJanzerOddCycles.beke_janzer_odd_cycles",
+      "basename": "beke_janzer_odd_cycles",
+      "kind": "theorem",
+      "body": "/-- **Beke\u2013Janzer theorem on odd cycles** (Theorem 1.1): for every odd integer `k \u2265 7`,\nthere exists `n\u2080 : \u2115` such that for every `n \u2265 n\u2080` and every simple graph `G` on `Fin n`,\n`G` is `C_{k-2}`-free and maximizes the number of unlabeled copies of `C_k` among all\n`C_{k-2}`-free simple graphs on `Fin n` if and only if `G` is a balanced blow-up of `C_k`. -/\ntheorem beke_janzer_odd_cycles (k : \u2115) (hk_odd : Odd k) (hk : 7 \u2264 k) :\n    \u2203 n\u2080 : \u2115, \u2200 n \u2265 n\u2080, \u2200 G : SimpleGraph (Fin n),\n      ((SimpleGraph.cycleGraph (k - 2)).Free G \u2227\n        \u2200 H : SimpleGraph (Fin n),\n          (SimpleGraph.cycleGraph (k - 2)).Free H \u2192\n          H.copyCount (SimpleGraph.cycleGraph k) \u2264 G.copyCount (SimpleGraph.cycleGraph k)) \u2194\n      IsBalancedCycleBlowup G k := by\n  sorry"
+    }
+  ]
+}
