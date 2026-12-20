@@ -1,0 +1,12 @@
+{
+  "id": "guth_katz_distinct_distances",
+  "module": "LeanEval.Combinatorics.GuthKatzDistinctDistances",
+  "holes": [
+    {
+      "name": "LeanEval.Combinatorics.guth_katz_distinct_distances",
+      "basename": "guth_katz_distinct_distances",
+      "kind": "theorem",
+      "body": "/-- **Guth\u2013Katz distinct distances theorem.** There exists an absolute constant\n$c > 0$ such that every finite set $P \\subset \\mathbb{R}^2$ with $|P| \\ge 2$\ndetermines at least $c |P| / \\log |P|$ distinct positive distances. -/\ntheorem guth_katz_distinct_distances :\n    \u2203 c : \u211d, 0 < c \u2227\n      \u2200 P : Finset (EuclideanSpace \u211d (Fin 2)), 2 \u2264 P.card \u2192\n        c * (P.card : \u211d) / Real.log (P.card : \u211d) \u2264\n          ((GuthKatzDistinctDistances.distinctDistances P).card : \u211d) := by\n  sorry"
+    }
+  ]
+}

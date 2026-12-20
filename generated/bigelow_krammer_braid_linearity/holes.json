@@ -1,0 +1,12 @@
+{
+  "id": "bigelow_krammer_braid_linearity",
+  "module": "LeanEval.GroupTheory.BigelowKrammerBraidLinearity",
+  "holes": [
+    {
+      "name": "LeanEval.GroupTheory.bigelow_krammer_braid_linearity",
+      "basename": "bigelow_krammer_braid_linearity",
+      "kind": "theorem",
+      "body": "/-- **Bigelow\u2013Krammer theorem.** For every $n \\in \\mathbb{N}$, the $n$-strand\nArtin braid group $B_n$ admits an injective group homomorphism into\n$\\operatorname{GL}_d(\\mathbb{C})$ for some $d \\in \\mathbb{N}$. -/\ntheorem bigelow_krammer_braid_linearity (n : \u2115) :\n    \u2203 (d : \u2115) (\u03c1 : TauCeti.BraidGroup n \u2192* Matrix.GeneralLinearGroup (Fin d) \u2102),\n      Function.Injective \u03c1 := by\n  sorry"
+    }
+  ]
+}

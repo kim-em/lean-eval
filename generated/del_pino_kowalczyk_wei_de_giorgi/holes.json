@@ -1,0 +1,12 @@
+{
+  "id": "del_pino_kowalczyk_wei_de_giorgi",
+  "module": "LeanEval.Analysis.DelPinoKowalczykWeiDeGiorgi",
+  "holes": [
+    {
+      "name": "LeanEval.Analysis.del_pino_kowalczyk_wei_de_giorgi",
+      "basename": "del_pino_kowalczyk_wei_de_giorgi",
+      "kind": "theorem",
+      "body": "/-- **The del Pino\u2013Kowalczyk\u2013Wei counterexample to De Giorgi's conjecture.** In\nevery dimension $n \\ge 9$ and for every unit vector $\\nu \\in \\mathbb{R}^n$,\nthere exists a $C^2$ solution $u : \\mathbb{R}^n \\to (-1, 1)$ to\n$-\\Delta u = u - u^3$ strictly increasing along $\\nu$ with pointwise limits\n$\\pm 1$ as $s \\to \\pm\\infty$ along every line $x + s \\nu$ that is not a function\nof a single linear coordinate $\\langle e, x \\rangle$. -/\ntheorem del_pino_kowalczyk_wei_de_giorgi {n : \u2115} (hn : 9 \u2264 n)\n    {\u03bd : EuclideanSpace \u211d (Fin n)} (h\u03bd : \u2016\u03bd\u2016 = 1) :\n    \u2203 u : EuclideanSpace \u211d (Fin n) \u2192 \u211d,\n      ContDiff \u211d 2 u \u2227\n      (\u2200 x : EuclideanSpace \u211d (Fin n), |u x| < 1) \u2227\n      (\u2200 x : EuclideanSpace \u211d (Fin n), -\u0394 u x = u x - u x ^ 3) \u2227\n      (\u2200 x : EuclideanSpace \u211d (Fin n), 0 < fderiv \u211d u x \u03bd) \u2227\n      (\u2200 x : EuclideanSpace \u211d (Fin n), Tendsto (fun s : \u211d \u21a6 u (x + s \u2022 \u03bd)) atTop (\ud835\udcdd 1)) \u2227\n      (\u2200 x : EuclideanSpace \u211d (Fin n), Tendsto (fun s : \u211d \u21a6 u (x + s \u2022 \u03bd)) atBot (\ud835\udcdd (-1))) \u2227\n      \u00ac \u2203 (e : EuclideanSpace \u211d (Fin n)) (g : \u211d \u2192 \u211d),\n          \u2200 x : EuclideanSpace \u211d (Fin n), u x = g \u27eae, x\u27eb_\u211d := by\n  sorry"
+    }
+  ]
+}

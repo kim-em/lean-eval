@@ -1,0 +1,57 @@
+# lean-eval-submissions intake refuses toolchain requests with a TypeScript
+# mirror of scripts/select_submission_toolchain.py, tied to the selector by
+# shared request vectors (tests/test_toolchain_request_vectors.py there). This
+# runs those vectors from lean-eval-submissions main against this change's
+# selector, so a selector change that the mirror would contradict fails here
+# instead of in the submissions repository's scheduled drift check after it
+# merges. If it fails, update the mirror and its vectors in
+# lean-eval-submissions (or set its SOURCE_TOOLCHAIN_CHECK_MODE to log_only)
+# before merging the selector change.
+name: Toolchain request vectors
+
+on:
+  pull_request:
+    paths:
+      - scripts/select_submission_toolchain.py
+      - scripts/prepare_toolchain.py
+      - scripts/problem_configurations.py
+      - supported-toolchains.json
+      - .github/workflows/toolchain-request-vectors.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  vectors:
+    name: Intake toolchain request vectors
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      # actions/checkout pinned to 3d3c42e5 (= refs/tags/v7.0.1 as of 2026-07-30).
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: lean-eval
+          persist-credentials: false
+
+      # actions/checkout pinned to 3d3c42e5 (= refs/tags/v7.0.1 as of 2026-07-30).
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: leanprover/lean-eval-submissions
+          ref: main
+          path: lean-eval-submissions
+          persist-credentials: false
+
+      # actions/setup-python pinned to 5fda3b95 (= refs/tags/v7.0.0 as of 2026-07-30).
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.11.18'
+
+      - name: Run the intake request vectors through this change's selector
+        working-directory: lean-eval-submissions
+        env:
+          LEAN_EVAL_ROOT: ${{ github.workspace }}/lean-eval
+          LEAN_EVAL_SELECTOR_REQUIRED: 'true'
+        run: python -m unittest -v tests.test_toolchain_request_vectors
