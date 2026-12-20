@@ -1,0 +1,16 @@
+id = "ringel_youngs"
+title = "Ringel–Youngs theorem (Heawood conjecture)"
+group = "formalization-evaluation"
+status = "active"
+visible = true
+statement_revision = 1
+tags = []
+module = "LeanEval.GraphTheory.SurfaceEmbedding"
+holes = ["ringel_youngs"]
+submitter = "Junyan Xu"
+source = "G. Ringel and J. W. T. Youngs, Solution of the Heawood map-coloring problem, Proc. Nat. Acad. Sci. USA 60 (1968), 438–445; P. J. Heawood, Map-colour theorem, Quart. J. Pure Appl. Math. 24 (1890), 332–338; G. Ringel, Bestimmung der Maximalzahl der Nachbargebiete auf nichtorientierbaren Flächen, Math. Ann. 127 (1954), 181–214 (non-orientable case); P. Franklin, A six color problem, J. Math. Phys. 13 (1934), 363–369; G. Ringel, Map Color Theorem, Springer, 1974."
+
+[[status_history]]
+status = "active"
+effective_date = "2026-09-13"
+reason = "policy"
