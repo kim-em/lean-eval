@@ -7,9 +7,9 @@ statement_revision = 1
 tags = ["annals"]
 module = "LeanEval.Analysis.PDE.EllipseSpectralRigidity"
 holes = ["HezariZelditch.ellipse_spectrally_determined"]
-supported_configurations = ["latest"]
+supported_configurations = ["latest", "rc", "stable"]
 submitter = "Kim Morrison"
-source = "H. Hezari and S. Zelditch, `One can hear the shape of ellipses of small eccentricity`, Annals of Math, 196 (3) 2022, https://doi.org/10.4007/annals.2022.196.3.4 (arXiv:1907.03882). Theorem 1.1."
+source = "H. Hezari and S. Zelditch, `One can hear the shape of ellipses of small eccentricity`, Annals of Math, 196 (3) 2022, 1083–1134, https://doi.org/10.4007/annals.2022.196.3.4 (arXiv:1907.03882). Theorem 1.1."
 notes = """
 Stated against Tau Ceti's min-max eigenvalues of the Laplacian. The Dirichlet spectrum is
 `TauCeti.PDE.dirichletEigenvalue volume Ω (fun _ ↦ 1) 0 0 k` and the Neumann spectrum is
