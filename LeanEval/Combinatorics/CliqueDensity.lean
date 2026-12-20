@@ -16,8 +16,9 @@ Equivalently (Reiher, Remark 1.2(3)), as `s ≥ 1` and `α ∈ [0, 1 / s]` vary,
 `γ = s / (2 * (s + 1)) * (1 - α ^ 2)` covers `[0, 1/2)` and the two choices
 `(t, 0)` and `(t + 1, 1 / (t + 1))` at each critical value `γ = t / (2 * (t + 1))`
 yield the same lower bound `(1 / (t + 1) ^ r) * Nat.choose (t + 1) r * n ^ r`.
-Via the uniform weighted-graph embedding (`x_i = 1 / n`, Claim 2.1 / Section 2),
-the bound holds for every finite `n : ℕ` with no asymptotic error term.
+Via the uniform weighted-graph embedding (`x_i = 1 / n` for `n > 0`, Claim 2.1 /
+Section 2), the bound holds for every finite `n` with no asymptotic error term
+(`n = 0` is immediate).
 For `s ≤ r - 2` we have `Nat.choose (s + 1) r = 0`, matching Turán's theorem.
 
 Reference: C. Reiher, *The clique density theorem*, Ann. of Math. (2) 184 (2016),
