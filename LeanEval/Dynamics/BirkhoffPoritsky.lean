@@ -5,8 +5,8 @@ import EvalTools.Markers
 # The Birkhoff–Poritsky conjecture for centrally symmetric billiard tables
 
 We formalise Theorem 1.1 of M. Bialy and A. E. Mironov, *The Birkhoff-Poritsky conjecture for
-centrally-symmetric billiard tables*, Ann. of Math. 196 (1) (2022), no. 2,
-https://doi.org/10.4007/annals.2022.196.1.2 (arXiv:2008.03566).
+centrally-symmetric billiard tables*, Ann. of Math. 196 (1) (2022)
+389–413, https://doi.org/10.4007/annals.2022.196.1.2 (arXiv:2008.03566).
 
 Let `γ` be a simple closed centrally symmetric `C²` curve of positive curvature, with the
 counterclockwise orientation, and `T` the billiard ball map on the phase cylinder. Suppose `T`

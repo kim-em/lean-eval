@@ -7,9 +7,9 @@ statement_revision = 1
 tags = ["annals"]
 module = "LeanEval.Dynamics.BirkhoffPoritsky"
 holes = ["BirkhoffPoritsky.birkhoff_poritsky_centrally_symmetric"]
-supported_configurations = ["latest"]
+supported_configurations = ["latest", "rc", "stable"]
 submitter = "Kim Morrison"
-source = "M. Bialy and A. E. Mironov, `The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables`, Annals of Math, 196 (1) 2022, https://doi.org/10.4007/annals.2022.196.1.2 (arXiv:2008.03566). Theorem 1.1."
+source = "M. Bialy and A. E. Mironov, `The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables`, Annals of Math, 196 (1) 2022, 389–413, https://doi.org/10.4007/annals.2022.196.1.2 (arXiv:2008.03566). Theorem 1.1."
 notes = """
 Stated against Tau Ceti's `StrictConvexBilliardTable` (a C² table with χ'' ≠ 0) and its lifted
 billiard map `nextCollision` on the strip ℝ × (-1, 1), in the coordinates (s, v = cos δ), where the
