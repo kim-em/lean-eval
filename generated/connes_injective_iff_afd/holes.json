@@ -1,0 +1,12 @@
+{
+  "id": "connes_injective_iff_afd",
+  "module": "LeanEval.Analysis.ConnesInjective",
+  "holes": [
+    {
+      "name": "LeanEval.Analysis.connes_injective_iff_afd",
+      "basename": "connes_injective_iff_afd",
+      "kind": "theorem",
+      "body": "/-- **Connes's theorem on injective von Neumann algebras.** A von Neumann\nalgebra $M \\subseteq \\mathcal{B}(H)$ on a separable complex Hilbert space $H$\nadmits a contractive linear projection from $\\mathcal{B}(H)$ onto $M$ if and\nonly if it is generated (via the double commutant) by an increasing sequence of\nfinite-dimensional unital $*$-subalgebras of $\\mathcal{B}(H)$. -/\ntheorem connes_injective_iff_afd\n    {H : Type} [NormedAddCommGroup H] [InnerProductSpace \u2102 H]\n    [CompleteSpace H] [TopologicalSpace.SeparableSpace H]\n    (M : VonNeumannAlgebra H) :\n    (\u2203 E : (H \u2192L[\u2102] H) \u2192L[\u2102] (H \u2192L[\u2102] H),\n      \u2016E\u2016 \u2264 1 \u2227 (\u2200 T, E T \u2208 M) \u2227 \u2200 x \u2208 M, E x = x) \u2194\n    (\u2203 F : \u2115 \u2192 StarSubalgebra \u2102 (H \u2192L[\u2102] H),\n      Monotone F \u2227\n      (\u2200 n, FiniteDimensional \u2102 (F n)) \u2227\n      Set.centralizer (Set.centralizer (\u22c3 n, (F n : Set (H \u2192L[\u2102] H)))) =\n        (M : Set (H \u2192L[\u2102] H))) := by\n  sorry"
+    }
+  ]
+}

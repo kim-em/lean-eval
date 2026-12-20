@@ -1,0 +1,18 @@
+id = "martin_steel_projective_determinacy"
+title = "Martin–Steel projective determinacy theorem"
+group = "formalization-evaluation"
+status = "draft"
+visible = true
+statement_revision = 1
+tags = []
+module = "LeanEval.SetTheory.MartinSteelProjectiveDeterminacy"
+holes = ["martin_steel_projective_determinacy"]
+supported_configurations = ["latest", "rc", "stable"]
+submitter = "Edward Lockhart"
+source = "D. A. Martin and J. R. Steel, A proof of projective determinacy, J. Amer. Math. Soc. 2 (1989), 71–125, Main Theorem; A. Kanamori, The Higher Infinite, 2nd ed., Springer (2003), Chapter 6, §32."
+notes = """
+Stated purely in Mathlib (universe-polymorphic in u so ZFC + large-cardinal models instantiate Type u without vacuity): if there exist n >= 1 strictly increasing Woodin cardinals delta_0 < ... < delta_{n-1} below a measurable cardinal kappa, then every boldface Pi^1_{n+1} subset of Baire space N^N is Gale-Stewart determined.
+"""
+informal_solution = """
+By Martin, the measurable cardinal kappa above delta_{n-1} makes every Pi^1_1 set kappa-homogeneously Suslin. Projecting a homogeneously Suslin set gives a weakly homogeneously Suslin set. Martin-Steel transfer theorem: if delta is a Woodin cardinal and B is delta^+-weakly homogeneously Suslin, then the complement of B is gamma-homogeneously Suslin for every gamma < delta (proved with alternating-chain iteration trees and the uniqueness of wellfounded cofinal branches). Alternate projection and this complementation step down through delta_{n-1} > ... > delta_0 to show that every Pi^1_{n+1} set is homogeneously Suslin, and conclude by Martin's theorem that homogeneously Suslin sets are determined (lift the game to an auxiliary closed game weighted by the homogeneity measures and apply Gale-Stewart).
+"""

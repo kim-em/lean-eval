@@ -1,0 +1,12 @@
+{
+  "id": "freedman_four_manifold_realization",
+  "module": "LeanEval.Topology.FreedmanFourManifoldRealization",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.freedman_four_manifold_realization",
+      "basename": "freedman_four_manifold_realization",
+      "kind": "theorem",
+      "body": "/-- **Freedman's realization theorem.** Every unimodular symmetric integral\nlattice $L$ is realized as the integral intersection form of a closed simply\nconnected oriented topological $4$-manifold. -/\ntheorem freedman_four_manifold_realization\n    {V : Type} [AddCommGroup V] [Module \u211a V] (L : TauCeti.IntegralLattice V)\n    (hU : L.IsUnimodular) :\n    \u2203 (M : Type) (_ : TopologicalSpace M) (_ : T2Space M) (_ : CompactSpace M)\n      (_ : SimplyConnectedSpace M) (_ : ChartedSpace (EuclideanSpace \u211d (Fin 4)) M)\n      (o : TauCeti.HomologicalOrientation M (EuclideanSpace \u211d (Fin 4)) 4),\n      Nonempty\n        ((FreedmanFourManifoldRealization.intersectionForm o).IsometryEquiv L.integralForm) := by\n  sorry"
+    }
+  ]
+}

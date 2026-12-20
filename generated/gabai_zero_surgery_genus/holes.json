@@ -1,0 +1,12 @@
+{
+  "id": "gabai_zero_surgery_genus",
+  "module": "LeanEval.Topology.GabaiZeroSurgeryGenus",
+  "holes": [
+    {
+      "name": "LeanEval.Topology.gabai_zero_surgery_genus",
+      "basename": "gabai_zero_surgery_genus",
+      "kind": "theorem",
+      "body": "/-- **Gabai's zero-surgery genus theorem.** For every smooth knot $K$ in $S^3$,\nevery solid-torus tubular neighborhood $\\Phi$ of $K$, and every longitudinal\n$0$-surgery $Y$ along the preferred framing, every generator $c$ of\n$H_2(Y; \\mathbb{Z})$ has minimal genus equal to the Seifert genus of $K$. -/\ntheorem gabai_zero_surgery_genus : TauCeti.GabaiZeroSurgeryGenusTheorem := by\n  sorry"
+    }
+  ]
+}
