@@ -1180,6 +1180,21 @@
     "generated_path": "generated/bauer_extreme_point_uniqueness"
   },
   {
+    "id": "beke_janzer_odd_cycles",
+    "title": "Beke\u2013Janzer: exact generalized Tur\u00e1n extremal characterization for odd cycles",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Raj Parekh",
+    "module": "LeanEval.Combinatorics.BekeJanzerOddCycles",
+    "holes": [
+      "beke_janzer_odd_cycles"
+    ],
+    "generated_path": "generated/beke_janzer_odd_cycles"
+  },
+  {
     "id": "bender_suzuki",
     "title": "Bender\u2013Suzuki theorem (classification of finite simple groups with a strongly-embedded subgroup)",
     "group": "formalization-evaluation",
@@ -1553,6 +1568,21 @@
       "classification_finite_simple_groups"
     ],
     "generated_path": "generated/classification_finite_simple_groups"
+  },
+  {
+    "id": "clique_density",
+    "title": "Reiher's clique density theorem (Lov\u00e1sz\u2013Simonovits conjecture)",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Raj Parekh",
+    "module": "LeanEval.Combinatorics.CliqueDensity",
+    "holes": [
+      "clique_density"
+    ],
+    "generated_path": "generated/clique_density"
   },
   {
     "id": "coc_strong_normalization",
@@ -4109,6 +4139,21 @@
       "nyquist_shannon_sampling"
     ],
     "generated_path": "generated/nyquist_shannon_sampling"
+  },
+  {
+    "id": "off_diagonal_ramsey_lower_bound",
+    "title": "Ma\u2013Shen\u2013Xie: exponential improvement for off-diagonal Ramsey lower bounds",
+    "group": "formalization-evaluation",
+    "status": "draft",
+    "visible": true,
+    "statement_revision": 1,
+    "tags": [],
+    "submitter": "Raj Parekh",
+    "module": "LeanEval.Combinatorics.OffDiagonalRamseyLowerBound",
+    "holes": [
+      "off_diagonal_ramsey_lower_bound"
+    ],
+    "generated_path": "generated/off_diagonal_ramsey_lower_bound"
   },
   {
     "id": "olshanskii_tarski_monster",
