@@ -43,7 +43,7 @@ def workspace(
         "Submission.lean": submission,
         "Solution.lean": solution,
         "WorkspaceTest.lean": (ROOT / "templates/WorkspaceTest.lean").read_text(),
-        # Deliberately disabled here: the trusted harness must enforce NanoDa.
+        # Deliberately disabled here: the trusted harness must enforce its external checkers.
         "config.json": json.dumps({
             "challenge_module": "Challenge", "solution_module": "Solution",
             "theorem_names": ["target"], "definition_names": list(definitions),
@@ -54,6 +54,26 @@ def workspace(
     for name, contents in files.items():
         (directory / name).write_text(contents)
     return directory
+
+
+def required_kernels() -> list[tuple[str, str]]:
+    """The (report name, executable) external checkers the trusted driver must enforce.
+
+    Mirrors templates/WorkspaceTest.lean: the bundled NanoDa, or, on Lean v4.38.0-rc1 and
+    later toolchains that no longer bundle it, the checkers `lake comparator --paranoid` adds.
+    """
+    prefix = Path(subprocess.run(
+        ["lean", "--print-prefix"], cwd=ROOT, capture_output=True, text=True, check=True,
+    ).stdout.strip())
+    version = subprocess.run(
+        ["lean", "--run", "/dev/stdin"], input="def main : IO Unit := "
+        "IO.println s!\"{Lean.version.major} {Lean.version.minor}\"\n",
+        cwd=ROOT, capture_output=True, text=True, check=True,
+    ).stdout.split()
+    if (prefix / "bin/nanoda_bin").exists() or (int(version[0]), int(version[1])) < (4, 38):
+        return [("nanoda", "nanoda_bin")]
+    return [("Lean paranoid", "leanchecker-paranoid"), ("con-leche", "con-leche"),
+            ("con-ron", "con-ron")]
 
 
 def compare(directory: Path, *, env: dict[str, str] | None = None) -> subprocess.CompletedProcess[str]:

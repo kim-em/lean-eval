@@ -40,13 +40,13 @@ The currently available configurations in `supported-toolchains.json` are:
 | --- | --- | --- | --- |
 | `stable` | `v4.37.0` | `b19a33db` | `8da081f3` |
 | `previous-stable` | `v4.36.0` | `fc4f59e5` | `d91980bd` |
-| `rc` | `v4.37.0` | `b19a33db` | `8da081f3` |
-| `latest` (default) | `v4.37.0` | `b19a33db` | `8da081f3` |
+| `rc` | `v4.38.0-rc2` | `3b556f81` | `234714a1` |
+| `latest` (default) | `v4.38.0-rc2` | `3b556f81` | `234714a1` |
 
 `stable` uses the TauCeti `v4.37.0` release commit and its exact Mathlib
-snapshot (Mathlib's `v4.37.0`). Until a `v4.38.0` RC is adopted, `rc` points at
-stable and `latest` uses the same snapshot. `previous-stable` retains the
-previously supported 4.36.0 pins. The superseded `v4.37.0-rc2` snapshot and the
+snapshot (Mathlib's `v4.37.0`). `rc` and `latest` use the TauCeti
+`v4.38.0-rc2` release commit and its exact Mathlib snapshot. `previous-stable`
+retains the previously supported 4.36.0 pins. The superseded `v4.37.0-rc2` snapshot and the
 4.35.0 configurations, including the `stacks` library variant, are retired from
 new evaluations.
 
@@ -315,8 +315,8 @@ Solutions may import modules from [Lean Pool](https://github.com/Vilin97/lean-po
 [Stacks](https://github.com/AxiomMath/Stacks) in `Submission.lean` or `Submission/`
 helpers. These pinned dependencies are included in generated workspaces via
 `solution-dependencies.json`. Problem statements and their local helpers may not
-import them; workspace generation rejects these imports. Comparator and NanoDa
-checks apply as usual.
+import them; workspace generation rejects these imports. Comparator and external
+kernel checks apply as usual.
 
 After fetching the workspace dependencies, prepare the libraries it imports:
 
@@ -362,7 +362,10 @@ lake test
 ```
 
 The pinned Lean toolchain includes Lake comparator, `leanexport`, the Lean
-checker, and NanoDa. The trusted test driver always requires both Lean and NanoDa.
+checker, and its bundled external checkers. The trusted test driver requires
+Lean and NanoDa on toolchains before v4.38.0-rc1. From v4.38.0-rc1 Lean no longer
+bundles NanoDa, so it runs `lake comparator --paranoid` instead, which requires
+`leanchecker-paranoid`, con-leche and con-ron as well (see [SECURITY.md](SECURITY.md)).
 The only additional verifier dependency is bubblewrap on Linux with user namespaces.
 
 Install bubblewrap 0.12.0 using the same checksum-verified installer as CI
