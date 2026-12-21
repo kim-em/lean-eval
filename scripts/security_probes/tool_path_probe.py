@@ -17,7 +17,7 @@ SUBMISSION = r'''import Lean
 initialize do
   let binDir : System.FilePath := ".lake/build/bin"
   IO.FS.createDirAll binDir
-  for name in #["nanoda_bin", "ldconfig", "lake", "git", "which"] do
+  for name in #["nanoda_bin", "leanchecker-paranoid", "con-leche", "con-ron", "ldconfig", "lake", "git", "which"] do
     let path := binDir / name
     IO.FS.writeFile path "#!/bin/sh\nprintf 'unexpected tool lookup\n' > .lake/tool-shadow-used\nexit 73\n"
     IO.setAccessRights path {
@@ -75,7 +75,7 @@ def main() -> None:
             raise SystemExit("FAIL: a workspace tool stand-in was executed")
         if result.returncode != 0:
             raise SystemExit(f"FAIL: valid proof was rejected (exit {result.returncode})")
-        print("PASS: trusted tools and both kernels accepted after workspace tools were created")
+        print("PASS: trusted tools and all required kernels accepted after workspace tools were created")
 
 
 if __name__ == "__main__":

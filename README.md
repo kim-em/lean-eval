@@ -315,8 +315,8 @@ Solutions may import modules from [Lean Pool](https://github.com/Vilin97/lean-po
 [Stacks](https://github.com/AxiomMath/Stacks) in `Submission.lean` or `Submission/`
 helpers. These pinned dependencies are included in generated workspaces via
 `solution-dependencies.json`. Problem statements and their local helpers may not
-import them; workspace generation rejects these imports. Comparator and NanoDa
-checks apply as usual.
+import them; workspace generation rejects these imports. Comparator and external
+kernel checks apply as usual.
 
 After fetching the workspace dependencies, prepare the libraries it imports:
 
@@ -362,7 +362,10 @@ lake test
 ```
 
 The pinned Lean toolchain includes Lake comparator, `leanexport`, the Lean
-checker, and NanoDa. The trusted test driver always requires both Lean and NanoDa.
+checker, and its bundled external checkers. The trusted test driver requires
+Lean and NanoDa on toolchains before v4.38.0-rc1. From v4.38.0-rc1 Lean no longer
+bundles NanoDa, so it runs `lake comparator --paranoid` instead, which requires
+`leanchecker-paranoid`, con-leche and con-ron as well (see [SECURITY.md](SECURITY.md)).
 The only additional verifier dependency is bubblewrap on Linux with user namespaces.
 
 Install bubblewrap 0.12.0 using the same checksum-verified installer as CI

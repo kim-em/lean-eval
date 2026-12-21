@@ -28,11 +28,38 @@ nor a submission's printed output is evidence of acceptance.
 ## Verifier and kernel policy
 
 The trusted `WorkspaceTest` driver invokes the toolchain's absolute Lake
-executable with `comparator --config <temporary-config>`. It unconditionally
-registers the toolchain's bundled NanoDa, regardless of the on-disk
-`enable_nanoda` flag or `external_kernels` map. Every acceptance requires
-NanoDa and the default Lean checker. Missing tools or failed checkers cannot
-produce acceptance. `--paranoid` is not enabled.
+executable with `comparator --config <temporary-config>`. It overrides the on-disk
+`enable_nanoda` flag and `external_kernels` map, so the external checkers below are
+chosen by the trusted driver and the toolchain alone. Every acceptance requires the
+default Lean checker plus the external checkers for its toolchain. Missing tools or
+failed checkers cannot produce acceptance.
+
+- **Toolchains before Lean v4.38.0-rc1** (`stable` v4.37.x and `previous-stable`):
+  the driver registers the toolchain's bundled NanoDa (`bin/nanoda_bin`), an
+  independent kernel implementation, and requires it. A missing NanoDa is a setup
+  failure (exit 2). `--paranoid` is not enabled.
+- **Lean v4.38.0-rc1 and later:** Lean stopped bundling NanoDa and lean4lean
+  ([lean4#16903](https://github.com/leanprover/lean4/pull/16903); Lake's source
+  marks them disabled until they catch up with the kernel changes), so these
+  toolchains ship no NanoDa. When the toolchain's `bin/nanoda_bin` is absent, the
+  driver instead runs `lake comparator --paranoid`. Lake then also runs every checker
+  the release toolchain bundles, and acceptance requires all of them:
+  - `leanchecker-paranoid`: core Lean's own kernel replaying the export, in a
+    separately and statically linked binary with a hardened allocator. This is a
+    re-run of core's kernel, not an independent implementation.
+  - `con-leche` ([leanprover/con-leche](https://github.com/leanprover/con-leche)):
+    an independent checker written in Lean with its own term representation, not
+    `Lean.Expr` or the C++ kernel, and a formal consistency proof. It runs in
+    `--compare` mode, so it also checks the solution's statements against the challenge.
+  - `con-ron` ([leanprover/con-ron](https://github.com/leanprover/con-ron)): a Rust
+    port of con-leche, so it does not depend on Lean's compiler or runtime.
+
+  con-leche and con-ron are independent kernel implementations: neither shares code
+  with core Lean's kernel. As with NanoDa before them, the Lean release build pins
+  their revisions. Both are Lean FRO projects, and con-ron closely follows
+  con-leche's algorithm, so they are not independent of each other.
+  If a toolchain at or after v4.38.0-rc1 bundles NanoDa again, the driver registers
+  and requires it as before, without `--paranoid`.
 
 Lake builds and exports Challenge before building/exporting Solution. Its trusted
 supervisor parses the exports, compares target statements and their constant
@@ -57,7 +84,7 @@ substitute for a checked proof.
 | Driver config enforcement and launching comparator | Trusted supervisor on the runner |
 | Comparator workspace resolution/build/export | Lake's bubblewrap sandboxes; solution build/imports execute submitted code |
 | Export comparison and axiom checking | Trusted supervisor parsing untrusted export data |
-| NanoDa and Lean checker | Separate sandboxed processes reading the solution export |
+| Lean checker and external checkers (NanoDa, or the `--paranoid` set on v4.38+) | Separate sandboxed processes reading the solution export |
 
 Do not add an unsandboxed `lake build Solution`, `lake build Submission`, or a
 test-driver import of submitted modules. `lake env` itself does not build project
@@ -110,7 +137,8 @@ legacy tools and are not covered by this current-path migration.
 ## Trusted dependencies and pin policy
 
 The Lean release in `lean-toolchain` pins Lake comparator, exporter, Lean checker,
-and bundled NanoDa together. Mathematics and generator revisions are in
+and its bundled external checkers (NanoDa before v4.38.0-rc1; `leanchecker-paranoid`,
+con-leche and con-ron from v4.38.0-rc1) together. Mathematics and generator revisions are in
 `lakefile.toml` and `lake-manifest.json`. Bubblewrap's release and SHA256 are
 in `scripts/install_bwrap.sh`. Workflow actions use immutable commit SHAs;
 `scripts/action_pin_audit.py` checks mutable selectors.
@@ -160,7 +188,8 @@ sandbox and environment probes. Benchmark CI also runs these through the same
 - `scripts/security_probes/artifact_tamper_probe.py`: a detached build
   descendant stops before comparator returns.
 - `scripts/security_probes/comparator_probe.py`: valid/invalid proofs,
-  definition holes, dependent holes, mandatory NanoDa, and missing sandbox.
+  definition holes, dependent holes, mandatory external checkers (NanoDa, or each
+  `--paranoid` checker on v4.38+), and missing sandbox.
 - `check-comparator-installation` and `check-eval-workflow`: a real generated
   Mathlib workspace, shared cache visibility, Lean Pool import, and exact counts.
 

@@ -5,12 +5,20 @@ from __future__ import annotations
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
+
+
+def nanoda_may_be_absent() -> bool:
+    """Mirror the driver: Lean v4.38.0-rc1 and later stopped bundling NanoDa."""
+    match = re.search(r":v(\d+)\.(\d+)\.", (ROOT / "lean-toolchain").read_text())
+    assert match, "unexpected lean-toolchain format"
+    return (int(match[1]), int(match[2])) >= (4, 38)
 
 
 def executable(path: Path, content: str) -> None:
@@ -46,6 +54,7 @@ class WorkspaceToolsTest(unittest.TestCase):
             "report = {name: os.environ.get(name, '') for name in "
             "('PATH', 'LEAN_PATH', 'LD_LIBRARY_PATH', 'DYLD_LIBRARY_PATH', 'COMPARATOR_BWRAP')}\n"
             "report['config'] = json.loads(pathlib.Path(sys.argv[3]).read_text())\n"
+            "report['extra_args'] = sys.argv[4:]\n"
             "pathlib.Path('.lake/report.json').write_text(json.dumps(report))\n"
             "sys.exit(int(os.environ.get('TOOL_TEST_EXIT', '0')))\n",
         )
@@ -92,6 +101,7 @@ class WorkspaceToolsTest(unittest.TestCase):
             report["config"]["external_kernels"],
             {"nanoda": [str(self.tools / "bin/nanoda_bin")]},
         )
+        self.assertEqual(report["extra_args"], [])
         self.assertEqual(report["COMPARATOR_BWRAP"], "/trusted/bwrap")
         self.assertIn(str(self.workspace / ".lake/build/lib/lean"), report["LEAN_PATH"])
         for name in ("PATH", "LD_LIBRARY_PATH", "DYLD_LIBRARY_PATH"):
@@ -99,6 +109,26 @@ class WorkspaceToolsTest(unittest.TestCase):
             self.assertTrue(all(value.is_absolute() for value in dirs))
             self.assertFalse(any(value.is_relative_to(self.workspace) for value in dirs))
         self.assertIn(str(self.base / "workspace-tools"), report["PATH"].split(os.pathsep))
+
+    def test_missing_nanoda_policy(self) -> None:
+        # A toolchain sysroot without NanoDa: paranoid mode from v4.38.0-rc1, otherwise a failure.
+        sysroot = self.base / "toolchain-without-nanoda"
+        (sysroot / "bin").mkdir(parents=True, exist_ok=True)
+        report_path = self.workspace / ".lake/report.json"
+        report_path.unlink(missing_ok=True)
+        env = self.environment()
+        env["LEAN_SYSROOT"] = str(sysroot)
+        result = self.run_driver(env)
+        if nanoda_may_be_absent():
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            report = json.loads(report_path.read_text())
+            self.assertFalse(report["config"]["enable_nanoda"])
+            self.assertEqual(report["config"]["external_kernels"], {})
+            self.assertEqual(report["extra_args"], ["--paranoid"])
+        else:
+            self.assertEqual(result.returncode, 2)
+            self.assertIn("nanoda_bin", result.stderr)
+            self.assertFalse(report_path.exists())
 
     def test_workspace_tools_and_external_aliases_are_rejected(self) -> None:
         target = self.workspace / ".lake/build/bin/untrusted-lake"
