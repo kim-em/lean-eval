@@ -3,10 +3,11 @@
   "configurations": {
     "leanprover/lean4:v4.37.0": "toolchains/v4.37.0",
     "latest": "toolchains/latest",
-    "leanprover/lean4:v4.36.0": "toolchains/v4.36.0"
+    "leanprover/lean4:v4.36.0": "toolchains/v4.36.0",
+    "leanprover/lean4:v4.38.0-rc2": "toolchains/v4.38.0-rc2"
   },
   "stable": "leanprover/lean4:v4.37.0",
-  "rc": "leanprover/lean4:v4.37.0",
+  "rc": "leanprover/lean4:v4.38.0-rc2",
   "latest": "latest",
   "previous-stable": "leanprover/lean4:v4.36.0"
 }
