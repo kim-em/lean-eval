@@ -28,7 +28,14 @@ private def trustedTool (roots : Array System.FilePath) (tool : System.FilePath)
     throw <| IO.userError s!"Tool must point outside the evaluation workspace and its writable cache: {resolved}"
   return resolved.toString
 
+/-- Lean v4.38.0-rc1 stopped bundling NanoDa (leanprover/lean4#16903). Older toolchains
+must still provide it: a missing NanoDa there is a setup failure, never a weaker check. -/
+private def nanodaMayBeAbsent : Bool :=
+  Lean.version.major > 4 || (Lean.version.major == 4 && Lean.version.minor ≥ 38)
+
 /-- Run the toolchain's comparator, enforcing bundled NanoDa as well as Lean.
+On v4.38.0-rc1 and later toolchains that do not bundle NanoDa, enforce `--paranoid`
+instead, which adds every other checker the toolchain bundles.
 Lake supplies LAKE, LEAN_SYSROOT, and LEAN_PATH to this trusted test driver.
 Filter executable/library lookup before starting the outer supervisor; submission
 elaboration belongs only inside comparator's sandboxes. -/
@@ -49,18 +56,24 @@ def main : IO UInt32 := do
     let some sysroot ← IO.getEnv "LEAN_SYSROOT"
       | throw <| IO.userError "Run this driver with `lake test` (LEAN_SYSROOT is missing)."
     let lake ← trustedTool roots lake
-    let nanoda ← trustedTool roots ((System.FilePath.mk sysroot) / "bin" / "nanoda_bin")
+    let nanodaPath := (System.FilePath.mk sysroot) / "bin" / "nanoda_bin"
+    let paranoid := nanodaMayBeAbsent && !(← nanodaPath.pathExists)
+    let kernels ← if paranoid then
+        pure (Json.mkObj [])
+      else
+        let nanoda ← trustedTool roots nanodaPath
+        pure (Json.mkObj [("nanoda", Json.arr #[Json.str nanoda])])
     let configText ← IO.FS.readFile "config.json"
     let config ← IO.ofExcept (Json.parse configText)
     let config := config.setObjVal! "enable_nanoda" (Json.bool false)
-    let config := config.setObjVal! "external_kernels"
-      (Json.mkObj [("nanoda", Json.arr #[Json.str nanoda])])
+    let config := config.setObjVal! "external_kernels" kernels
     IO.FS.withTempFile fun handle enforcedPath => do
       handle.putStr config.pretty
       handle.flush
       let child ← IO.Process.spawn {
         cmd := lake
-        args := #["comparator", "--config", enforcedPath.toString]
+        args := #["comparator", "--config", enforcedPath.toString] ++
+          (if paranoid then #["--paranoid"] else #[])
         env
       }
       child.wait

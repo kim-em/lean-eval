@@ -132,6 +132,7 @@ noncomputable def tateTwistMulBiadd (m a b : ℕ) :
   map_zero' := by ext y; simp [tateTwistMulLin]
   map_add' x₁ x₂ := by ext y; simp [tateTwistMulLin]
 
+set_option linter.deprecated false in
 /-- Equivariant pairing $\mu_m^{\otimes a} \times \mu_m^{\otimes b} \to \mu_m^{\otimes (a+b)}$. -/
 noncomputable def tateTwistPairing (m a b : ℕ) :
     TauCeti.TopPairing (tateTwistRep F m a) (tateTwistRep F m b) (tateTwistRep F m (a + b)) :=
