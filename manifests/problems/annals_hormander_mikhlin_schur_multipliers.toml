@@ -1,0 +1,20 @@
+id = "annals_hormander_mikhlin_schur_multipliers"
+title = "Hörmander–Mikhlin criterion for Schur multipliers on Schatten classes"
+group = "formalization-evaluation"
+status = "draft"
+visible = true
+statement_revision = 1
+tags = ["annals"]
+module = "LeanEval.Analysis.HormanderMikhlinSchur"
+holes = ["HormanderMikhlinSchur.schurMultiplierNorm_le_hmsNorm"]
+supported_configurations = ["latest", "rc", "stable"]
+submitter = "Kim Morrison"
+source = "J. M. Conde-Alonso, A. M. González-Pérez, J. Parcet and E. Tablate, `Schur multipliers in Schatten-von Neumann classes`, Annals of Math, 198 (3) 2023, 1229–1260, https://doi.org/10.4007/annals.2023.198.3.5 (arXiv:2201.05511). Theorem A."
+notes = """
+Stated against Tau Ceti's Schur multipliers on Schatten classes. For 1 < p < ∞ and a bounded
+symbol M : ℝⁿ × ℝⁿ → ℂ of class C^{[n/2]+1} off the diagonal, the norm of the Schur multiplier
+S_M on S_p(L²(ℝⁿ)) (`TauCeti.schurMultiplierNorm`) is at most C p²/(p - 1) |||M|||_HMS, where C
+depends only on n and |||M|||_HMS is the sum over multi-indices |γ| ≤ [n/2]+1 of the essential
+suprema of |x - y|^{|γ|} (|∂_x^γ M| + |∂_y^γ M|), defined inline. Boundedness of M is no
+restriction, since |||M|||_HMS is infinite otherwise.
+"""
