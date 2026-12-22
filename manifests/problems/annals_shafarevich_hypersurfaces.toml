@@ -1,0 +1,20 @@
+id = "annals_shafarevich_hypersurfaces"
+title = "The Shafarevich conjecture for hypersurfaces in abelian varieties"
+group = "formalization-evaluation"
+status = "draft"
+visible = true
+statement_revision = 1
+tags = ["annals"]
+module = "LeanEval.AlgebraicGeometry.ShafarevichHypersurfaces"
+holes = ["LawrenceSawin.finite_hypersurfaces"]
+supported_configurations = ["latest", "rc"]
+submitter = "Kim Morrison"
+source = "B. Lawrence and W. Sawin, `The Shafarevich conjecture for hypersurfaces in abelian varieties`, Annals of Math, 202 (3) 2025, 857–1000, https://doi.org/10.4007/annals.2025.202.3.1 (arXiv:2004.09046). Theorem 1.1 (Theorem 9.4)."
+notes = """
+Stated against Tau Ceti's abelian varieties, abelian schemes, Néron–Severi groups and good
+reduction of closed subschemes. K is a number field, S a finite set of primes, and A an abelian
+variety over K of dimension at least 4 with an abelian scheme model over the S-integers. The
+smooth hypersurfaces H ⊆ A (effective Cartier divisors) whose line bundle has a given ample class
+in Pic(A)/Pic⁰(A), and whose closure in the model is smooth over the S-integers, are the
+translates by points of A(K) of the members of a finite set of closed subschemes.
+"""
