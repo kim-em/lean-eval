@@ -1,0 +1,20 @@
+id = "annals_gaussian_multi_bubble"
+title = "The Gaussian multi-bubble theorem"
+group = "formalization-evaluation"
+status = "draft"
+visible = true
+statement_revision = 1
+tags = ["annals"]
+module = "LeanEval.Geometry.GaussianMultiBubble"
+holes = ["GaussianMultiBubble.gaussian_multi_bubble"]
+supported_configurations = ["latest", "rc", "stable"]
+submitter = "Kim Morrison"
+source = "E. Milman and J. Neeman, `The Gaussian Double-Bubble and Multi-Bubble Conjectures`, Annals of Math, 195 (1) 2022, 89–206, https://doi.org/10.4007/annals.2022.195.1.2 (arXiv:1805.10961). Theorems 1.1 and 1.2."
+notes = """
+Stated against Tau Ceti's clusters for the Gaussian weight. For 2 ≤ q ≤ n + 1 and v with positive
+coordinates of sum one, there is a simplicial q-cluster in ℝⁿ of Gaussian measure v, and a
+q-cluster of Gaussian measure v attains the isoperimetric profile
+(`TauCeti.isoperimetricProfile`, the infimum of the Gaussian perimeters ½ ∑ P_γ(Ωᵢ)) if and only
+if it agrees up to null sets with a simplicial cluster. A simplicial cluster, defined inline, has
+as cells the strict Voronoi cells of q equidistant points.
+"""
