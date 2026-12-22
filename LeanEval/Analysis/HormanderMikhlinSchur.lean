@@ -22,7 +22,8 @@ E. Tablate, *Schur multipliers in Schatten-von Neumann classes*, Ann. of Math. 1
   kernel of `A` by `M`.
 * The implicit constant depends only on the dimension `n`, not on `p` or `M`.
 * `TauCeti.schurMultiplierNorm` takes a symbol in `L^∞(ℝⁿ × ℝⁿ)`. This is no restriction: the term
-  `γ = 0` of `|||M|||_HMS` is `2 ‖M‖_∞`, so the bound says nothing for an unbounded `M`.
+  `γ = 0` of `|||M|||_HMS` is `2 ‖M‖_∞`, so the bound says nothing for an `M` that is not
+  essentially bounded.
 * `M` is defined on all of `ℝⁿ × ℝⁿ`. For `n > 0` its values on the diagonal, a null set, affect
   neither side.
 -/
@@ -49,7 +50,7 @@ noncomputable def hmsNorm {n : ℕ}
       ∞ (volume.prod volume)
 
 /-- **Conde-Alonso, González-Pérez, Parcet, Tablate, Theorem A.** There is a constant `C`
-depending only on `n` such that, for `1 < p < ∞` and every bounded symbol `M` of class
+depending only on `n` such that, for `1 < p < ∞` and every essentially bounded symbol `M` of class
 `C^{[n/2]+1}` off the diagonal of `ℝⁿ × ℝⁿ`, the Schur multiplier `S_M` satisfies
 `‖S_M : S_p → S_p‖ ≤ C p²/(p - 1) |||M|||_HMS`. -/
 @[eval_problem]
